@@ -31133,12 +31133,25 @@
       "name": "layers",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-11-28T15:00:16Z",
-        "checkedDownloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.6/Layers-1.0.6.ipa",
+        "checkedAt": "2026-11-28T15:35:59Z",
+        "checkedDownloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
         "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.0.7",
+          "date": "2026-11-28T15:34:07Z",
+          "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "upstreamAssetURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
+          "size": 4141702,
+          "sha256": "7af95573a1c187e164d2983b7c54cf4bf1b25e2b865795e662c08c1d91613342",
+          "ipaBundleIdentifier": "com.mikevillarroel.layers",
+          "sourceAssetName": "Layers-1.0.7.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "6",
+          "sourceAppName": "Layers"
+        },
         {
           "version": "v1.0.6",
           "date": "2026-11-28T14:57:04Z",
