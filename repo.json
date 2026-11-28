@@ -31243,12 +31243,25 @@
       "name": "tendiemaker",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.0/TendieMaker-1.1.0.ipa",
-        "checkedAt": "2026-11-28T12:06:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-28T14:36:50Z",
+        "checkedDownloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.1",
+          "date": "2026-11-28T14:31:31Z",
+          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
+          "upstreamAssetURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
+          "size": 108570045,
+          "sha256": "e43183f8b2eafc7babb4e1adae4c3add530ff99fd67d27c23e67b64cba2ab8db",
+          "ipaBundleIdentifier": "com.tendiemaker.app",
+          "sourceAssetName": "TendieMaker-1.1.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21",
+          "sourceAppName": "TendieMaker"
+        },
         {
           "version": "v1.1.0",
           "date": "2026-11-26T12:49:30Z",
