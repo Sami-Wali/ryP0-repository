@@ -31412,8 +31412,8 @@
       },
       "bundleIdentifier": "com.mikevillarroel.buildbox",
       "bundleIdentifiers": [
-        "com.mikevillarroel.buildbox.beta",
-        "com.mikevillarroel.buildbox"
+        "com.mikevillarroel.buildbox",
+        "com.mikevillarroel.buildbox.beta"
       ],
       "catalogID": "project-dc2b41ad5c44522672a8382c60a8732a",
       "category": "Sideloading",
@@ -31430,13 +31430,26 @@
       },
       "name": "buildbox-ios",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.8-build179-personal-crosspromo/BuildBox-179-personal-crosspromo-20261119-003559.ipa",
-        "checkedAt": "2026-11-28T12:06:03Z",
-        "message": "BuildBox-179-personal-crosspromo-20261119-003559.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedAt": "2026-11-28T15:00:48Z",
+        "checkedDownloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.1.9",
+          "date": "2026-11-28T14:56:59Z",
+          "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "upstreamAssetURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
+          "size": 27614211,
+          "sha256": "faafbe22d2a539c3b898f8f36cd1eeab2ede3166ab4785f78adfa09107016b69",
+          "ipaBundleIdentifier": "com.mikevillarroel.buildbox",
+          "sourceAssetName": "BuildBox-2.1.9.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "188",
+          "sourceAppName": "BuildBox"
+        },
         {
           "buildVersion": "179",
           "date": "2026-11-19T00:37:50Z",
