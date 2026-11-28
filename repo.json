@@ -76,6 +76,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.6",
+          "date": "2026-11-28T17:54:27Z",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+          "upstreamAssetURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+          "size": 4452977,
+          "sha256": "cb37c21061374cab71ae9f2a8fcda23cb216669bdf286701f17e17fcdb2e2f0a",
+          "ipaBundleIdentifier": "dev.reloc.ios",
+          "sourceAssetName": "Reloc.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "Reloc"
+        },
+        {
           "version": "v1.0.5",
           "date": "2026-11-28T04:36:14Z",
           "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
@@ -109,9 +122,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-        "checkedAt": "2026-11-28T12:06:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-28T17:56:11Z",
+        "checkedDownloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
