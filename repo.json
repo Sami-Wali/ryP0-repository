@@ -13982,13 +13982,26 @@
       "name": "Laya",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.6/Laya-1.9.6-ios.ipa",
-        "checkedAt": "2026-11-28T12:06:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-28T17:55:31Z",
+        "checkedDownloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: impin2rex/Laya.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.9.7",
+          "date": "2026-11-28T17:49:59Z",
+          "downloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+          "upstreamAssetURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
+          "size": 82507595,
+          "sha256": "a5234925f240e9f2f104c557132b4a48e9e88738557c146d94155881f72082c7",
+          "ipaBundleIdentifier": "com.music.laya",
+          "sourceAssetName": "Laya-1.9.7-ios.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "38",
+          "sourceAppName": "Laya"
+        },
         {
           "version": "v1.9.6",
           "date": "2026-11-21T13:07:56Z",
