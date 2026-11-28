@@ -47820,13 +47820,25 @@
       "name": "Nuvio",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.3/nuvio-1.1.0-beta.3-full-release.ipa",
-        "checkedAt": "2026-11-28T20:32:21Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-28T22:06:30Z",
+        "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.1.0-beta.4",
+          "date": "2026-11-28T21:58:29Z",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
+          "upstreamAssetURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-full-release.ipa",
+          "size": 84760048,
+          "sha256": "9e71fe795137cb150e871ef58d629c9d07a0fa09321d8a9b97cd7a3102d81d7c",
+          "ipaBundleIdentifier": "com.nuvio.media",
+          "sourceAssetName": "nuvio-1.1.0-beta.4-full-release.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "162"
+        },
         {
           "version": "1.1.0-beta.3",
           "date": "2026-11-24T04:39:03Z",
