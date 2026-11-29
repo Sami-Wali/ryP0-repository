@@ -609,6 +609,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "2.9.5",
+          "date": "2026-11-29T15:02:28Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
+          "upstreamAssetURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
+          "size": 57011375,
+          "sha256": "4e956d372d23a93e138f4e5cbcfba6e9510b7789f51b0ec5ba0fda3c2b079099",
+          "ipaBundleIdentifier": "com.pxx917144686.App",
+          "sourceAssetName": "APP_2.9.5.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "APP"
+        },
+        {
           "version": "2.9.4",
           "date": "2026-11-29T10:55:15Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
@@ -912,9 +925,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.4/APP_2.9.4.ipa",
-        "checkedAt": "2026-11-29T12:23:13Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-29T15:03:36Z",
+        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.5/APP_2.9.5.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
