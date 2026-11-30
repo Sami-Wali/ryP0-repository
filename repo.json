@@ -609,6 +609,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "3.0.0",
+          "date": "2026-11-30T11:20:34Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.0/APP_3.0.0.ipa",
+          "upstreamAssetURL": "https://github.com/pxx917144686/APP/releases/download/3.0.0/APP_3.0.0.ipa",
+          "size": 73192442,
+          "sha256": "f736c212f376eba22541f9e01b1e02140a8b3b74416136f1a0ec2245b612dde2",
+          "ipaBundleIdentifier": "com.pxx917144686.App",
+          "sourceAssetName": "APP_3.0.0.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "APP"
+        },
+        {
           "version": "2.9.9",
           "date": "2026-11-30T08:50:10Z",
           "downloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.9/APP_2.9.9.ipa",
@@ -950,10 +963,10 @@
       "githubProjectCard": true,
       "appType": "Daily Update",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/2.9.9/APP_2.9.9.ipa",
-        "checkedAt": "2026-11-30T08:58:38Z",
-        "message": "APP_2.8.9.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedAt": "2026-11-30T11:35:21Z",
+        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.0/APP_3.0.0.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
