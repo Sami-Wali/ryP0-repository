@@ -29855,13 +29855,26 @@
       "name": "LinuxRunner",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.2/LinuxRunner-1.1.2-build910.ipa",
-        "checkedAt": "2026-11-29T18:24:26Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-30T08:56:00Z",
+        "checkedDownloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.3",
+          "date": "2026-11-29T21:20:14Z",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "upstreamAssetURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "size": 31815793,
+          "sha256": "905b5492001b3e7c1cf425a75d2cd3206e3c278612c2f6c02b1f3a9f69feffc0",
+          "ipaBundleIdentifier": "dev.linuxrunner.app",
+          "sourceAssetName": "LinuxRunner-1.1.3-build915.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "915",
+          "sourceAppName": "LinuxRunner"
+        },
         {
           "buildVersion": "910",
           "date": "2026-11-16T07:18:41Z",
