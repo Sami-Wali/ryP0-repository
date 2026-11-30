@@ -38559,13 +38559,25 @@
       "name": "AnymeX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.1/AnymeX-iOS-v3.2.1.ipa",
-        "checkedAt": "2026-11-30T14:59:52Z",
-        "message": "Download is available"
+        "checkedAt": "2026-11-30T20:07:06Z",
+        "checkedDownloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: RyanYuuki/AnymeX.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.2.2",
+          "date": "2026-11-30T20:04:01Z",
+          "downloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "upstreamAssetURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
+          "size": 88779730,
+          "sha256": "66529b3023e4d2995974da5878b109f5566c67a2f2457240874e3edf81b8e4a3",
+          "ipaBundleIdentifier": "com.ryan.anymex",
+          "sourceAssetName": "AnymeX-iOS-v3.2.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "44"
+        },
         {
           "version": "v3.2.1",
           "date": "2026-11-25T17:43:31Z",
