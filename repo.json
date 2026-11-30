@@ -42907,14 +42907,26 @@
       "localizedDescription": "Manga reading app",
       "name": "Aidoku",
       "status": {
-        "state": "update-error",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-aidoku-aidoku-c3112316-95d1468d599a154f03d6a1dd06bf839d3ff3f7bd-7e9e832b37d6.ipa",
-        "checkedAt": "2026-11-30T14:59:52Z",
-        "message": "Private updater: GitHub release upload returned HTTP 422."
+        "state": "healthy",
+        "checkedAt": "2026-11-30T20:00:58Z",
+        "checkedDownloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Manga reading app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.1",
+          "date": "2026-11-30T19:57:32Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "upstreamAssetURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+          "ipaBundleIdentifier": "app.aidoku.Aidoku",
+          "sourceAssetName": "Aidoku.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "2"
+        },
         {
           "buildVersion": "4",
           "date": "2026-11-14T01:39:31Z",
