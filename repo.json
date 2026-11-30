@@ -42919,10 +42919,9 @@
       "localizedDescription": "Manga reading app",
       "name": "Aidoku",
       "status": {
-        "state": "healthy",
-        "checkedAt": "2026-11-30T20:00:58Z",
-        "checkedDownloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
-        "message": "Updated after package verification"
+        "state": "update-error",
+        "checkedAt": "2026-11-30T20:11:56Z",
+        "message": "Private updater: GitHub release upload returned HTTP 422."
       },
       "subtitle": "Manga reading app",
       "updatePolicy": "daily",
