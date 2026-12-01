@@ -7917,13 +7917,26 @@
       "name": "WQManager",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-01T15:18:22Z",
+        "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.6.2",
+          "date": "2026-12-01T15:15:00Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "upstreamAssetURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838,
+          "sha256": "170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6",
+          "ipaBundleIdentifier": "mumu.pduola.WQManager",
+          "sourceAssetName": "WQManager-0.6.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8",
+          "sourceAppName": "WQManager"
+        },
         {
           "version": "v0.6.1",
           "date": "2026-11-29T05:25:27Z",
