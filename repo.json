@@ -51323,9 +51323,9 @@
         ]
       },
       "automation": {
-        "configId": "armsx2-stable",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX2/releases/tag/iOSv2.6.0",
+        "configId": "armsx2-stable",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX2/releases/tag/iOSv2.6.1",
         "workflowPath": ".github/workflows/update-app-armsx2-stable.yml"
       },
       "backup": {
@@ -51345,13 +51345,25 @@
       "name": "ARMSX2 (Stable)",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.0/ARMSX2-iOS-2.6.0.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-stable-iOSv2.6.1-bc656ab8376e.ipa",
+        "checkedAt": "2026-12-01T13:07:17Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#1B1280",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "iOSv2.6.1",
+          "date": "2026-11-25T19:03:43Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-stable-iOSv2.6.1-bc656ab8376e.ipa",
+          "size": 41420239,
+          "sha256": "bc656ab8376e1b91fbf91b335c40942c3fba45a9643bb08277ef0b365a986823",
+          "upstreamAssetURL": "https://github.com/ARMSX2/ARMSX2/releases/download/iOSv2.6.1/ARMSX2-iOS-2.6.1.ipa",
+          "sourceAssetName": "ARMSX2-iOS-2.6.1.ipa",
+          "ipaBundleIdentifier": "com.armsx2.ios",
+          "releaseChannel": "release",
+          "buildVersion": "261"
+        },
         {
           "buildVersion": "260",
           "date": "2026-10-02T16:14:50Z",
