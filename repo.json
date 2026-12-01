@@ -49986,9 +49986,9 @@
         ]
       },
       "automation": {
-        "configId": "xenios",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.3.3-build-11940",
+        "configId": "xenios",
+        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.3.5-build-12326",
         "workflowPath": ".github/workflows/update-app-xenios.yml"
       },
       "backup": {
@@ -50013,14 +50013,26 @@
       "localizedDescription": "Xenios XBOX360 emulator port for iOS.",
       "name": "Xenios",
       "status": {
-        "state": "update-error",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/xenios-release-v2.3.3-build-11940-de943a84026d.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Private updater: GitHub release upload returned HTTP 422."
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
+        "checkedAt": "2026-12-01T13:06:04Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF5733",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "release-v2.3.5-build-12326",
+          "date": "2026-11-26T14:30:13Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
+          "size": 41096850,
+          "sha256": "d5f30d9cf8d78748fd0ad767f3570744ac98551bcae0ace586cc89d318646fad",
+          "upstreamAssetURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.5-build-12326/xenios_ios_iphone_ipad.ipa",
+          "sourceAssetName": "xenios_ios_iphone_ipad.ipa",
+          "ipaBundleIdentifier": "com.xenios.jp",
+          "releaseChannel": "release",
+          "buildVersion": "12326"
+        },
         {
           "buildVersion": "11940",
           "date": "2026-11-15T10:21:49Z",
