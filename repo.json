@@ -12650,13 +12650,26 @@
       "name": "Andarium",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.1/Andarium-1.1-16.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-01T15:05:24Z",
+        "checkedDownloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: imxieyi/Kernarium.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "andarium-1.2",
+          "date": "2026-12-01T15:01:20Z",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "upstreamAssetURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "sha256": "c15d8135aad2e93c397937fca03adb19c67a17e72ffbc9d1d44f7c1d3a0a43d7",
+          "ipaBundleIdentifier": "com.imxieyi.andarium",
+          "sourceAssetName": "Andarium-1.2-19.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "19",
+          "sourceAppName": "Andarium"
+        },
         {
           "version": "andarium-1.1",
           "date": "2026-11-22T18:45:39Z",
