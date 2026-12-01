@@ -4731,7 +4731,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-8626e5db6200db4e70c0ff2cdbd9a479",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/44898051491",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/46592622135",
         "workflowPath": ".github/workflows/update-app-project-8626e5db6200db4e70c0ff2cdbd9a479.yml"
       },
       "backup": {
@@ -4762,13 +4762,27 @@
       "name": "ARMSX3",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.4/ARMSX3-0.0.4.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-bdfa29dc1a5fab12cb7b50372c519ebcb3c620b5-f646071eae07.ipa",
+        "checkedAt": "2026-12-01T13:04:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "bdfa29dc1a5fab12cb7b50372c519ebcb3c620b5",
+          "date": "2026-12-01T06:43:11Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-bdfa29dc1a5fab12cb7b50372c519ebcb3c620b5-f646071eae07.ipa",
+          "size": 46631017,
+          "sha256": "f646071eae0726e618123443e6cdbbb9f5653df7ebc935cdea4e2eeeb8c3470d",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/15464563058/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "7"
+        },
         {
           "version": "ios-0.0.4",
           "date": "2026-11-22T18:51:36Z",
