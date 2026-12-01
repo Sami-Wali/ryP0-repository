@@ -4910,13 +4910,26 @@
       "name": "ARMSX3",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-bdfa29dc1a5fab12cb7b50372c519ebcb3c620b5-f646071eae07.ipa",
-        "checkedAt": "2026-12-01T17:09:59Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-01T19:13:45Z",
+        "checkedDownloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-0.0.5",
+          "date": "2026-12-01T19:09:36Z",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa",
+          "upstreamAssetURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa",
+          "size": 49793978,
+          "sha256": "397ceab3749bd1537ba934fbd9ce405eeed1d1385782d26c8efaf50a058c551c",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "sourceAssetName": "ARMSX3-0.0.5.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "13",
+          "sourceAppName": "ARMSX3"
+        },
         {
           "version": "bdfa29dc1a5fab12cb7b50372c519ebcb3c620b5",
           "date": "2026-12-01T06:43:11Z",
