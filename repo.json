@@ -50453,9 +50453,9 @@
     },
     {
       "automation": {
-        "configId": "sideinstaller",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.1.0",
+        "configId": "sideinstaller",
+        "sourceURL": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.4.0",
         "workflowPath": ".github/workflows/update-app-sideinstaller.yml"
       },
       "backup": {
@@ -50476,14 +50476,26 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Sideinstaller-icon.png",
       "name": "SideInstaller",
       "status": {
-        "state": "update-error",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/sideinstaller-v2.1.0-5b69089fa88d.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Private updater: GitHub release upload returned HTTP 422."
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+        "checkedAt": "2026-12-01T13:01:29Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF2D55",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.4.0",
+          "date": "2026-11-30T22:11:26Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.0-197548951227.ipa",
+          "size": 11989802,
+          "sha256": "197548951227d01af31a3b40015084fdd90da712247b50136d83cf2465ff4f32",
+          "upstreamAssetURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "sourceAssetName": "SideInstaller.ipa",
+          "ipaBundleIdentifier": "com.frizzlem.sideinstaller",
+          "releaseChannel": "release",
+          "buildVersion": "1"
+        },
         {
           "buildVersion": "1",
           "date": "2026-11-16T18:27:35Z",
