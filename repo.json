@@ -19131,7 +19131,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-d2b372b8cdc3db0c68349a8d5147eae4",
-        "sourceURL": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.1",
+        "sourceURL": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.2",
         "workflowPath": ".github/workflows/update-app-project-d2b372b8cdc3db0c68349a8d5147eae4.yml"
       },
       "backup": {
@@ -19162,13 +19162,26 @@
       "name": "Breeze",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.1/Breeze-iOS-v3.1.1.ipa",
-        "checkedAt": "2026-12-01T11:08:53Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+        "checkedAt": "2026-12-01T15:28:44Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: deretame/Breeze.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.1.2",
+          "date": "2026-12-01T15:26:28Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "size": 27840901,
+          "sha256": "d1d2189c8331a9e2d5173e9b94708a9080afc982ecbdf5a7ae93e76cd31348f3",
+          "upstreamAssetURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
+          "sourceAssetName": "Breeze-iOS-v3.1.2.ipa",
+          "sourceAppName": "Breeze",
+          "ipaBundleIdentifier": "com.zephyr.breeze",
+          "releaseChannel": "release",
+          "buildVersion": "2226"
+        },
         {
           "version": "v3.1.1",
           "date": "2026-11-30T09:52:33Z",
