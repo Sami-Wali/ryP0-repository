@@ -49447,13 +49447,7 @@
       ]
     },
     {
-      "appType": "Daily Update",
-      "automation": {
-        "configId": "com-stik-stikpair-bddd4339",
-        "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://stikdebug.xyz/index.json",
-        "workflowPath": ".github/workflows/update-app-com-stik-stikpair-bddd4339.yml"
-      },
+      "appType": "Static",
       "backup": {
         "version": "1.2.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bddd433943797a175af589dc-985318aa155bb1d169ef9456db9b0ba2f3cd526168d05e6df806bc9f998b4108.ipa",
@@ -49478,7 +49472,7 @@
         "message": "Download is available"
       },
       "subtitle": "A simple SwiftUI iOS app that creates a pairing file on-device, using iOS 27+ wireless pairing. Note: Requires iOS 27+.",
-      "updatePolicy": "daily",
+      "updatePolicy": "static",
       "versions": [
         {
           "buildVersion": "1",
