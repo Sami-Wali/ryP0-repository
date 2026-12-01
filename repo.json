@@ -3427,13 +3427,26 @@
       "name": "crate-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.1.5/crate-unsigned.ipa",
-        "checkedAt": "2026-12-01T03:02:27Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-01T11:04:02Z",
+        "checkedDownloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.0/crate-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: oneamendez/crate-ios.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.2.0",
+          "date": "2026-12-01T08:52:16Z",
+          "downloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.0/crate-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.0/crate-unsigned.ipa",
+          "size": 16333812,
+          "sha256": "6f4e48ee7415e8ecc20f3df17be2497a0b6e7a78f57f6729db495d063e89c60a",
+          "ipaBundleIdentifier": "com.amendez.crate",
+          "sourceAssetName": "crate-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "crate"
+        },
         {
           "buildVersion": "6",
           "date": "2026-11-16T00:28:19Z",
