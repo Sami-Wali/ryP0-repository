@@ -2307,13 +2307,26 @@
       "name": "Cartouche",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0-Own-Certificate.ipa",
-        "checkedAt": "2026-12-01T15:24:10Z",
+        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0-SideStore.ipa",
+        "checkedAt": "2026-12-01T15:24:42Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.19.0",
+          "date": "2026-12-01T15:21:35Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0-SideStore.ipa",
+          "size": 31644812,
+          "sha256": "143a91e1969287ba2f1ed0f7e83c5bc54a89c3b02e71653361d7b23b8ad43e61",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0-SideStore.ipa",
+          "sourceAssetName": "Cartouche-0.19.0-SideStore.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.19.0"
+        },
         {
           "version": "v0.19.0",
           "date": "2026-12-01T15:21:35Z",
