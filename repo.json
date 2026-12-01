@@ -38989,13 +38989,25 @@
       "name": "BlueWake",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/chrissotraidis/bluewake/releases/download/v0.12.0/BlueWake-v0.12.0-ios-unsigned.ipa",
-        "checkedAt": "2026-12-01T03:02:27Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-01T11:08:42Z",
+        "checkedDownloadURL": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-ios-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "The Legend of Zelda: The Wind Waker iOS port",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.13.0",
+          "date": "2026-12-01T08:42:03Z",
+          "downloadURL": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-ios-unsigned.ipa",
+          "size": 6364205,
+          "sha256": "0250ae0e4f3cd2984989d4cd0a9f239da0e3ef8c74eed13cb0f6e612f2f7ee92",
+          "ipaBundleIdentifier": "dev.bluewake.BlueWake",
+          "sourceAssetName": "BlueWake-v0.13.0-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "15"
+        },
         {
           "buildVersion": "12",
           "date": "2026-11-15T23:20:16Z",
