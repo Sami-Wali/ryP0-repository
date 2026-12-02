@@ -1519,6 +1519,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "latest-ios-beta",
+          "date": "2026-12-02T14:44:58Z",
+          "downloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+          "size": 1295607,
+          "sha256": "fb40097692b4bd8614219fc8bd83e3e70a473f90082b149ab567f8d0f53a4df1",
+          "ipaBundleIdentifier": "com.gamestream.app",
+          "sourceAssetName": "GameStream-unsigned.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "924",
+          "sourceAppName": "GameStream"
+        },
+        {
           "version": "latest-ios",
           "date": "2026-11-23T21:09:36Z",
           "downloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios/GameStream-unsigned.ipa",
@@ -1528,19 +1541,6 @@
           "ipaBundleIdentifier": "com.gamestream.app",
           "sourceAssetName": "GameStream-unsigned.ipa",
           "releaseChannel": "release",
-          "buildVersion": "922",
-          "sourceAppName": "GameStream"
-        },
-        {
-          "version": "latest-ios-beta",
-          "date": "2026-11-21T22:44:08Z",
-          "downloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
-          "upstreamAssetURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
-          "size": 1296953,
-          "sha256": "5710e943590608e8aa0a95bcb3b73e65b573c8005ea6d1bfbe801515e3d2ec09",
-          "ipaBundleIdentifier": "com.gamestream.app",
-          "sourceAssetName": "GameStream-unsigned.ipa",
-          "releaseChannel": "beta",
           "buildVersion": "922",
           "sourceAppName": "GameStream"
         },
@@ -1565,9 +1565,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios/GameStream-unsigned.ipa",
-        "checkedAt": "2026-12-02T11:13:51Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-02T14:49:28Z",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
