@@ -41872,14 +41872,26 @@
       "localizedDescription": "GitHub project request: onlyknt/pziOS.",
       "name": "pziOS",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.5-b42.21.ipa",
-        "checkedAt": "2026-12-01T23:11:26Z",
-        "message": "pziOS-0.9.0-beta.4-b42.21.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedAt": "2026-12-02T01:10:06Z",
+        "checkedDownloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.6-b42.22.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: onlyknt/pziOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "pziOS",
+          "date": "2026-12-02T01:05:41Z",
+          "downloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.6-b42.22.2.ipa",
+          "upstreamAssetURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.6-b42.22.2.ipa",
+          "size": 135072998,
+          "sha256": "3d4f992eca5729fd7579ba03573853e296136788fd86ccf9baad65cb5eb6a297",
+          "ipaBundleIdentifier": "com.knt.pzios",
+          "sourceAssetName": "pziOS-0.9.0-beta.6-b42.22.2.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "6"
+        },
         {
           "buildVersion": "4",
           "date": "2026-10-21T19:47:38Z",
