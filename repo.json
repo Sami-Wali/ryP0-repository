@@ -66,6 +66,19 @@
       "category": "Ports",
       "versions": [
         {
+          "version": "v1.1.3",
+          "date": "2026-12-02T06:36:59Z",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
+          "upstreamAssetURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
+          "size": 55631339,
+          "sha256": "a77b59c5e57104786da9942788b217a5b58d91e3d4db4b4a7da39c0e3c15a490",
+          "ipaBundleIdentifier": "dev.horizon.pocketedition",
+          "sourceAssetName": "HorizonPE-1.1.3.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "347",
+          "sourceAppName": "Horizon PE"
+        },
+        {
           "version": "v1.1.2",
           "date": "2026-12-01T08:39:43Z",
           "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
@@ -112,9 +125,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.2/HorizonPE-1.1.2.ipa",
-        "checkedAt": "2026-12-02T05:12:51Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-02T06:39:48Z",
+        "checkedDownloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.3/HorizonPE-1.1.3.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
