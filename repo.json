@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Stremio Origin",
+      "catalogID": "project-85bc460350593d1dfbe37cb9b46998eb",
+      "bundleIdentifier": "app.stremioorigin.ios",
+      "developerName": "stremio-origin",
+      "localizedDescription": "GitHub project request: stremio-origin/ios.",
+      "subtitle": "GitHub project request: stremio-origin/ios.",
+      "category": "Movies",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2026-12-02T00:44:36Z",
+          "downloadURL": "https://github.com/stremio-origin/ios/releases/download/v1.2.2/stremio-origin-ios-1.2.2.ipa",
+          "size": 32596138,
+          "buildVersion": "10202",
+          "releaseChannel": "release",
+          "sha256": "80dd29fe4222b03b060c2a11ce0448654f3d904b167040598c1b34ae6ff7603c",
+          "sourceAppName": "Stremio Origin",
+          "sourceAssetName": "stremio-origin-ios-1.2.2.ipa",
+          "ipaBundleIdentifier": "app.stremioorigin.ios",
+          "upstreamAssetURL": "https://github.com/stremio-origin/ios/releases/download/v1.2.2/stremio-origin-ios-1.2.2.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.stremioorigin.ios-80dd29fe4222.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/stremio-origin/ios/releases/download/v1.2.2/stremio-origin-ios-1.2.2.ipa",
+        "checkedAt": "2026-12-03T10:12:09Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/stremio-origin/ios/releases/download/v1.2.2/stremio-origin-ios-1.2.2.ipa",
+        "sourceURL": "https://github.com/stremio-origin/ios"
+      },
+      "githubURL": "https://github.com/stremio-origin/ios",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-85bc460350593d1dfbe37cb9b46998eb",
+        "sourceURL": "https://github.com/stremio-origin/ios",
+        "workflowPath": ".github/workflows/update-app-project-85bc460350593d1dfbe37cb9b46998eb.yml"
+      }
+    },
+    {
       "name": "NineAnimator",
       "catalogID": "app-9e66d5e3c9354c4ea224ff7e8648baa0",
       "bundleIdentifier": "com.marcuszhou.NineAnimator",
