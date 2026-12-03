@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Beans Music",
+      "catalogID": "app-b44308ad7b1345fc8e3ca661834e5d25",
+      "bundleIdentifier": "com.beans.app",
+      "developerName": "XIaodou0416",
+      "localizedDescription": "Beans Music 是用 SwiftUI 写的开源音乐播放器，聚合多个音乐平台，支持本地歌单、歌词显示、下载离线与高度可定制的播放界面。",
+      "subtitle": "Beans Music 是用 SwiftUI 写的开源音乐播放器，聚合多个音乐平台，支持本地歌单、歌词显示、下载离线与高度可定制的播放界面。",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "1.6.6",
+          "date": "2026-09-06T12:41:32Z",
+          "downloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+          "size": 8761833,
+          "buildVersion": "1",
+          "localizedDescription": "本次更新： - 增加网易云音乐和 QQ 音乐歌单广场搜索功能 - 优化歌曲封面缓存 - 优化歌词划动后自动回到当前播放歌词的问题 - 优化整体流畅性，低系统版本请实测反馈 - 优化网易云私人漫游；如遇问题可尝试心动模式 - 简化搜索界面，移除均衡器注释 - 更换酷狗音乐歌单广场接口 - 修复 QQ 音乐本身有会员但无法播放的问题 - 修复 iOS 26 以下系统无法返回的问题",
+          "sha256": "8b8dda2a2c1fd337f14cc5b73e35cd130b8168be4e2523559d96de09456bb10c",
+          "ipaBundleIdentifier": "com.beans.app"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.beans.app-8b8dda2a2c1f.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+        "checkedAt": "2026-12-03T10:39:19Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 3,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
+        "selector": "entry-66d03396b8a9cdd7a730e53b6a450e0fac783a878f7d6ff11828def1227c4944",
+        "sourceURL": "https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-b44308ad7b1345fc8e3ca661834e5d25",
+        "sourceURL": "https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json",
+        "workflowPath": ".github/workflows/update-app-app-b44308ad7b1345fc8e3ca661834e5d25.yml"
+      }
+    },
+    {
       "name": "Unbound",
       "catalogID": "project-2be0dba15c3cb69bf28ce77b68324d81",
       "bundleIdentifier": "com.hammerandchisel.discord",
