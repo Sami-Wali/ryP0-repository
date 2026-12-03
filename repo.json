@@ -1865,6 +1865,19 @@
         {
           "version": "latest-ios-beta",
           "date": "2026-12-03T11:28:48Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+          "size": 1331759,
+          "sha256": "912d4bc42c61d8233022c940f4fcd4dc2a55cb5cf366882c47cfe36deefe4dfe",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+          "sourceAssetName": "GameStream-unsigned.ipa",
+          "sourceAppName": "GameStream",
+          "ipaBundleIdentifier": "com.gamestream.app",
+          "releaseChannel": "beta",
+          "buildVersion": "938"
+        },
+        {
+          "version": "latest-ios-beta",
+          "date": "2026-12-03T11:28:48Z",
           "downloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
           "size": 1331759,
@@ -1909,9 +1922,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-03T11:32:38Z",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Gamestream/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
+        "checkedAt": "2026-12-03T11:43:02Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -1925,7 +1938,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Gamestream",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/latest-ios-beta",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
