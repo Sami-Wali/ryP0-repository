@@ -162,6 +162,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "v1.0",
+          "date": "2026-11-23T12:39:02Z",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
+          "upstreamAssetURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
+          "size": 1462076,
+          "sha256": "a97094d6b45cdfd8dcbba27e97afe10fc1c208cab051ce18ebca698869f6b15e",
+          "ipaBundleIdentifier": "com.iosdm.downloader",
+          "sourceAssetName": "iosdm.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "iosdm"
+        },
+        {
           "version": "1.0",
           "date": "2026-11-23T12:39:02Z",
           "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
@@ -182,9 +195,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
-        "checkedAt": "2026-12-03T10:36:55Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-03T10:42:46Z",
+        "checkedDownloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -200,7 +213,10 @@
         "configId": "project-1c7d60ae103aa817cd51557a684bee28",
         "sourceURL": "https://github.com/amiamii1983/iosdm",
         "workflowPath": ".github/workflows/update-app-project-1c7d60ae103aa817cd51557a684bee28.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.iosdm.downloader"
+      ]
     },
     {
       "name": "BrogueCE-1.15.1-zh-ios",
