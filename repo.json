@@ -409,6 +409,19 @@
       "category": "Ports",
       "versions": [
         {
+          "version": "v0.6.13",
+          "date": "2026-12-03T09:45:25Z",
+          "downloadURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-ios-unsigned.ipa",
+          "size": 1106317,
+          "sha256": "16206678273ba91e5c15ca362b53b948ef63214a7dec94ef36b2a44562829117",
+          "ipaBundleIdentifier": "com.chrissotraidis.padmintlibrary",
+          "sourceAssetName": "PadMint-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "19",
+          "sourceAppName": "PadMint"
+        },
+        {
           "version": "v0.6.12",
           "date": "2026-12-01T10:20:30Z",
           "downloadURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-ios-unsigned.ipa",
@@ -455,9 +468,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.12/PadMint-ios-unsigned.ipa",
-        "checkedAt": "2026-12-03T05:19:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-03T09:47:50Z",
+        "checkedDownloadURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.13/PadMint-ios-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
