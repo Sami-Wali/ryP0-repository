@@ -4510,13 +4510,26 @@
       "name": "Hinoki",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.0/Hinoki-1.7.0.ipa",
-        "checkedAt": "2026-12-03T17:20:53Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-03T22:47:50Z",
+        "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.1/Hinoki-1.7.1.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.7.1",
+          "date": "2026-12-03T22:39:14Z",
+          "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.1/Hinoki-1.7.1.ipa",
+          "upstreamAssetURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.1/Hinoki-1.7.1.ipa",
+          "size": 26832204,
+          "sha256": "e1be8a62db300f341ee4fb05d868a4351648a76c60ac4dc12b81ffeebe727aee",
+          "ipaBundleIdentifier": "org.vita3k.ios",
+          "sourceAssetName": "Hinoki-1.7.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "360",
+          "sourceAppName": "Hinoki"
+        },
         {
           "version": "v1.7.0",
           "date": "2026-12-01T14:07:05Z",
