@@ -2089,15 +2089,15 @@
       "versions": [
         {
           "version": "beta-latest",
-          "date": "2026-11-30T07:47:37Z",
+          "date": "2026-12-03T22:59:42Z",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-          "size": 26292796,
-          "sha256": "714a9160ff52ab25efa9fb8acd4b3626017c69e1f4f511cde92de920360b1270",
+          "size": 28241196,
+          "sha256": "f366efe3d73b6535160d01be47e85ca3770e1b634dd5238debc5cfcfcf6855f9",
           "ipaBundleIdentifier": "com.henrywizzrd.zyx.beta",
           "sourceAssetName": "ZYX-Beta-unsigned.ipa",
           "releaseChannel": "beta",
-          "buildVersion": "1",
+          "buildVersion": "266",
           "sourceAppName": "ZYX Beta"
         },
         {
@@ -2186,9 +2186,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-03T23:00:43Z",
         "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-        "checkedAt": "2026-12-03T17:20:53Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
