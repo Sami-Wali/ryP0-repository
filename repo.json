@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Unbound",
+      "catalogID": "project-2be0dba15c3cb69bf28ce77b68324d81",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "marioparaschiv",
+      "localizedDescription": "GitHub project request: marioparaschiv/unbound.",
+      "subtitle": "GitHub project request: marioparaschiv/unbound.",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "355.0_1.13.1",
+          "date": "2026-11-28T13:33:28Z",
+          "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+          "size": 85569830,
+          "buildVersion": "124114",
+          "releaseChannel": "release",
+          "sha256": "6017971493d962fff7c588c4378c8197548e17ffb12f1201f328fbafe34a3d84",
+          "sourceAppName": "Unbound",
+          "sourceAssetName": "Unbound.ipa",
+          "ipaBundleIdentifier": "com.hammerandchisel.discord",
+          "upstreamAssetURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.hammerandchisel.discord-6017971493d9.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+        "checkedAt": "2026-12-03T10:38:12Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+        "sourceURL": "https://github.com/marioparaschiv/unbound"
+      },
+      "githubURL": "https://github.com/marioparaschiv/unbound",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-2be0dba15c3cb69bf28ce77b68324d81",
+        "sourceURL": "https://github.com/marioparaschiv/unbound",
+        "workflowPath": ".github/workflows/update-app-project-2be0dba15c3cb69bf28ce77b68324d81.yml"
+      }
+    },
+    {
       "name": "iosdm",
       "catalogID": "project-1c7d60ae103aa817cd51557a684bee28",
       "bundleIdentifier": "com.iosdm.downloader",
