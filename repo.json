@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "BrogueCE-1.15.1-zh-ios",
+      "catalogID": "project-6cfa4c0ae9c4455632f727090d953f33",
+      "bundleIdentifier": "com.broguece.ios-zh",
+      "developerName": "asac123",
+      "localizedDescription": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
+      "subtitle": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
+      "category": "Games",
+      "versions": [
+        {
+          "version": "1.15.1",
+          "date": "2026-12-01T08:45:34Z",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+          "size": 1502796,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "49dbc325c561f3f7b9fd043d0c6c395ebadcf80638a6f439075dc5ffb1f36c1d",
+          "sourceAppName": "BrogueCE",
+          "sourceAssetName": "BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+          "ipaBundleIdentifier": "com.broguece.ios-zh",
+          "upstreamAssetURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.broguece.ios-zh-49dbc325c561.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+        "checkedAt": "2026-12-03T10:13:03Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
+        "sourceURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios"
+      },
+      "githubURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-6cfa4c0ae9c4455632f727090d953f33",
+        "sourceURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios",
+        "workflowPath": ".github/workflows/update-app-project-6cfa4c0ae9c4455632f727090d953f33.yml"
+      }
+    },
+    {
       "name": "Stremio Origin",
       "catalogID": "project-85bc460350593d1dfbe37cb9b46998eb",
       "bundleIdentifier": "app.stremioorigin.ios",
