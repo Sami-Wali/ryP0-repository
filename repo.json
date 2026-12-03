@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Erosion-CN",
+      "catalogID": "app-65667c55da934e8aaa2965daa6b7b7fa",
+      "bundleIdentifier": "com.jbdotparty.Erosion",
+      "developerName": "Kianuni",
+      "localizedDescription": "Erosion 工具箱的简体中文本地化版本，针对 iOS 与 iPadOS 27.x 强化了写入与备份流程，部分支持 26.x。重签名时至少需要一个 App Group 权限。",
+      "subtitle": "Erosion 工具箱的简体中文本地化版本，针对 iOS 与 iPadOS 27.x 强化了写入与备份流程，部分支持 26.x。重签名时至少需要一个 App Group 权限。",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "1.0.8",
+          "date": "2026-11-28T02:48:12Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+          "size": 7081576,
+          "buildVersion": "33",
+          "localizedDescription": "## Erosion-CN v1.0.8 (Build 33) > [!IMPORTANT] > **System Compatibility / 系统兼容性提示** > - **Supported / 完整支持**：`iOS / iPadOS 27.0 – 27.2.1` and `27.3 beta 1` (`24C503*`). > - **Patched / 已封堵**：Apple patched `worse_query` starting in **`iOS 27.3 beta 2` (`24C5049d+`)**. Do **NOT** update past `27.3 beta 1` if you rely on Erosion-CN. --- ### What's New / 更新内容 1. **Dedicated \"Import Files\" (Multi-Select) & \"Import Folder\" (Recursive Copy) / 拆分「导入文件（多选）」与「导入文件夹（递归复制）」** *(Thanks to [@leopoldchou](https://github.com/leopoldchou) in [#75](https://github.com/Kianuni/Erosion-CN/issues/75) / 感谢 [",
+          "sha256": "44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6",
+          "ipaBundleIdentifier": "com.jbdotparty.Erosion"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.jbdotparty.Erosion-44186817c66b.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+        "checkedAt": "2026-12-03T10:40:08Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 3,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
+        "selector": "entry-b761797a1cf33b7d3344b62641489b4514f873bda77d5934c6c1604775746a93",
+        "sourceURL": "https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-65667c55da934e8aaa2965daa6b7b7fa",
+        "sourceURL": "https://raw.githubusercontent.com/vaeann/AltSource/main/apps.json",
+        "workflowPath": ".github/workflows/update-app-app-65667c55da934e8aaa2965daa6b7b7fa.yml"
+      }
+    },
+    {
       "name": "Beans Music",
       "catalogID": "app-b44308ad7b1345fc8e3ca661834e5d25",
       "bundleIdentifier": "com.beans.app",
