@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iosdm",
+      "catalogID": "project-1c7d60ae103aa817cd51557a684bee28",
+      "bundleIdentifier": "com.iosdm.downloader",
+      "developerName": "amiamii1983",
+      "localizedDescription": "GitHub project request: amiamii1983/iosdm.",
+      "subtitle": "GitHub project request: amiamii1983/iosdm.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-23T12:39:02Z",
+          "downloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+          "size": 1061219,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "5bcdcf3b2ac35cc86f87ece6b55fadc7007da39de78e23a9672807f06287d737",
+          "sourceAppName": "iosdm",
+          "sourceAssetName": "iosdm-iPhone.ipa",
+          "ipaBundleIdentifier": "com.iosdm.downloader",
+          "upstreamAssetURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iosdm.downloader-5bcdcf3b2ac3.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+        "checkedAt": "2026-12-03T10:36:55Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm-iPhone.ipa",
+        "sourceURL": "https://github.com/amiamii1983/iosdm"
+      },
+      "githubURL": "https://github.com/amiamii1983/iosdm",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-1c7d60ae103aa817cd51557a684bee28",
+        "sourceURL": "https://github.com/amiamii1983/iosdm",
+        "workflowPath": ".github/workflows/update-app-project-1c7d60ae103aa817cd51557a684bee28.yml"
+      }
+    },
+    {
       "name": "BrogueCE-1.15.1-zh-ios",
       "catalogID": "project-6cfa4c0ae9c4455632f727090d953f33",
       "bundleIdentifier": "com.broguece.ios-zh",
