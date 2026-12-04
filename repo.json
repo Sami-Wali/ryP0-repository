@@ -25491,10 +25491,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-e033407c47c8b0e28c042be5a0e0e06c",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/releases/tag/ios-build-109.1",
+        "configId": "project-e033407c47c8b0e28c042be5a0e0e06c",
+        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/releases/tag/ios-build-118.1",
         "workflowPath": ".github/workflows/update-app-project-e033407c47c8b0e28c042be5a0e0e06c.yml"
       },
       "backup": {
@@ -25525,12 +25525,25 @@
       "name": "horizon-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-109.1/Horizon-iOS-0.1.65-build109.1-unsigned.ipa",
-        "checkedAt": "2026-12-04T19:53:38Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-118.1/Horizon-iOS-0.1.74-build118.1-unsigned.ipa",
+        "checkedAt": "2026-12-04T23:28:53Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-build-118.1",
+          "date": "2026-12-04T23:13:07Z",
+          "downloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-118.1/Horizon-iOS-0.1.74-build118.1-unsigned.ipa",
+          "size": 56811349,
+          "sha256": "005c9646d77e8e2d9d73cf5ec4266ba4fe150a9c436ca80817df2b54ce803fa6",
+          "upstreamAssetURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-118.1/Horizon-iOS-0.1.74-build118.1-unsigned.ipa",
+          "sourceAssetName": "Horizon-iOS-0.1.74-build118.1-unsigned.ipa",
+          "sourceAppName": "Horizon",
+          "ipaBundleIdentifier": "dev.horizon.game",
+          "releaseChannel": "release",
+          "buildVersion": "118.1"
+        },
         {
           "buildVersion": "109.1",
           "date": "2026-11-19T02:09:22Z",
