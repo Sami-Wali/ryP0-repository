@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "harbor-on-ios-",
+      "catalogID": "project-33095be653f39df44da2c52f94468b8b",
+      "bundleIdentifier": "app.harbor.ios",
+      "developerName": "fslalhaitham-crypto",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Movies",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-03T18:17:40Z",
+          "downloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor/Harbor.1.ipa",
+          "size": 171889774,
+          "buildVersion": "1.0.4",
+          "releaseChannel": "release",
+          "sha256": "970a1ddb94446f8d07afa581587fe8b2ffc3cd2424e18f8ad0217cce2386df05",
+          "sourceAppName": "Harbor",
+          "sourceAssetName": "Harbor.1.ipa",
+          "ipaBundleIdentifier": "app.harbor.ios",
+          "upstreamAssetURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor/Harbor.1.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.harbor.ios-970a1ddb9444.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor/Harbor.1.ipa",
+        "checkedAt": "2026-12-04T09:03:24Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor/Harbor.1.ipa",
+        "sourceURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-"
+      },
+      "githubURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-33095be653f39df44da2c52f94468b8b",
+        "sourceURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-",
+        "workflowPath": ".github/workflows/update-app-project-33095be653f39df44da2c52f94468b8b.yml"
+      }
+    },
+    {
       "name": "Erosion-CN",
       "catalogID": "app-65667c55da934e8aaa2965daa6b7b7fa",
       "bundleIdentifier": "com.jbdotparty.Erosion",
