@@ -38455,7 +38455,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-f2abe97caae34e08b24fc5f72e7db77f",
-        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/47080321987",
+        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/47169279875",
         "workflowPath": ".github/workflows/update-app-app-f2abe97caae34e08b24fc5f72e7db77f.yml"
       },
       "backup": {
@@ -38484,12 +38484,24 @@
       "name": "LiveContainer+SideStore",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-ec23253da44fd9f6ac39db172e20c57604627baf-492b1c4fd13d.ipa",
-        "checkedAt": "2026-12-04T01:50:05Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-d1d40a318a93849938d82428c93941da7751b1e5-f4156f58eb24.ipa",
+        "checkedAt": "2026-12-04T04:02:47Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d1d40a318a93849938d82428c93941da7751b1e5",
+          "date": "2026-12-03T18:02:40Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-d1d40a318a93849938d82428c93941da7751b1e5-f4156f58eb24.ipa",
+          "size": 23997767,
+          "sha256": "f4156f58eb2412fd4539838673d7ef1939d54d12d6cd4eb28a18dd8a30bf674f",
+          "upstreamAssetURL": "https://api.github.com/repos/LiveContainer/LiveContainer/actions/artifacts/15804259615/zip",
+          "sourceAssetName": "LiveContainer+SideStore.ipa",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "3.8.14"
+        },
         {
           "version": "ec23253da44fd9f6ac39db172e20c57604627baf",
           "date": "2026-12-03T09:52:13Z",
