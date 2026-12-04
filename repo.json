@@ -31617,13 +31617,26 @@
       "name": "lsx4",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa",
-        "checkedAt": "2026-12-03T17:20:53Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-04T00:30:01Z",
+        "checkedDownloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-jit-128.9954",
+          "date": "2026-12-04T00:23:02Z",
+          "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
+          "upstreamAssetURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
+          "size": 77020574,
+          "sha256": "93bbc3be5d57a5a020e196c7bc5ea0b4ca12781108ab0c7d1cd95ebb3570394e",
+          "ipaBundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
+          "sourceAssetName": "LSX4-JIT-128.9954.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "128.9954",
+          "sourceAppName": "LSX4"
+        },
         {
           "date": "2026-11-08T00:33:06Z",
           "downloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9934/LSX4-JIT-128.9934.ipa",
