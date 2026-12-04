@@ -637,6 +637,20 @@
       "category": "Ports",
       "versions": [
         {
+          "version": "0e405cbffda16b5d176ee51b2f626d503b219d82",
+          "date": "2026-12-02T08:47:40Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-9452be9542b601f10cb20703c887b1e7-0e405cbffda16b5d176ee51b2f626d503b219d82-d324455a7436.ipa",
+          "size": 32804596,
+          "sha256": "d324455a74361f2a7d05adf97c4e198b8b87fb113a55e850ce2095e726b2ef3d",
+          "upstreamAssetURL": "https://api.github.com/repos/chrissotraidis/OpenTTDPad/actions/artifacts/15598950439/zip",
+          "sourceAssetName": "OpenTTDPad-unsigned.ipa",
+          "sourceArchiveEntry": "OpenTTDPad-unsigned.ipa",
+          "sourceAppName": "OpenTTDPad",
+          "ipaBundleIdentifier": "com.chrissotraidis.openttdpad",
+          "releaseChannel": "actions",
+          "buildVersion": "3"
+        },
+        {
           "version": "v0.2.1",
           "date": "2026-11-27T00:52:21Z",
           "downloadURL": "https://github.com/chrissotraidis/OpenTTDPad/releases/download/v0.2.1/OpenTTDPad-unsigned.ipa",
@@ -670,9 +684,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/chrissotraidis/OpenTTDPad/releases/download/v0.2.1/OpenTTDPad-unsigned.ipa",
-        "checkedAt": "2026-12-04T01:50:05Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-9452be9542b601f10cb20703c887b1e7-0e405cbffda16b5d176ee51b2f626d503b219d82-d324455a7436.ipa",
+        "checkedAt": "2026-12-04T04:27:57Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -686,7 +700,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-9452be9542b601f10cb20703c887b1e7",
-        "sourceURL": "https://github.com/chrissotraidis/OpenTTDPad",
+        "sourceURL": "https://github.com/chrissotraidis/OpenTTDPad/actions/runs/46844616733",
         "workflowPath": ".github/workflows/update-app-project-9452be9542b601f10cb20703c887b1e7.yml"
       },
       "backup": {
