@@ -1061,6 +1061,20 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "b7baf72a9c4a9852c02591003364be5720d06ed7",
+          "date": "2026-12-05T18:39:25Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-b7baf72a9c4a9852c02591003364be5720d06ed7-d9ca557471da.ipa",
+          "size": 12469308,
+          "sha256": "d9ca557471da9f5b4d6cd01a2e0db09fad9b74c00bfc4c510d136c8a9643890d",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Neroli/actions/artifacts/15948360834/zip",
+          "sourceAssetName": "Neroli-unsigned.ipa",
+          "sourceArchiveEntry": "Neroli-unsigned.ipa",
+          "sourceAppName": "Neroli",
+          "ipaBundleIdentifier": "org.jmillz269.neroli",
+          "releaseChannel": "actions",
+          "buildVersion": "0"
+        },
+        {
           "version": "d4302eb54ef9050b637653bad3de8ce125f205aa",
           "date": "2026-12-05T17:47:45Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d4302eb54ef9050b637653bad3de8ce125f205aa-d2d4d188d5af.ipa",
@@ -1191,8 +1205,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d4302eb54ef9050b637653bad3de8ce125f205aa-d2d4d188d5af.ipa",
-        "checkedAt": "2026-12-05T18:18:39Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-b7baf72a9c4a9852c02591003364be5720d06ed7-d9ca557471da.ipa",
+        "checkedAt": "2026-12-05T19:11:21Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -1207,7 +1221,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-b781558809afdd11e35bee268dbd3d9d",
-        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/47549901337",
+        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/47555000181",
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
