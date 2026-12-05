@@ -1061,6 +1061,20 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "a9d6321822d266474674f29b39293ab8a9778ddd",
+          "date": "2026-12-05T00:15:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a9d6321822d266474674f29b39293ab8a9778ddd-81103b5980a8.ipa",
+          "size": 12467055,
+          "sha256": "81103b5980a8495302f4b0a3f723de707553e4a62b7a751dd211be59cc000c8a",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Neroli/actions/artifacts/15903639401/zip",
+          "sourceAssetName": "Neroli-unsigned.ipa",
+          "sourceArchiveEntry": "Neroli-unsigned.ipa",
+          "sourceAppName": "Neroli",
+          "ipaBundleIdentifier": "org.jmillz269.neroli",
+          "releaseChannel": "actions",
+          "buildVersion": "0"
+        },
+        {
           "version": "df4524a3aa26109d3ec8fd5ad36d748ead444989",
           "date": "2026-12-02T03:14:07Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-df4524a3aa26109d3ec8fd5ad36d748ead444989-a5f2a2f257e4.ipa",
@@ -1149,9 +1163,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-df4524a3aa26109d3ec8fd5ad36d748ead444989-a5f2a2f257e4.ipa",
-        "checkedAt": "2026-12-04T19:53:38Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a9d6321822d266474674f29b39293ab8a9778ddd-81103b5980a8.ipa",
+        "checkedAt": "2026-12-05T00:37:39Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -1165,7 +1179,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-b781558809afdd11e35bee268dbd3d9d",
-        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/46801047300",
+        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/47453014778",
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
