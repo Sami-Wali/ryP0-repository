@@ -29202,13 +29202,19 @@
       "name": "Zeus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6-25.ipa",
-        "checkedAt": "2026-12-05T14:01:31Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.1-26.ipa",
+        "checkedAt": "2026-12-05T14:05:19Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.6.1",
+          "date": "2026-12-05T00:00:00Z",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6.1-26.ipa",
+          "size": 33010870
+        },
         {
           "version": "3.6",
           "date": "2026-12-03T00:00:00Z",
