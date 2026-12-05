@@ -39197,12 +39197,24 @@
       "name": "LiveContainer",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-d4f5309c64c94e4ea74bfcf1f0032d33-d1d40a318a93849938d82428c93941da7751b1e5-480cc8bfb700.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-05T06:04:13Z",
+        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-05T05:58:10Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3073442,
+          "sha256": "9f31f32a0ac0aaccfc5f603403e7197a15a79b9269d76b4f29ca8a67bdedad7f",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.15"
+        },
         {
           "version": "d1d40a318a93849938d82428c93941da7751b1e5",
           "date": "2026-12-03T18:02:40Z",
@@ -39225,18 +39237,6 @@
           "sourceAssetName": "LiveContainer.ipa",
           "ipaBundleIdentifier": "com.kdt.livecontainer",
           "releaseChannel": "actions",
-          "buildVersion": "3.8.14"
-        },
-        {
-          "version": "nightly",
-          "date": "2026-11-27T08:54:38Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 5042963,
-          "sha256": "a5555e22ed96906f9107e002aee001ed803594ea166956648765206ec1e40ede",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "sourceAssetName": "LiveContainer.ipa",
-          "releaseChannel": "nightly",
           "buildVersion": "3.8.14"
         },
         {
