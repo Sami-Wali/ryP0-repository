@@ -5815,7 +5815,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-8626e5db6200db4e70c0ff2cdbd9a479",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/47643038924",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/47645419152",
         "workflowPath": ".github/workflows/update-app-project-8626e5db6200db4e70c0ff2cdbd9a479.yml"
       },
       "backup": {
@@ -5846,13 +5846,27 @@
       "name": "ARMSX3",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-b1a29427060ab60d84487fac330b4c77235c52d8-0967a7a1c909.ipa",
-        "checkedAt": "2026-12-06T11:49:37Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-de0b714f12c723d74298b1e5c6025f45cb8108bd-7ba3963301e7.ipa",
+        "checkedAt": "2026-12-06T12:19:47Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "de0b714f12c723d74298b1e5c6025f45cb8108bd",
+          "date": "2026-12-06T11:44:35Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-de0b714f12c723d74298b1e5c6025f45cb8108bd-7ba3963301e7.ipa",
+          "size": 47263288,
+          "sha256": "7ba3963301e71f2d3fcd0b17de16342cd9d49b47bc9a0c969a2f9baf72231bdd",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/15986619465/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "13"
+        },
         {
           "version": "b1a29427060ab60d84487fac330b4c77235c52d8",
           "date": "2026-12-06T11:17:47Z",
