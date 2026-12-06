@@ -43371,13 +43371,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-        "checkedAt": "2026-12-06T02:04:27Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-06T05:03:32Z",
+        "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.7.1",
+          "date": "2026-12-06T05:02:49Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "23"
+        },
         {
           "date": "2026-11-07T08:08:32Z",
           "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
