@@ -2427,6 +2427,19 @@
       "category": "Movies",
       "versions": [
         {
+          "version": "v1.3.0",
+          "date": "2026-12-06T06:08:40Z",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.3.0/Zyx-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.3.0/Zyx-unsigned.ipa",
+          "size": 28356788,
+          "sha256": "583d268f3b0db48b4c9e6d9cb14ac8e9a424cbc24456db7775c097f9e0311ce4",
+          "ipaBundleIdentifier": "com.henrywizzrd.zyx",
+          "sourceAssetName": "Zyx-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "355",
+          "sourceAppName": "Zyx"
+        },
+        {
           "version": "beta-latest",
           "date": "2026-12-05T20:24:20Z",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
@@ -2525,9 +2538,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-        "checkedAt": "2026-12-06T02:04:27Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-06T06:13:00Z",
+        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.3.0/Zyx-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -2545,8 +2558,8 @@
         "workflowPath": ".github/workflows/update-app-project-182fdbc7eaa10055eeb95222351509a8.yml"
       },
       "bundleIdentifiers": [
-        "com.henrywizzrd.zyx.beta",
-        "com.henrywizzrd.zyx"
+        "com.henrywizzrd.zyx",
+        "com.henrywizzrd.zyx.beta"
       ],
       "backup": {
         "version": "beta-latest",
