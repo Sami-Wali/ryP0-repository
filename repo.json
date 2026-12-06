@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Lintra",
+      "catalogID": "project-7cfd5432fa3f538562ddcede981120c6",
+      "bundleIdentifier": "com.kc.ibuhs.ubuntuios",
+      "developerName": "ibuhs",
+      "localizedDescription": "GitHub project request: ibuhs/Lintra.",
+      "subtitle": "GitHub project request: ibuhs/Lintra.",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2026-12-06T00:21:52Z",
+          "downloadURL": "https://github.com/ibuhs/Lintra/releases/download/v1.5/Lintra-v1.5-SideStore.ipa",
+          "size": 5930058,
+          "buildVersion": "12",
+          "releaseChannel": "release",
+          "sha256": "c39f563e7c1c4bd83a45ad76584890ab1bc7f1e92ff4b7d86a2f370f6521486e",
+          "sourceAppName": "Lintra",
+          "sourceAssetName": "Lintra-v1.5-SideStore.ipa",
+          "ipaBundleIdentifier": "com.kc.ibuhs.ubuntuios",
+          "upstreamAssetURL": "https://github.com/ibuhs/Lintra/releases/download/v1.5/Lintra-v1.5-SideStore.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.kc.ibuhs.ubuntuios-c39f563e7c1c.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ibuhs/Lintra/releases/download/v1.5/Lintra-v1.5-SideStore.ipa",
+        "checkedAt": "2026-12-06T04:17:02Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ibuhs/Lintra/releases/download/v1.5/Lintra-v1.5-SideStore.ipa",
+        "sourceURL": "https://github.com/ibuhs/Lintra"
+      },
+      "githubURL": "https://github.com/ibuhs/Lintra",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-7cfd5432fa3f538562ddcede981120c6",
+        "sourceURL": "https://github.com/ibuhs/Lintra",
+        "workflowPath": ".github/workflows/update-app-project-7cfd5432fa3f538562ddcede981120c6.yml"
+      }
+    },
+    {
       "name": "harbor-on-ios-",
       "catalogID": "project-33095be653f39df44da2c52f94468b8b",
       "bundleIdentifier": "app.harbor.ios",
