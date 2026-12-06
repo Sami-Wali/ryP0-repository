@@ -19219,10 +19219,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-a1255b6935dfb53d078e4968cad0b510",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/OMetaVR/DiOShonored/actions/runs/39861046074",
+        "configId": "project-a1255b6935dfb53d078e4968cad0b510",
+        "sourceURL": "https://github.com/OMetaVR/DiOShonored/actions/runs/47603242153",
         "workflowPath": ".github/workflows/update-app-project-a1255b6935dfb53d078e4968cad0b510.yml"
       },
       "backup": {
@@ -19253,13 +19253,27 @@
       "name": "dioshonored",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/OMetaVR/DiOShonored/releases/download/v0.1.0-beta.3/DiOShonored-shell.ipa",
-        "checkedAt": "2026-12-06T02:04:27Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a1255b6935dfb53d078e4968cad0b510-350e5c33886946707912d23804814d51e235d648-57587937800b.ipa",
+        "checkedAt": "2026-12-06T03:46:20Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "350e5c33886946707912d23804814d51e235d648",
+          "date": "2026-12-06T03:26:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a1255b6935dfb53d078e4968cad0b510-350e5c33886946707912d23804814d51e235d648-57587937800b.ipa",
+          "size": 1517822,
+          "sha256": "57587937800b761b4a1ecca0f33b98ed2bd9ba47693744954f3d2c3378b88658",
+          "upstreamAssetURL": "https://api.github.com/repos/OMetaVR/DiOShonored/actions/artifacts/15968356624/zip",
+          "sourceAssetName": "DiOShonored-shell.ipa",
+          "sourceArchiveEntry": "DiOShonored-shell.ipa",
+          "sourceAppName": "Dishonored",
+          "ipaBundleIdentifier": "dev.dios.dishonored",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "v0.1.0-beta.3",
           "date": "2026-11-26T20:55:34Z",
