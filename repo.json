@@ -22170,10 +22170,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-4a1a129c09874263ac2e03acc0269a61",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/JMillz269/Ymir-iOS/actions/runs/40130209606",
+        "configId": "project-4a1a129c09874263ac2e03acc0269a61",
+        "sourceURL": "https://github.com/JMillz269/Ymir-iOS/actions/runs/47701435903",
         "workflowPath": ".github/workflows/update-app-project-4a1a129c09874263ac2e03acc0269a61.yml"
       },
       "backup": {
@@ -22204,13 +22204,27 @@
       "name": "Ymir-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-4a1a129c09874263ac2e03acc0269a61-76d37591586f6c468e5b626f5cdafa137259ff76-d7b07f2a1f2c.ipa",
-        "checkedAt": "2026-12-06T20:07:57Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-3fefa614aec0e526fa086c2a7456588bcdd9aa8e-6fc82df9a8cb.ipa",
+        "checkedAt": "2026-12-06T21:24:01Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3fefa614aec0e526fa086c2a7456588bcdd9aa8e",
+          "date": "2026-12-06T21:03:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-3fefa614aec0e526fa086c2a7456588bcdd9aa8e-6fc82df9a8cb.ipa",
+          "size": 10768794,
+          "sha256": "6fc82df9a8cbe51ebda4322c7c80d1e0166837e9e3fbc0be0219e3ecb4c25631",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Ymir-iOS/actions/artifacts/16010595485/zip",
+          "sourceAssetName": "ymir-ios-arm64-3fefa614.ipa",
+          "sourceArchiveEntry": "ymir-ios-arm64-3fefa614.ipa",
+          "sourceAppName": "Ymir",
+          "ipaBundleIdentifier": "io.github.jmillz269.ymir",
+          "releaseChannel": "actions",
+          "buildVersion": "0.4.2"
+        },
         {
           "buildVersion": "0.4.2",
           "date": "2026-11-04T00:57:18Z",
