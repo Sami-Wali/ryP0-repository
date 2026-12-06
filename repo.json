@@ -43147,9 +43147,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-6038fee174ab4e5cba1069c4b21efede",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/EspressU/EspressU-Emu/actions/runs/43103744691",
+        "configId": "app-6038fee174ab4e5cba1069c4b21efede",
+        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47717547359",
         "workflowPath": ".github/workflows/update-app-app-6038fee174ab4e5cba1069c4b21efede.yml"
       },
       "backup": {
@@ -43179,14 +43179,26 @@
       "localizedDescription": "",
       "name": "EspressU",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/EspressU/EspressU-Emu/releases/download/v1.5/EspressU-1.5.ipa",
-        "checkedAt": "2026-12-06T20:07:57Z",
-        "message": "EspressU-1.5.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-34b8e153d787b33ca9a5238d6c4fcb5eee1eb94c-1c5afd968058.ipa",
+        "checkedAt": "2026-12-06T23:54:40Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "34b8e153d787b33ca9a5238d6c4fcb5eee1eb94c",
+          "date": "2026-12-06T23:39:52Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-34b8e153d787b33ca9a5238d6c4fcb5eee1eb94c-1c5afd968058.ipa",
+          "size": 30004809,
+          "sha256": "1c5afd96805873a9eae1174f8c5caec4c292980f277fdce54e9d7e71839c4375",
+          "upstreamAssetURL": "https://api.github.com/repos/Amar-D3V/EspressU-Emu/actions/artifacts/16016920055/zip",
+          "sourceAssetName": "EspressU.ipa",
+          "ipaBundleIdentifier": "dev.espressu.EspressU",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "buildVersion": "1",
           "date": "2026-11-11T22:15:39Z",
