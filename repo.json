@@ -43238,7 +43238,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-6038fee174ab4e5cba1069c4b21efede",
-        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47764451989",
+        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47767272620",
         "workflowPath": ".github/workflows/update-app-app-6038fee174ab4e5cba1069c4b21efede.yml"
       },
       "backup": {
@@ -43269,13 +43269,25 @@
       "name": "EspressU",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-19991bc6d92014051a0e146c445526544239b785-87ee912a1954.ipa",
-        "checkedAt": "2026-12-07T06:48:43Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-33a297906334948c6299aec4e5458d98f9ab25db-ae6886f0a0c7.ipa",
+        "checkedAt": "2026-12-07T07:08:36Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "33a297906334948c6299aec4e5458d98f9ab25db",
+          "date": "2026-12-07T06:52:39Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-33a297906334948c6299aec4e5458d98f9ab25db-ae6886f0a0c7.ipa",
+          "size": 30006269,
+          "sha256": "ae6886f0a0c78a09a6200a62503bc35c3572884c92274a280ce17a7c8e5da60a",
+          "upstreamAssetURL": "https://api.github.com/repos/Amar-D3V/EspressU-Emu/actions/artifacts/16037316364/zip",
+          "sourceAssetName": "EspressU.ipa",
+          "ipaBundleIdentifier": "dev.espressu.EspressU",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "19991bc6d92014051a0e146c445526544239b785",
           "date": "2026-12-07T06:31:37Z",
