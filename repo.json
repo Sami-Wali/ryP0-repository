@@ -2353,6 +2353,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "ios-labs-7-2b584f3",
+          "date": "2026-12-07T15:52:18Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-7-2b584f3/Arcveil-Labs-unsigned.ipa",
+          "size": 24799830,
+          "sha256": "6c2cc22cb8adadcee8909fc7152c58900276b2fd3d52479d432aae622aa16f13",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-7-2b584f3/Arcveil-Labs-unsigned.ipa",
+          "sourceAssetName": "Arcveil-Labs-unsigned.ipa",
+          "sourceAppName": "Arcveil Labs",
+          "ipaBundleIdentifier": "com.arcveil.labs",
+          "releaseChannel": "prerelease",
+          "buildVersion": "7"
+        },
+        {
           "version": "ios-labs-6-14b8720",
           "date": "2026-12-07T14:25:58Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-6-14b8720/Arcveil-Labs-unsigned.ipa",
@@ -2529,8 +2542,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-6-14b8720/Arcveil-Labs-unsigned.ipa",
-        "checkedAt": "2026-12-07T14:55:23Z",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-7-2b584f3/Arcveil-Labs-unsigned.ipa",
+        "checkedAt": "2026-12-07T15:53:45Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -2545,7 +2558,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-labs-6-14b8720",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-labs-7-2b584f3",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
