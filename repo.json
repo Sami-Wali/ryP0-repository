@@ -2338,16 +2338,16 @@
       "versions": [
         {
           "version": "latest-ios-beta",
-          "date": "2026-12-06T22:32:54Z",
+          "date": "2026-12-07T00:17:42Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
-          "size": 24788188,
-          "sha256": "dd5809dae5a229ad0e33df43bf5ddd4fb7edbe03dfe5ccc301ed0e62141e170d",
+          "size": 24788452,
+          "sha256": "f9887d42e4d56c2abb529bcf8feafd877db17473e35cf11976c54d90985e23de",
           "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
           "sourceAssetName": "Arcveil-unsigned.ipa",
           "sourceAppName": "Arcveil",
-          "ipaBundleIdentifier": "com.gamestream.app",
+          "ipaBundleIdentifier": "com.arcveil.app",
           "releaseChannel": "beta",
-          "buildVersion": "965"
+          "buildVersion": "968"
         },
         {
           "version": "latest-ios-beta",
@@ -2410,7 +2410,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-06T22:34:04Z",
+        "checkedAt": "2026-12-07T00:18:59Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -2429,6 +2429,7 @@
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
+        "com.arcveil.app",
         "com.gamestream.app"
       ],
       "backup": {
