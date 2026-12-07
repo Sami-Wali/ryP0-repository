@@ -37334,13 +37334,26 @@
       "name": "ytkace",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-07T20:39:53Z",
-        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_21.49.5.ipa",
+        "checkedAt": "2026-12-07T20:44:49Z",
+        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: itzzace/ytkace.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.2.1",
+          "date": "2026-12-07T20:43:23Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
+          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
+          "size": 134790043,
+          "sha256": "45250a9b32a3d520389f79b864c0760aab0071dc9330f7ada32f768999a0b5ca",
+          "ipaBundleIdentifier": "com.google.ios.youtube",
+          "sourceAssetName": "YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21.33.6",
+          "sourceAppName": "YouTube"
+        },
         {
           "version": "v1.2.1",
           "date": "2026-12-07T20:38:00Z",
@@ -37352,19 +37365,6 @@
           "sourceAssetName": "YTKACE_1.2.1_YouTube_21.49.5.ipa",
           "releaseChannel": "release",
           "buildVersion": "21.49.5",
-          "sourceAppName": "YouTube"
-        },
-        {
-          "version": "v1.2.1",
-          "date": "2026-12-07T17:57:10Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 134788310,
-          "sha256": "6354481ae9c6c5a75d5426c7fe8fc5f80da22bed1450e59594ec9a553f8e6586",
-          "ipaBundleIdentifier": "com.google.ios.youtube",
-          "sourceAssetName": "YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "releaseChannel": "release",
-          "buildVersion": "21.33.6",
           "sourceAppName": "YouTube"
         },
         {
