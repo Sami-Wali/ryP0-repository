@@ -2354,16 +2354,16 @@
       "versions": [
         {
           "version": "latest-ios-beta",
-          "date": "2026-12-07T00:17:42Z",
+          "date": "2026-12-07T02:47:14Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
-          "size": 24788452,
-          "sha256": "f9887d42e4d56c2abb529bcf8feafd877db17473e35cf11976c54d90985e23de",
+          "size": 24796619,
+          "sha256": "aabeefc9c6b060cfb5c5c79fccc2f1fc46a46fd9d0b76ae9c8a59325366184ae",
           "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
           "sourceAssetName": "Arcveil-unsigned.ipa",
           "sourceAppName": "Arcveil",
           "ipaBundleIdentifier": "com.arcveil.app",
           "releaseChannel": "beta",
-          "buildVersion": "968"
+          "buildVersion": "969"
         },
         {
           "version": "latest-ios-beta",
@@ -2424,10 +2424,10 @@
       "githubProjectCard": true,
       "appType": "Daily Update",
       "status": {
-        "state": "broken",
+        "state": "healthy",
         "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-07T02:08:58Z",
-        "message": "GameStream-unsigned.ipa: Download returned HTTP 404"
+        "checkedAt": "2026-12-07T02:49:31Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
