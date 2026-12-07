@@ -44243,13 +44243,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-053944a769fb38e481f61785232c6020a7ad99f0-f3bf27e559ed.ipa",
-        "checkedAt": "2026-12-07T12:55:34Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-07T13:59:41Z",
+        "checkedDownloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "upstreamAssetURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "sha256": "bd45d0354b263db649fb6845db7c3bbc18f2dc513a5f966c6ee5c7a0bb99053a",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "sourceAssetName": "Kazumi_ios_2.4.9_no_sign.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "20409"
+        },
         {
           "version": "053944a769fb38e481f61785232c6020a7ad99f0",
           "date": "2026-12-07T12:41:57Z",
