@@ -2353,6 +2353,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "latest-ios",
+          "date": "2026-12-07T10:04:47Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
+          "size": 24796619,
+          "sha256": "aabeefc9c6b060cfb5c5c79fccc2f1fc46a46fd9d0b76ae9c8a59325366184ae",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "release",
+          "buildVersion": "969"
+        },
+        {
           "version": "ios-3.0.1",
           "date": "2026-12-07T10:02:18Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-3.0.1/Arcveil-unsigned.ipa",
@@ -2438,8 +2451,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-3.0.1/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-07T10:03:19Z",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-07T10:08:25Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -2454,7 +2467,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-3.0.1",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/latest-ios",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
