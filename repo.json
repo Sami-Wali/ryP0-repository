@@ -372,6 +372,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "v7.2",
+          "date": "2026-12-07T00:46:09Z",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "upstreamAssetURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "size": 1501595,
+          "sha256": "3b2c6044bde648d14bd46c70ed5b4be255a322e7c78b25430cb9096daa7237a8",
+          "ipaBundleIdentifier": "com.broguece.ios-zh",
+          "sourceAssetName": "BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "BrogueCE"
+        },
+        {
           "version": "1.15.1",
           "date": "2026-12-01T08:45:34Z",
           "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
@@ -392,9 +405,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-        "checkedAt": "2026-12-06T20:07:57Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-07T00:48:37Z",
+        "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v7.2/BrogueCE-1.15.1-zh-ios-unsigned-v72.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -417,7 +430,10 @@
         "sha256": "49dbc325c561f3f7b9fd043d0c6c395ebadcf80638a6f439075dc5ffb1f36c1d",
         "size": 1502796,
         "week": "2026-12-04"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.broguece.ios-zh"
+      ]
     },
     {
       "name": "Stremio Origin",
