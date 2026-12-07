@@ -43238,7 +43238,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-6038fee174ab4e5cba1069c4b21efede",
-        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47717547359",
+        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47764451989",
         "workflowPath": ".github/workflows/update-app-app-6038fee174ab4e5cba1069c4b21efede.yml"
       },
       "backup": {
@@ -43269,13 +43269,25 @@
       "name": "EspressU",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-34b8e153d787b33ca9a5238d6c4fcb5eee1eb94c-1c5afd968058.ipa",
-        "checkedAt": "2026-12-07T02:08:58Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-19991bc6d92014051a0e146c445526544239b785-87ee912a1954.ipa",
+        "checkedAt": "2026-12-07T06:48:43Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "19991bc6d92014051a0e146c445526544239b785",
+          "date": "2026-12-07T06:31:37Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-19991bc6d92014051a0e146c445526544239b785-87ee912a1954.ipa",
+          "size": 30009923,
+          "sha256": "87ee912a19543fadf4d15c05f794885e13b9961b761b1e67bd3cfe498ef38866",
+          "upstreamAssetURL": "https://api.github.com/repos/Amar-D3V/EspressU-Emu/actions/artifacts/16035114249/zip",
+          "sourceAssetName": "EspressU.ipa",
+          "ipaBundleIdentifier": "dev.espressu.EspressU",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "34b8e153d787b33ca9a5238d6c4fcb5eee1eb94c",
           "date": "2026-12-06T23:39:52Z",
