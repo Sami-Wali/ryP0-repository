@@ -30412,13 +30412,26 @@
       "name": "ico-pc",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-        "checkedAt": "2026-12-07T02:08:58Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-07T07:43:23Z",
+        "checkedDownloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.12.1",
+          "date": "2026-12-07T07:39:22Z",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.1/ico-pc-v0.12.1-ios-unsigned.ipa",
+          "size": 11349965,
+          "sha256": "0cdb992be6d4a91f4daf144a76926387322659ce33701c17ce67ba98c79d67bf",
+          "ipaBundleIdentifier": "com.defnf.icopc",
+          "sourceAssetName": "ico-pc-v0.12.1-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "0.12.1",
+          "sourceAppName": "ICO"
+        },
         {
           "version": "v0.12.0",
           "date": "2026-12-03T19:34:31Z",
