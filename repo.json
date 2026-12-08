@@ -54345,7 +54345,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "armsx2-nightly",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261205",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX2/releases/tag/nightly-20261208",
         "workflowPath": ".github/workflows/update-app-armsx2-nightly.yml"
       },
       "backup": {
@@ -54367,13 +54367,25 @@
       "name": "ARMSX2 (Nightly)",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.05-86949b87bfb2.ipa",
-        "checkedAt": "2026-12-08T08:16:05Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.08-cbf880100743.ipa",
+        "checkedAt": "2026-12-08T09:22:21Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#1B1280",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "Nightly-2026.12.08",
+          "date": "2026-12-08T09:04:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.08-cbf880100743.ipa",
+          "size": 41423407,
+          "sha256": "cbf88010074377d60c17feaec21e2263def9acd88e5902b8d812487182b9c2a7",
+          "upstreamAssetURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261208/ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
+          "sourceAssetName": "ARMSX2-nightly-20261208-fbecbf74de-iOS-arm64.ipa",
+          "ipaBundleIdentifier": "com.armsx2.ios.nightly",
+          "releaseChannel": "nightly",
+          "buildVersion": "261"
+        },
         {
           "version": "Nightly-2026.12.05",
           "date": "2026-12-05T17:48:44Z",
