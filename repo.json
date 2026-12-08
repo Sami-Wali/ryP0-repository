@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "IPA WATCH",
+      "catalogID": "project-adec8a11877e19d0780d314883319771",
+      "bundleIdentifier": "org.ipawatch.app",
+      "developerName": "ahalotaibi",
+      "localizedDescription": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
+      "subtitle": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-06T05:49:13Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
+          "size": 3443130,
+          "buildVersion": "42",
+          "releaseChannel": "release",
+          "sha256": "512c14ab13d219091cbd6bb7b0802549f37cd9220f24c5d1e8bcc8c3773d7881",
+          "sourceAppName": "IPA Watch",
+          "sourceAssetName": "IPA-Watch-1.1.0-build-42-unsigned.ipa",
+          "ipaBundleIdentifier": "org.ipawatch.app",
+          "upstreamAssetURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.ipawatch.app-512c14ab13d2.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
+        "checkedAt": "2026-12-08T02:33:13Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.1.0/IPA-Watch-1.1.0-build-42-unsigned.ipa",
+        "sourceURL": "https://github.com/ahalotaibi/IPA-Watch"
+      },
+      "githubURL": "https://github.com/ahalotaibi/IPA-Watch",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-adec8a11877e19d0780d314883319771",
+        "sourceURL": "https://github.com/ahalotaibi/IPA-Watch",
+        "workflowPath": ".github/workflows/update-app-project-adec8a11877e19d0780d314883319771.yml"
+      }
+    },
+    {
       "name": "TikiDownload",
       "catalogID": "project-6dc275c0e08d99c1b7cb90c058d53b67",
       "bundleIdentifier": "com.tiki.TikiDownload",
