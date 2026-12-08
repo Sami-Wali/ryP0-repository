@@ -43715,7 +43715,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-6038fee174ab4e5cba1069c4b21efede",
-        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/47776787291",
+        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/48054003588",
         "workflowPath": ".github/workflows/update-app-app-6038fee174ab4e5cba1069c4b21efede.yml"
       },
       "backup": {
@@ -43745,13 +43745,26 @@
       "localizedDescription": "",
       "name": "EspressU",
       "status": {
-        "state": "update-error",
-        "checkedAt": "2026-12-08T12:24:45Z",
-        "message": "Private updater: The fallback package could not be reached for public verification."
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-12ed150a31d8c9bfe61d0bb540f2c958581a156f-bd6e6489b3c4.ipa",
+        "checkedAt": "2026-12-08T12:42:31Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "12ed150a31d8c9bfe61d0bb540f2c958581a156f",
+          "date": "2026-12-08T11:52:41Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-12ed150a31d8c9bfe61d0bb540f2c958581a156f-bd6e6489b3c4.ipa",
+          "size": 30016562,
+          "sha256": "bd6e6489b3c4c2c11b8cd1d995deb9381b3a88ec706b909e9839dee9989f8708",
+          "upstreamAssetURL": "https://api.github.com/repos/Amar-D3V/EspressU-Emu/actions/artifacts/16165207504/zip",
+          "sourceAssetName": "EspressU.ipa",
+          "ipaBundleIdentifier": "dev.espressu.EspressU",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "7c20941c17bf774bdf7d89c7dc8808addc91c47c",
           "date": "2026-12-07T08:02:35Z",
