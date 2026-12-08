@@ -43745,10 +43745,9 @@
       "localizedDescription": "",
       "name": "EspressU",
       "status": {
-        "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-7c20941c17bf774bdf7d89c7dc8808addc91c47c-79dd8ab1e045.ipa",
-        "checkedAt": "2026-12-08T08:16:05Z",
-        "message": "Download is available"
+        "state": "update-error",
+        "checkedAt": "2026-12-08T12:24:45Z",
+        "message": "Private updater: The fallback package could not be reached for public verification."
       },
       "subtitle": "",
       "updatePolicy": "daily",
