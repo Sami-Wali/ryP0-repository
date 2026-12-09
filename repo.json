@@ -26810,7 +26810,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-e033407c47c8b0e28c042be5a0e0e06c",
-        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/actions/runs/48230247647",
+        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/actions/runs/48284686728",
         "workflowPath": ".github/workflows/update-app-project-e033407c47c8b0e28c042be5a0e0e06c.yml"
       },
       "backup": {
@@ -26841,12 +26841,26 @@
       "name": "horizon-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-66575dd70b74ed7f9166713873edb3ecd28e8e8e-f7c9311c693c.ipa",
-        "checkedAt": "2026-12-09T08:48:59Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-47f112bb2238d27fba245834cc2264a41fbda250-1742af325fad.ipa",
+        "checkedAt": "2026-12-09T11:53:09Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "47f112bb2238d27fba245834cc2264a41fbda250",
+          "date": "2026-12-09T10:47:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-47f112bb2238d27fba245834cc2264a41fbda250-1742af325fad.ipa",
+          "size": 56811917,
+          "sha256": "1742af325fad0ef8ac983c5ea66818c39e4972a52f2166a82cef12019e89eae3",
+          "upstreamAssetURL": "https://api.github.com/repos/Kelly-Inc/horizon-ios/actions/artifacts/16279042210/zip",
+          "sourceAssetName": "Horizon-game-unsigned.ipa",
+          "sourceArchiveEntry": "Horizon-game-unsigned.ipa",
+          "sourceAppName": "Horizon",
+          "ipaBundleIdentifier": "dev.horizon.game",
+          "releaseChannel": "actions",
+          "buildVersion": "125.1"
+        },
         {
           "version": "66575dd70b74ed7f9166713873edb3ecd28e8e8e",
           "date": "2026-12-09T04:40:31Z",
