@@ -49450,13 +49450,19 @@
       "name": "Feather",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-        "checkedAt": "2026-12-09T00:41:32Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+        "checkedAt": "2026-12-09T07:56:33Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 12598584
+        },
         {
           "buildVersion": "1",
           "date": "2026-10-01T19:31:53Z",
