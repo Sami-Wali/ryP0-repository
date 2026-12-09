@@ -2573,6 +2573,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "ios-beta-20261209-1052-a31b801",
+          "date": "2026-12-09T10:52:31Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-1052-a31b801/Arcveil-unsigned.ipa",
+          "size": 24900794,
+          "sha256": "86a33e22c5fb3e78c7d3662d3f18095cfafdfd158062f0f7ed6a46cd19e9067e",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-1052-a31b801/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1004"
+        },
+        {
           "version": "ios-beta-20261209-0721-9349fdf",
           "date": "2026-12-09T07:21:17Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-0721-9349fdf/Arcveil-unsigned.ipa",
@@ -2801,9 +2814,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-0721-9349fdf/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-09T08:48:59Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-1052-a31b801/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-09T10:53:43Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -2817,7 +2830,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261209-0721-9349fdf",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261209-1052-a31b801",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
