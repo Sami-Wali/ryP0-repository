@@ -210,6 +210,19 @@
       "category": "Movies",
       "versions": [
         {
+          "version": "4",
+          "date": "2026-12-08T16:46:03Z",
+          "downloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/4/Harbor.ipa",
+          "upstreamAssetURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/4/Harbor.ipa",
+          "size": 171909449,
+          "sha256": "ad8c3d6af4c1dd64f018f1380421dd3626345210c4bb7a6af59edb2552fb0869",
+          "ipaBundleIdentifier": "app.harbor.ios",
+          "sourceAssetName": "Harbor.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1.0.4",
+          "sourceAppName": "Harbor"
+        },
+        {
           "version": "3rdrelease",
           "date": "2026-12-04T15:14:53Z",
           "downloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/3rdrelease/Harbor.2.ipa",
@@ -243,9 +256,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/3rdrelease/Harbor.2.ipa",
-        "checkedAt": "2026-12-09T00:41:32Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-09T01:14:42Z",
+        "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/4/Harbor.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
