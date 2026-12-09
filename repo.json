@@ -26849,7 +26849,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-e033407c47c8b0e28c042be5a0e0e06c",
-        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/actions/runs/48328448485",
+        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/releases/tag/ios-build-126.1",
         "workflowPath": ".github/workflows/update-app-project-e033407c47c8b0e28c042be5a0e0e06c.yml"
       },
       "backup": {
@@ -26880,12 +26880,25 @@
       "name": "horizon-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-e3478186f8fd2ca31e7a34ec8760e7dad42eaee4-1ff71c7d939e.ipa",
-        "checkedAt": "2026-12-09T15:50:47Z",
+        "checkedDownloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-126.1/Horizon-iOS-0.1.82-build126.1-unsigned.ipa",
+        "checkedAt": "2026-12-09T17:01:25Z",
         "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-build-126.1",
+          "date": "2026-12-09T16:56:52Z",
+          "downloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-126.1/Horizon-iOS-0.1.82-build126.1-unsigned.ipa",
+          "size": 56811835,
+          "sha256": "1ff71c7d939ed1def4c327f2285319ba402dc42ca128143f45563610d5a7c8d1",
+          "upstreamAssetURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-126.1/Horizon-iOS-0.1.82-build126.1-unsigned.ipa",
+          "sourceAssetName": "Horizon-iOS-0.1.82-build126.1-unsigned.ipa",
+          "sourceAppName": "Horizon",
+          "ipaBundleIdentifier": "dev.horizon.game",
+          "releaseChannel": "release",
+          "buildVersion": "126.1"
+        },
         {
           "version": "e3478186f8fd2ca31e7a34ec8760e7dad42eaee4",
           "date": "2026-12-09T14:48:48Z",
