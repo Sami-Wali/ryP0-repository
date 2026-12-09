@@ -22687,13 +22687,26 @@
       "name": "Ymir-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-3fefa614aec0e526fa086c2a7456588bcdd9aa8e-6fc82df9a8cb.ipa",
-        "checkedAt": "2026-12-09T00:41:32Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-09T00:47:02Z",
+        "checkedDownloadURL": "https://github.com/JMillz269/Ymir-iOS/releases/download/v0.4.3/ymir-ios-arm64-3fefa614.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.4.3",
+          "date": "2026-12-08T16:29:16Z",
+          "downloadURL": "https://github.com/JMillz269/Ymir-iOS/releases/download/v0.4.3/ymir-ios-arm64-3fefa614.ipa",
+          "upstreamAssetURL": "https://github.com/JMillz269/Ymir-iOS/releases/download/v0.4.3/ymir-ios-arm64-3fefa614.ipa",
+          "size": 10768794,
+          "sha256": "6fc82df9a8cbe51ebda4322c7c80d1e0166837e9e3fbc0be0219e3ecb4c25631",
+          "ipaBundleIdentifier": "io.github.jmillz269.ymir",
+          "sourceAssetName": "ymir-ios-arm64-3fefa614.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "0.4.2",
+          "sourceAppName": "Ymir"
+        },
         {
           "version": "3fefa614aec0e526fa086c2a7456588bcdd9aa8e",
           "date": "2026-12-06T21:03:17Z",
