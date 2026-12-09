@@ -2573,6 +2573,19 @@
       "category": "Games",
       "versions": [
         {
+          "version": "ios-beta-20261209-0721-9349fdf",
+          "date": "2026-12-09T07:21:17Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-0721-9349fdf/Arcveil-unsigned.ipa",
+          "size": 24890892,
+          "sha256": "6465601e36ee2f92cfb1db70671268e93f85534bbdc7c8eee4b170542b7d7fa5",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-0721-9349fdf/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1001"
+        },
+        {
           "version": "ios-labs-9-2609b2b",
           "date": "2026-12-08T03:27:11Z",
           "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-9-2609b2b/Arcveil-Labs-unsigned.ipa",
@@ -2787,10 +2800,10 @@
       "githubProjectCard": true,
       "appType": "Daily Update",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-labs-9-2609b2b/Arcveil-Labs-unsigned.ipa",
-        "checkedAt": "2026-12-09T00:41:32Z",
-        "message": "Arcveil-Labs-unsigned.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261209-0721-9349fdf/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-09T07:53:54Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -2804,12 +2817,12 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-labs-9-2609b2b",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261209-0721-9349fdf",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "bundleIdentifiers": [
-        "com.arcveil.labs",
         "com.arcveil.app",
+        "com.arcveil.labs",
         "com.gamestream.app"
       ],
       "backup": {
