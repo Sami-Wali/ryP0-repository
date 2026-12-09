@@ -26862,7 +26862,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-e033407c47c8b0e28c042be5a0e0e06c",
-        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/releases/tag/ios-build-126.1",
+        "sourceURL": "https://github.com/Kelly-Inc/horizon-ios/actions/runs/48415034328",
         "workflowPath": ".github/workflows/update-app-project-e033407c47c8b0e28c042be5a0e0e06c.yml"
       },
       "backup": {
@@ -26893,12 +26893,26 @@
       "name": "horizon-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-126.1/Horizon-iOS-0.1.82-build126.1-unsigned.ipa",
-        "checkedAt": "2026-12-09T20:51:24Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-16d74988c52f69c9a072b0917fee4560d978168d-60f1d6b6e156.ipa",
+        "checkedAt": "2026-12-09T23:14:36Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "16d74988c52f69c9a072b0917fee4560d978168d",
+          "date": "2026-12-09T21:58:14Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e033407c47c8b0e28c042be5a0e0e06c-16d74988c52f69c9a072b0917fee4560d978168d-60f1d6b6e156.ipa",
+          "size": 56888414,
+          "sha256": "60f1d6b6e156e1d90ca05af16f6c7d9b0f7806fa401c690cd35d0139df726773",
+          "upstreamAssetURL": "https://api.github.com/repos/Kelly-Inc/horizon-ios/actions/artifacts/16342974577/zip",
+          "sourceAssetName": "Horizon-game-unsigned.ipa",
+          "sourceArchiveEntry": "Horizon-game-unsigned.ipa",
+          "sourceAppName": "Horizon",
+          "ipaBundleIdentifier": "dev.horizon.game",
+          "releaseChannel": "actions",
+          "buildVersion": "129.1"
+        },
         {
           "version": "ios-build-126.1",
           "date": "2026-12-09T16:56:52Z",
