@@ -53692,12 +53692,21 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
-        "checkedAt": "2026-12-10T02:52:35Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-10T03:14:48Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#4B8B3B",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.26.70",
+          "date": "2026-12-10T03:11:26Z",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
+          "size": 703230741,
+          "sha256": "0082a5437fcfa26799a24ffe55df087b70edb4a590754eee6d251f64f98baa1c",
+          "ipaBundleIdentifier": "com.mojang.minecraftpe",
+          "buildVersion": "1.26.70.03"
+        },
         {
           "buildVersion": "1.26.62.01",
           "date": "2026-11-05T10:10:07Z",
