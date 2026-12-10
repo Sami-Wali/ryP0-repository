@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Skyrim for iOS",
+      "catalogID": "project-45dde411c4bc5c6d83201b13500ff8ab",
+      "bundleIdentifier": "dev.fnvshim.game",
+      "developerName": "Arefaris",
+      "localizedDescription": "GitHub project request: Arefaris/skyrim-ios.",
+      "subtitle": "GitHub project request: Arefaris/skyrim-ios.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-12-04T13:52:01Z",
+          "downloadURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa",
+          "size": 54059742,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "2634b83249f8edc06e6b0c2768842851853934b7484c2cb4056ce523d1a10ab4",
+          "sourceAppName": "SKYgame",
+          "sourceAssetName": "SKYgame.ipa",
+          "ipaBundleIdentifier": "dev.fnvshim.game",
+          "upstreamAssetURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.fnvshim.game-2634b83249f8.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa",
+        "checkedAt": "2026-12-10T08:17:48Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa",
+        "sourceURL": "https://github.com/Arefaris/skyrim-ios"
+      },
+      "githubURL": "https://github.com/Arefaris/skyrim-ios",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-45dde411c4bc5c6d83201b13500ff8ab",
+        "sourceURL": "https://github.com/Arefaris/skyrim-ios",
+        "workflowPath": ".github/workflows/update-app-project-45dde411c4bc5c6d83201b13500ff8ab.yml"
+      }
+    },
+    {
       "name": "SAVEFORGE",
       "catalogID": "project-00a5904b3df4a2a8596065f1f2a8f11f",
       "bundleIdentifier": "com.github.infifunk.SAVEFORGE",
