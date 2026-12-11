@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Berserk-iOS",
+      "catalogID": "project-3686b77e5894f2e8b6470c6366af45f5",
+      "bundleIdentifier": "com.devz.berserk",
+      "developerName": "DevZer0D4Y",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-19T19:19:40Z",
+          "downloadURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+          "size": 22557049,
+          "buildVersion": "10",
+          "releaseChannel": "release",
+          "sha256": "f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00",
+          "sourceAppName": "Berserk",
+          "sourceAssetName": "Berserk-iOS-1.0.0.ipa",
+          "ipaBundleIdentifier": "com.devz.berserk",
+          "upstreamAssetURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.devz.berserk-f7d19385ce83.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+        "checkedAt": "2026-12-11T05:11:16Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+        "sourceURL": "https://github.com/DevZer0D4Y/Berserk-iOS"
+      },
+      "githubURL": "https://github.com/DevZer0D4Y/Berserk-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-3686b77e5894f2e8b6470c6366af45f5",
+        "sourceURL": "https://github.com/DevZer0D4Y/Berserk-iOS",
+        "workflowPath": ".github/workflows/update-app-project-3686b77e5894f2e8b6470c6366af45f5.yml"
+      }
+    },
+    {
       "name": "Halo3-iOS",
       "catalogID": "project-33d32a857bf2f00768f7f3205543028b",
       "bundleIdentifier": "com.devz.halo3",
