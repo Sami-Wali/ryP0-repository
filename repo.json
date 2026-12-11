@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Ounce",
+      "catalogID": "project-8937f9a13af8ce27c8cd8407b16aff2f",
+      "bundleIdentifier": "dev.ounce-nx.app",
+      "developerName": "Amar-D3V",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "0.3",
+          "date": "2026-12-10T19:30:39Z",
+          "downloadURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
+          "size": 186721922,
+          "buildVersion": "9",
+          "releaseChannel": "alpha",
+          "sha256": "831d5b5e936c151197cc76ed3bd466a699f280370ebd5cc2df929349f3466a4c",
+          "sourceAppName": "Ounce",
+          "sourceAssetName": "Ounce-v0.3.ipa",
+          "ipaBundleIdentifier": "dev.ounce-nx.app",
+          "upstreamAssetURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.ounce-nx.app-831d5b5e936c.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
+        "checkedAt": "2026-12-11T05:15:23Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
+        "sourceURL": "https://github.com/Amar-D3V/Ounce"
+      },
+      "githubURL": "https://github.com/Amar-D3V/Ounce",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-8937f9a13af8ce27c8cd8407b16aff2f",
+        "sourceURL": "https://github.com/Amar-D3V/Ounce",
+        "workflowPath": ".github/workflows/update-app-project-8937f9a13af8ce27c8cd8407b16aff2f.yml"
+      }
+    },
+    {
       "name": "Berserk-iOS",
       "catalogID": "project-3686b77e5894f2e8b6470c6366af45f5",
       "bundleIdentifier": "com.devz.berserk",
