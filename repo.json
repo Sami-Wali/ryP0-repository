@@ -44889,9 +44889,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-6038fee174ab4e5cba1069c4b21efede",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/48054003588",
+        "configId": "app-6038fee174ab4e5cba1069c4b21efede",
+        "sourceURL": "https://github.com/Amar-D3V/EspressU-Emu/actions/runs/48785295828",
         "workflowPath": ".github/workflows/update-app-app-6038fee174ab4e5cba1069c4b21efede.yml"
       },
       "backup": {
@@ -44922,13 +44922,25 @@
       "name": "EspressU",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Amar-D3V/EspressU-Emu/releases/download/v1.6/EspressU-v1.6.ipa",
-        "checkedAt": "2026-12-11T13:05:09Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-223a04578a94b00951db4e8146dc68fb78559a9f-814dbd9ddceb.ipa",
+        "checkedAt": "2026-12-11T13:07:38Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "223a04578a94b00951db4e8146dc68fb78559a9f",
+          "date": "2026-12-11T12:45:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-6038fee174ab4e5cba1069c4b21efede-223a04578a94b00951db4e8146dc68fb78559a9f-814dbd9ddceb.ipa",
+          "size": 30042859,
+          "sha256": "814dbd9ddceb920d9f8d0470b35bbfd917ba91fb74676a4c227017b04ad2c353",
+          "upstreamAssetURL": "https://api.github.com/repos/Amar-D3V/EspressU-Emu/actions/artifacts/16524645540/zip",
+          "sourceAssetName": "EspressU.ipa",
+          "ipaBundleIdentifier": "dev.espressu.EspressU",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-10T21:52:23Z",
