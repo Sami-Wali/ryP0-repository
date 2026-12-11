@@ -7095,10 +7095,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-8626e5db6200db4e70c0ff2cdbd9a479",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/48451784884",
+        "configId": "project-8626e5db6200db4e70c0ff2cdbd9a479",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/48809720072",
         "workflowPath": ".github/workflows/update-app-project-8626e5db6200db4e70c0ff2cdbd9a479.yml"
       },
       "backup": {
@@ -7129,13 +7129,27 @@
       "name": "ARMSX3",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-4a50dc205d889c4fb47dd3b9f9b494d9efeda92f-fa701759ad5f.ipa",
-        "checkedAt": "2026-12-11T13:05:09Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-40cda004ec631daeee32ae8f253960dc5dd0c56c-c691b1f7d929.ipa",
+        "checkedAt": "2026-12-11T15:41:40Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "40cda004ec631daeee32ae8f253960dc5dd0c56c",
+          "date": "2026-12-11T15:06:24Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-40cda004ec631daeee32ae8f253960dc5dd0c56c-c691b1f7d929.ipa",
+          "size": 47315700,
+          "sha256": "c691b1f7d929968862d2429e73789700bc3793c8f039c105e6d73ca6b5794ce9",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/16537154436/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "13"
+        },
         {
           "buildVersion": "13",
           "date": "2026-12-10T01:51:19Z",
