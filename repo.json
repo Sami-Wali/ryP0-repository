@@ -4149,13 +4149,26 @@
       "name": "Slay the Spire 2 Launcher",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
-        "checkedAt": "2026-12-11T13:05:09Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-11T17:33:07Z",
+        "checkedDownloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.5.0",
+          "date": "2026-12-11T17:28:33Z",
+          "downloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
+          "upstreamAssetURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.5.0/STS2Mobile-1.5.0.ipa",
+          "size": 130571364,
+          "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496",
+          "ipaBundleIdentifier": "io.github.mikemikerson.sts2mobile",
+          "sourceAssetName": "STS2Mobile-1.5.0.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8",
+          "sourceAppName": "STS2 Mobile"
+        },
         {
           "buildVersion": "7",
           "date": "2026-11-29T23:31:22Z",
