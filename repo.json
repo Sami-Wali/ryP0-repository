@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iLoaderX",
+      "catalogID": "project-c3280a565e64904b82daa079694428b3",
+      "bundleIdentifier": "com.iamgasgass.iloaderx",
+      "developerName": "iamgasgass",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Sideloading",
+      "versions": [
+        {
+          "version": "1.7.0",
+          "date": "2026-12-10T19:05:10Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+          "size": 19519335,
+          "buildVersion": "58",
+          "releaseChannel": "release",
+          "sha256": "07675004c46a12789f31573f145c229d33b9b4b984fc440e2cb16c52704d03e3",
+          "sourceAppName": "iLoader X",
+          "sourceAssetName": "iLoaderX.ipa",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.iamgasgass.iloaderx-07675004c46a.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+        "checkedAt": "2026-12-11T09:00:19Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX"
+      },
+      "githubURL": "https://github.com/iamgasgass/iLoaderX",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-c3280a565e64904b82daa079694428b3",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX",
+        "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
+      }
+    },
+    {
       "name": "JoJoASBR-iOS",
       "catalogID": "project-77f2faa4fc32986904bdfa5c95aafe73",
       "bundleIdentifier": "com.devz.jojoasbr",
