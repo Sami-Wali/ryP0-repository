@@ -110,6 +110,19 @@
       "category": "Sideloading",
       "versions": [
         {
+          "version": "v1.7.0",
+          "date": "2026-12-10T19:05:10Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
+          "size": 19598575,
+          "sha256": "37b517022b2909067094cd94ff374df8bb64f11d8e865cd712e39ea896f734e0",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "sourceAssetName": "iLoaderX.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "58",
+          "sourceAppName": "iLoader X"
+        },
+        {
           "version": "1.7.0",
           "date": "2026-12-10T19:05:10Z",
           "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
@@ -130,9 +143,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
-        "checkedAt": "2026-12-11T09:00:19Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-11T09:07:39Z",
+        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -148,7 +161,10 @@
         "configId": "project-c3280a565e64904b82daa079694428b3",
         "sourceURL": "https://github.com/iamgasgass/iLoaderX",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.iamgasgass.iloaderx"
+      ]
     },
     {
       "name": "JoJoASBR-iOS",
