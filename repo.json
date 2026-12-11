@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iBuilder",
+      "catalogID": "project-de9cf557144f97fe0fa0880f5591e828",
+      "bundleIdentifier": "dev.ibuilder.app",
+      "developerName": "Absenti",
+      "localizedDescription": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
+      "subtitle": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-09T18:20:18Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+          "size": 70949163,
+          "buildVersion": "202612091817",
+          "releaseChannel": "release",
+          "sha256": "22ad929159fe7ae06a4bfedd94a32b4de50e8edc1dcc68844b9dcfe31dff5e2a",
+          "sourceAppName": "iBuilderNX",
+          "sourceAssetName": "iBuilder-0.2.1.ipa",
+          "ipaBundleIdentifier": "dev.ibuilder.app",
+          "upstreamAssetURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.ibuilder.app-22ad929159fe.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+        "checkedAt": "2026-12-11T09:06:25Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.1/iBuilder-0.2.1.ipa",
+        "sourceURL": "https://github.com/Absenti/iBuilder"
+      },
+      "githubURL": "https://github.com/Absenti/iBuilder",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-de9cf557144f97fe0fa0880f5591e828",
+        "sourceURL": "https://github.com/Absenti/iBuilder",
+        "workflowPath": ".github/workflows/update-app-project-de9cf557144f97fe0fa0880f5591e828.yml"
+      }
+    },
+    {
       "name": "alink-apps-plus",
       "catalogID": "project-6e37ba7e0e035ea12bba11ca5b887ea0",
       "bundleIdentifier": "com.pcgger.alink.apps.plus",
