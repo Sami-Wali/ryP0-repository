@@ -39912,9 +39912,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-615d86a9e61e488c9803deb087829c90",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/37249142359",
+        "configId": "app-615d86a9e61e488c9803deb087829c90",
+        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/48781674515",
         "workflowPath": ".github/workflows/update-app-app-615d86a9e61e488c9803deb087829c90.yml"
       },
       "backup": {
@@ -39943,14 +39943,26 @@
       "localizedDescription": "",
       "name": "Air",
       "status": {
-        "checkedAt": "2026-12-11T07:04:06Z",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-c4797387ca9a81f31fdcdd2723ec1050ca35fdb3-c4e03c185919.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-599db032d7f9fbe84e3329fd926039bc5d1644db-4bc7e3d6ebd8.ipa",
+        "checkedAt": "2026-12-11T13:03:09Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "599db032d7f9fbe84e3329fd926039bc5d1644db",
+          "date": "2026-12-11T12:22:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-599db032d7f9fbe84e3329fd926039bc5d1644db-4bc7e3d6ebd8.ipa",
+          "size": 255500736,
+          "sha256": "4bc7e3d6ebd8213f0bee6abfbbd9c4d3a294a1cee718b3cc7e211c3e16dacc99",
+          "upstreamAssetURL": "https://api.github.com/repos/herbrine8403/Amethyst-iOS-MyRemastered/actions/artifacts/16522827125/zip",
+          "sourceAssetName": "com.air-devs.air-6.0.0-ios.ipa",
+          "ipaBundleIdentifier": "com.air-devs.air",
+          "releaseChannel": "actions",
+          "buildVersion": "6.0.0"
+        },
         {
           "buildVersion": "6.0.0",
           "date": "2026-10-07T05:38:09Z",
