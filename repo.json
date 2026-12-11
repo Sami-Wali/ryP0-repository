@@ -5549,9 +5549,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-4f3259077336ebfddc2921d315780b31",
-        "historySyncPending": false,
+        "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-4f3259077336ebfddc2921d315780b31",
         "sourceURL": "https://github.com/DevZer0D4Y/UT2004-iOS",
         "workflowPath": ".github/workflows/update-app-project-4f3259077336ebfddc2921d315780b31.yml"
       },
@@ -5570,9 +5570,9 @@
       "githubURL": "https://github.com/DevZer0D4Y/UT2004-iOS",
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.devz.ut04-d3a870fb7f65.png",
       "importSource": {
-        "deliveryMode": "direct-source",
-        "historyLimit": 0,
         "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
         "originURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
         "sourceURL": "https://github.com/DevZer0D4Y/UT2004-iOS"
       },
@@ -5581,24 +5581,24 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
-        "checkedAt": "2026-12-11T01:02:12Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-11T05:12:48Z",
+        "message": "Imported from verified upstream source"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "7",
+          "version": "0.1.0",
           "date": "2026-11-14T13:43:31Z",
           "downloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
-          "ipaBundleIdentifier": "com.devz.ut04",
+          "size": 47939681,
+          "buildVersion": "7",
           "releaseChannel": "release",
           "sha256": "d3a870fb7f65cbd7b26abbfaff9f0f799d39994277d08f6e426cf94552f90c7f",
-          "size": 47939681,
           "sourceAppName": "UT2004",
           "sourceAssetName": "UT2004-iOS-0.1.0-7.ipa",
-          "upstreamAssetURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
-          "version": "0.1.0"
+          "ipaBundleIdentifier": "com.devz.ut04",
+          "upstreamAssetURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa"
         }
       ]
     },
