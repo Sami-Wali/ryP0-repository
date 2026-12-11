@@ -40269,12 +40269,24 @@
       "name": "NeoFreeBird-sideloaded-X",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.11.1/NeoFreeBird-sideloaded-X_6.11.1_12.51.ipa",
-        "checkedAt": "2026-12-10T14:54:44Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-11T00:51:49Z",
+        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v7.4.2",
+          "date": "2026-12-10T22:04:15Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "upstreamAssetURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "size": 268423146,
+          "sha256": "a24c3a320daf46112878756ea5bbff9b899e04dba0eb1f8a05f95ccde12b60a9",
+          "ipaBundleIdentifier": "com.atebits.Tweetie2",
+          "sourceAssetName": "NeoFreeBird-sideloaded-X_7.4.2_12.51.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "29"
+        },
         {
           "version": "v6.11.1",
           "date": "2026-12-10T04:11:02Z",
