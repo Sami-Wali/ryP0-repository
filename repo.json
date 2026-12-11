@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "alink-apps-plus",
+      "catalogID": "project-6e37ba7e0e035ea12bba11ca5b887ea0",
+      "bundleIdentifier": "com.pcgger.alink.apps.plus",
+      "developerName": "pcgger",
+      "localizedDescription": "GitHub project request: pcgger/alink-apps-plus.",
+      "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
+      "category": "Sideloading",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-11T06:46:54Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.0-build246/ALink-Apps-Plus-1.2.0-build246.ipa",
+          "size": 579207556,
+          "buildVersion": "246",
+          "releaseChannel": "release",
+          "sha256": "4d1c4f08e32f5923048f232ce22d0b77244366c9bedbcfb176963c4679737064",
+          "sourceAppName": "ALink Apps+",
+          "sourceAssetName": "ALink-Apps-Plus-1.2.0-build246.ipa",
+          "ipaBundleIdentifier": "com.pcgger.alink.apps.plus",
+          "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.0-build246/ALink-Apps-Plus-1.2.0-build246.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.pcgger.alink.apps.plus-4d1c4f08e32f.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.0-build246/ALink-Apps-Plus-1.2.0-build246.ipa",
+        "checkedAt": "2026-12-11T09:04:40Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.0-build246/ALink-Apps-Plus-1.2.0-build246.ipa",
+        "sourceURL": "https://github.com/pcgger/alink-apps-plus"
+      },
+      "githubURL": "https://github.com/pcgger/alink-apps-plus",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-6e37ba7e0e035ea12bba11ca5b887ea0",
+        "sourceURL": "https://github.com/pcgger/alink-apps-plus",
+        "workflowPath": ".github/workflows/update-app-project-6e37ba7e0e035ea12bba11ca5b887ea0.yml"
+      }
+    },
+    {
       "name": "iLoaderX",
       "catalogID": "project-c3280a565e64904b82daa079694428b3",
       "bundleIdentifier": "com.iamgasgass.iloaderx",
