@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "MCXONE-iOS",
+      "catalogID": "project-5a41ab153a2f2e21e370f64021e39bb5",
+      "bundleIdentifier": "com.devz.mcxone",
+      "developerName": "DevZer0D4Y",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-11-30T10:37:39Z",
+          "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+          "size": 34867894,
+          "buildVersion": "3",
+          "releaseChannel": "release",
+          "sha256": "ac71990b12700fb090716cf3e33766b58fd8ffa1f6af806372bd473d37f38fa0",
+          "sourceAppName": "MCXONE",
+          "sourceAssetName": "MCXONE.ipa",
+          "ipaBundleIdentifier": "com.devz.mcxone",
+          "upstreamAssetURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.devz.mcxone-ac71990b1270.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+        "checkedAt": "2026-12-11T05:08:12Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+        "sourceURL": "https://github.com/DevZer0D4Y/MCXONE-iOS"
+      },
+      "githubURL": "https://github.com/DevZer0D4Y/MCXONE-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-5a41ab153a2f2e21e370f64021e39bb5",
+        "sourceURL": "https://github.com/DevZer0D4Y/MCXONE-iOS",
+        "workflowPath": ".github/workflows/update-app-project-5a41ab153a2f2e21e370f64021e39bb5.yml"
+      }
+    },
+    {
       "name": "inFAMOUS2-iOS",
       "catalogID": "project-f45dbde0446b8c11dc4d149500827c0a",
       "bundleIdentifier": "com.devz.infamous2",
