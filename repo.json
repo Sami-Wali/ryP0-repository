@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "keyreach",
+      "catalogID": "project-322823ee00d760a7f06f35e32df8e3d2",
+      "bundleIdentifier": "dev.keyreach.beta",
+      "developerName": "ahalotaibi",
+      "localizedDescription": "Please add KeyReach, my free Arabic–English keyboard for iPhone with 20 Kuwaiti stickers, clipboard history, favorites, and customizable themes. Please link to the official GitHub Releases so users can follow future updates.",
+      "subtitle": "Please add KeyReach, my free Arabic–English keyboard for iPhone with 20 Kuwaiti stickers, clipboard history, favorites, and customizable themes. Please link to the official GitHub Releases so users can follow future updates.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-12T08:25:49Z",
+          "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.1/KeyReach-1.0.1-unsigned.ipa",
+          "size": 2576910,
+          "buildVersion": "36",
+          "releaseChannel": "release",
+          "sha256": "81b12113dbc559d394487b2089655672e383fae31736a28f1afee65d1692a5dc",
+          "sourceAppName": "KeyReach",
+          "sourceAssetName": "KeyReach-1.0.1-unsigned.ipa",
+          "ipaBundleIdentifier": "dev.keyreach.beta",
+          "upstreamAssetURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.1/KeyReach-1.0.1-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.keyreach.beta-81b12113dbc5.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.1/KeyReach-1.0.1-unsigned.ipa",
+        "checkedAt": "2026-12-12T19:39:18Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.1/KeyReach-1.0.1-unsigned.ipa",
+        "sourceURL": "https://github.com/ahalotaibi/KeyReach-Releases"
+      },
+      "githubURL": "https://github.com/ahalotaibi/KeyReach-Releases",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-322823ee00d760a7f06f35e32df8e3d2",
+        "sourceURL": "https://github.com/ahalotaibi/KeyReach-Releases",
+        "workflowPath": ".github/workflows/update-app-project-322823ee00d760a7f06f35e32df8e3d2.yml"
+      }
+    },
+    {
       "name": "MusicSimp",
       "catalogID": "project-d6b00513affaa719af7c3a5f7764fa83",
       "bundleIdentifier": "com.maxrave.simpmusic",
