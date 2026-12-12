@@ -3847,13 +3847,26 @@
       "name": "CarCanvas",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.2/CarCanvas-v2.1.2-unsigned.ipa",
-        "checkedAt": "2026-12-11T19:08:17Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-12T16:33:33Z",
+        "checkedDownloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Powered by worse_query.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.0",
+          "date": "2026-12-12T14:59:17Z",
+          "downloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v3.0.0/CarCanvas-v3.0.0-unsigned.ipa",
+          "size": 824336,
+          "sha256": "c60fa15b9e8708bf3f79d3ac484d0f6dd00757f42a121d9eed306fbd13becb70",
+          "ipaBundleIdentifier": "com.carcanvas.wq",
+          "sourceAssetName": "CarCanvas-v3.0.0-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8",
+          "sourceAppName": "CarCanvas"
+        },
         {
           "buildVersion": "7",
           "date": "2026-11-18T07:06:55Z",
