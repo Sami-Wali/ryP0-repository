@@ -48385,13 +48385,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-        "checkedAt": "2026-12-11T19:08:17Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-12T16:53:18Z",
+        "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.5",
+          "date": "2026-12-12T16:11:47Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
+          "size": 260357,
+          "sha256": "12e03b3fe44eff7a5daff4d4bea4e460a27714284c6b4c92a80ea5a57ba7c036",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "sourceAssetName": "airbeep-v3.0.5-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "19"
+        },
         {
           "buildVersion": "10",
           "date": "2026-10-19T11:35:11Z",
