@@ -16263,13 +16263,26 @@
       },
       "name": "WQFiles",
       "status": {
-        "checkedAt": "2026-12-12T17:05:46Z",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.62/WQFiles.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedAt": "2026-12-12T20:15:01Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.63",
+          "date": "2026-12-12T20:11:37Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.63/WQFiles.ipa",
+          "size": 3775340,
+          "sha256": "bd2234ae3d9b7874cd0757e204a932d3c74a4ea6876bf72cbc8cd2b094289d63",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "135",
+          "sourceAppName": "WQ Files"
+        },
         {
           "buildVersion": "133",
           "date": "2026-12-12T16:02:27Z",
