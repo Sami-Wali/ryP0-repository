@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "MusicSimp",
+      "catalogID": "project-d6b00513affaa719af7c3a5f7764fa83",
+      "bundleIdentifier": "com.maxrave.simpmusic",
+      "developerName": "maxrave-dev",
+      "localizedDescription": "A cross-platform music app using YouTube Music for backend",
+      "subtitle": "A cross-platform music app using YouTube Music for backend",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "2.8.0",
+          "date": "2026-12-12T10:26:05Z",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
+          "size": 33894555,
+          "buildVersion": "65",
+          "releaseChannel": "release",
+          "sha256": "febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c",
+          "sourceAppName": "SimpMusic",
+          "sourceAssetName": "SimpMusic-2.8.0-d210293-unsigned.ipa",
+          "ipaBundleIdentifier": "com.maxrave.simpmusic",
+          "upstreamAssetURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.maxrave.simpmusic-febd13a14e62.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
+        "checkedAt": "2026-12-12T17:11:32Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
+        "sourceURL": "https://github.com/maxrave-dev/SimpMusic"
+      },
+      "githubURL": "https://github.com/maxrave-dev/SimpMusic",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-d6b00513affaa719af7c3a5f7764fa83",
+        "sourceURL": "https://github.com/maxrave-dev/SimpMusic",
+        "workflowPath": ".github/workflows/update-app-project-d6b00513affaa719af7c3a5f7764fa83.yml"
+      }
+    },
+    {
       "appType": "Daily Update",
       "automation": {
         "configId": "project-de9cf557144f97fe0fa0880f5591e828",
