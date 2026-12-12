@@ -3599,9 +3599,9 @@
       },
       "bundleIdentifier": "com.henrywizzrd.zyx",
       "bundleIdentifiers": [
+        "com.henrywizzrd.zyx",
         "com.henrywizzrd.zyx.lab",
-        "com.henrywizzrd.zyx.beta",
-        "com.henrywizzrd.zyx"
+        "com.henrywizzrd.zyx.beta"
       ],
       "catalogID": "project-182fdbc7eaa10055eeb95222351509a8",
       "category": "Movies",
@@ -3619,14 +3619,27 @@
       "localizedDescription": "ZYX music which change your way listening and using music app",
       "name": "ZYX",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/lab-latest/ZYX-Lab-unsigned.ipa",
-        "checkedAt": "2026-12-11T19:08:17Z",
-        "message": "ZYX-Lab-unsigned.ipa: Download returned HTTP 404"
+        "state": "healthy",
+        "checkedAt": "2026-12-12T16:35:27Z",
+        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.4.0/Zyx-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "ZYX music which change your way listening and using music app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.4.0",
+          "date": "2026-12-12T10:35:05Z",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.4.0/Zyx-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.4.0/Zyx-unsigned.ipa",
+          "size": 44498514,
+          "sha256": "fac896f2bbd4db1f8fc4a40140fa8876e235c6b13f501f9042737e4f8d907fae",
+          "ipaBundleIdentifier": "com.henrywizzrd.zyx",
+          "sourceAssetName": "Zyx-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "581",
+          "sourceAppName": "Zyx"
+        },
         {
           "buildVersion": "358",
           "date": "2026-12-07T04:23:06Z",
