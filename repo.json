@@ -45964,9 +45964,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-example-kazumi-364d8606",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/48723681843",
+        "configId": "com-example-kazumi-364d8606",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/48994198322",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -45992,14 +45992,26 @@
       "localizedDescription": "GitHub project request: Predidit/Kazumi.",
       "name": "Kazumi",
       "status": {
-        "state": "update-error",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-4f30294674c3d8c08d41eb61d35242ce0c458692-4cab432a3192.ipa",
-        "checkedAt": "2026-12-12T17:05:46Z",
-        "message": "Private updater: GitHub API closed connection before completing its response."
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-6fe5e7fb422db0b91c0c0342c6495040d4eb2d84-16aac353d85c.ipa",
+        "checkedAt": "2026-12-12T17:09:50Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "6fe5e7fb422db0b91c0c0342c6495040d4eb2d84",
+          "date": "2026-12-12T15:54:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-6fe5e7fb422db0b91c0c0342c6495040d4eb2d84-16aac353d85c.ipa",
+          "size": 30551942,
+          "sha256": "16aac353d85c05d9e87888f198aa7707659d0e314f047ef67ed87d221f0608a6",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/16625277386/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20409"
+        },
         {
           "buildVersion": "20409",
           "date": "2026-12-11T05:50:24Z",
