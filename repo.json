@@ -32111,10 +32111,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-2b683ab30368a9600fd53fe715fbcda5",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/nathanialf/ico-pc/actions/runs/47184744866",
+        "configId": "project-2b683ab30368a9600fd53fe715fbcda5",
+        "sourceURL": "https://github.com/nathanialf/ico-pc/actions/runs/49018902751",
         "workflowPath": ".github/workflows/update-app-project-2b683ab30368a9600fd53fe715fbcda5.yml"
       },
       "backup": {
@@ -32144,14 +32144,28 @@
       "localizedDescription": "",
       "name": "ico-pc",
       "status": {
-        "checkedAt": "2026-12-12T17:05:46Z",
-        "checkedDownloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.3/ico-pc-v0.12.3-ios-unsigned.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
+        "checkedAt": "2026-12-12T20:02:34Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "9c8a8461a8aecf8b7a94e2320bf91205ba284864",
+          "date": "2026-12-12T19:53:44Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-9c8a8461a8aecf8b7a94e2320bf91205ba284864-3391e204b6c3.ipa",
+          "size": 11561074,
+          "sha256": "3391e204b6c3bebae02b910c7792feb072c613177eccba60dbf139f641f11547",
+          "upstreamAssetURL": "https://api.github.com/repos/nathanialf/ico-pc/actions/artifacts/16636455713/zip",
+          "sourceAssetName": "ico-pc-v0.12.4-ios-unsigned.ipa",
+          "sourceArchiveEntry": "ico-pc-v0.12.4-ios-unsigned.ipa",
+          "sourceAppName": "ICO",
+          "ipaBundleIdentifier": "com.defnf.icopc",
+          "releaseChannel": "actions",
+          "buildVersion": "0.12.4"
+        },
         {
           "buildVersion": "0.12.3",
           "date": "2026-12-10T23:27:13Z",
