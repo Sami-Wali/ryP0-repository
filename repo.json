@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iDream",
+      "catalogID": "project-549006c08d5184bfd18182254cdb1f26",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "JacobSalih",
+      "localizedDescription": "GitHub project request: JacobSalih/iDream.",
+      "subtitle": "GitHub project request: JacobSalih/iDream.",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "0.0.2",
+          "date": "2026-12-11T13:48:38Z",
+          "downloadURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.2/iDream-v0.0.2.ipa",
+          "size": 13388305,
+          "buildVersion": "193",
+          "releaseChannel": "release",
+          "sha256": "d6fdd0b8b849ac432a151faa9c86ac2c592d51c0bbbcc544b8c5b83ee620fb17",
+          "sourceAppName": "iDream",
+          "sourceAssetName": "iDream-v0.0.2.ipa",
+          "ipaBundleIdentifier": "com.henge.app",
+          "upstreamAssetURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.2/iDream-v0.0.2.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.henge.app-d6fdd0b8b849.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.2/iDream-v0.0.2.ipa",
+        "checkedAt": "2026-12-12T19:40:30Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.2/iDream-v0.0.2.ipa",
+        "sourceURL": "https://github.com/JacobSalih/iDream"
+      },
+      "githubURL": "https://github.com/JacobSalih/iDream",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-549006c08d5184bfd18182254cdb1f26",
+        "sourceURL": "https://github.com/JacobSalih/iDream",
+        "workflowPath": ".github/workflows/update-app-project-549006c08d5184bfd18182254cdb1f26.yml"
+      }
+    },
+    {
       "name": "keyreach",
       "catalogID": "project-322823ee00d760a7f06f35e32df8e3d2",
       "bundleIdentifier": "dev.keyreach.beta",
