@@ -47480,9 +47480,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-aidoku-aidoku-c3112316",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Aidoku/Aidoku/actions/runs/46500862894",
+        "configId": "app-aidoku-aidoku-c3112316",
+        "sourceURL": "https://github.com/Aidoku/Aidoku/actions/runs/49055132783",
         "workflowPath": ".github/workflows/update-app-app-aidoku-aidoku-c3112316.yml"
       },
       "backup": {
@@ -47509,13 +47509,25 @@
       "name": "Aidoku",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-40e3311a597e2debfb1b530da63b883248a68a04-98ecc4e5da53.ipa",
-        "checkedAt": "2026-12-12T23:07:01Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-6edd9e967011b6e9243efe88ea52e3babcb1e249-72b694600b5c.ipa",
+        "checkedAt": "2026-12-13T02:27:06Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "Manga reading app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "6edd9e967011b6e9243efe88ea52e3babcb1e249",
+          "date": "2026-12-13T02:12:35Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-6edd9e967011b6e9243efe88ea52e3babcb1e249-72b694600b5c.ipa",
+          "size": 14826014,
+          "sha256": "72b694600b5cafb852ee60331024e7d70e4ff44deeab53362d7a957bc294ec3e",
+          "upstreamAssetURL": "https://api.github.com/repos/Aidoku/Aidoku/actions/artifacts/16651731607/zip",
+          "sourceAssetName": "Aidoku-iOS_nightly-6edd9e9.ipa",
+          "ipaBundleIdentifier": "app.aidoku.Aidoku",
+          "releaseChannel": "actions",
+          "buildVersion": "2"
+        },
         {
           "buildVersion": "2",
           "date": "2026-11-30T19:57:34Z",
