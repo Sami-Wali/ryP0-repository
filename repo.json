@@ -49098,7 +49098,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-linkpass888-airbeep-97a0139d",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49115398666",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49122366246",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49125,13 +49125,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-45e38f0bbfd46d6a02db8161e7ecafa4a0dc8067-45d3bc3e7ea6.ipa",
-        "checkedAt": "2026-12-13T13:31:31Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-a4363c0481c087e5f37731b2716bfb25b85cd41e-b5ab81375759.ipa",
+        "checkedAt": "2026-12-13T16:15:07Z",
         "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "a4363c0481c087e5f37731b2716bfb25b85cd41e",
+          "date": "2026-12-13T14:35:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-a4363c0481c087e5f37731b2716bfb25b85cd41e-b5ab81375759.ipa",
+          "size": 273827,
+          "sha256": "b5ab8137575958fa1068e6da05fd7b31ffadf1bb4229745d14587254db8633d3",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16679049233/zip",
+          "sourceAssetName": "airbeep-v3.0.5-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "24"
+        },
         {
           "version": "45e38f0bbfd46d6a02db8161e7ecafa4a0dc8067",
           "date": "2026-12-13T13:27:39Z",
