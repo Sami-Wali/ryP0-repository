@@ -48978,7 +48978,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-linkpass888-airbeep-97a0139d",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49104899858",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49105594671",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49005,13 +49005,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-1f27c385943d371316efa9fa88664d321cf1959c-6ba4c750e7e2.ipa",
-        "checkedAt": "2026-12-13T11:41:48Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-f4aa19598113b51cf9bfeaf04f6090b924dab609-08c0126691dd.ipa",
+        "checkedAt": "2026-12-13T11:51:48Z",
         "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "f4aa19598113b51cf9bfeaf04f6090b924dab609",
+          "date": "2026-12-13T11:46:19Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-f4aa19598113b51cf9bfeaf04f6090b924dab609-08c0126691dd.ipa",
+          "size": 261113,
+          "sha256": "08c0126691ddb7e764841c9270636718791e3b9254fd8e7943f142ee02348694",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16673016002/zip",
+          "sourceAssetName": "airbeep-v3.0.5-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "21"
+        },
         {
           "version": "1f27c385943d371316efa9fa88664d321cf1959c",
           "date": "2026-12-13T11:38:48Z",
