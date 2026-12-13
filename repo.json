@@ -48976,9 +48976,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-linkpass888-airbeep-97a0139d",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/37568916814",
+        "configId": "com-linkpass888-airbeep-97a0139d",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49104899858",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49005,13 +49005,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-        "checkedAt": "2026-12-13T11:09:29Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-1f27c385943d371316efa9fa88664d321cf1959c-6ba4c750e7e2.ipa",
+        "checkedAt": "2026-12-13T11:41:48Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1f27c385943d371316efa9fa88664d321cf1959c",
+          "date": "2026-12-13T11:38:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-1f27c385943d371316efa9fa88664d321cf1959c-6ba4c750e7e2.ipa",
+          "size": 260929,
+          "sha256": "6ba4c750e7e2b467102d8b5eabb90a939092316367a2ecb8adcb474f1c327b65",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16672153278/zip",
+          "sourceAssetName": "airbeep-v3.0.5-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "20"
+        },
         {
           "buildVersion": "19",
           "date": "2026-12-12T16:11:47Z",
