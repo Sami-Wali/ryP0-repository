@@ -47482,7 +47482,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-aidoku-aidoku-c3112316",
-        "sourceURL": "https://github.com/Aidoku/Aidoku/actions/runs/49055580976",
+        "sourceURL": "https://github.com/Aidoku/Aidoku/actions/runs/49056924416",
         "workflowPath": ".github/workflows/update-app-app-aidoku-aidoku-c3112316.yml"
       },
       "backup": {
@@ -47509,13 +47509,25 @@
       "name": "Aidoku",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-53d542a6b908688a23eca83331d5e9e21dc12a0b-f00378b5bcc1.ipa",
-        "checkedAt": "2026-12-13T02:32:03Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-6e13b9c68374a02bbbaaf3b864e03220500c9052-bc69e0cdd3b7.ipa",
+        "checkedAt": "2026-12-13T02:47:11Z",
         "message": "Updated by private automation"
       },
       "subtitle": "Manga reading app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "6e13b9c68374a02bbbaaf3b864e03220500c9052",
+          "date": "2026-12-13T02:33:04Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-6e13b9c68374a02bbbaaf3b864e03220500c9052-bc69e0cdd3b7.ipa",
+          "size": 14828139,
+          "sha256": "bc69e0cdd3b7f4d7ac0296d02edfa4b6bbdce852559628d2a5fc664c57a50d68",
+          "upstreamAssetURL": "https://api.github.com/repos/Aidoku/Aidoku/actions/artifacts/16652297111/zip",
+          "sourceAssetName": "Aidoku-iOS_nightly-6e13b9c.ipa",
+          "ipaBundleIdentifier": "app.aidoku.Aidoku",
+          "releaseChannel": "actions",
+          "buildVersion": "2"
+        },
         {
           "version": "53d542a6b908688a23eca83331d5e9e21dc12a0b",
           "date": "2026-12-13T02:17:41Z",
