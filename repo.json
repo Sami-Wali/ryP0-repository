@@ -3914,13 +3914,26 @@
       "name": "ForceDuoApp",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.0/ForceDuo-2.0-unsigned.ipa",
-        "checkedAt": "2026-12-13T17:10:30Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-13T18:01:13Z",
+        "checkedDownloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: 34306/ForceDuoApp.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.1",
+          "date": "2026-12-13T17:56:08Z",
+          "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+          "size": 534724,
+          "sha256": "11d8cfb16e0d31b62dd092ac964807b9c4ee5651273b5ebd055b8e582ac2f24c",
+          "ipaBundleIdentifier": "com.34306.forceDuo",
+          "sourceAssetName": "ForceDuo-2.1-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "3",
+          "sourceAppName": "Force Duo"
+        },
         {
           "version": "2.0",
           "date": "2026-12-13T16:29:23Z",
