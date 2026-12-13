@@ -4707,10 +4707,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-89b3469310d84696450242e02fa33d5b",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.21.1",
+        "configId": "project-89b3469310d84696450242e02fa33d5b",
+        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.22.0",
         "workflowPath": ".github/workflows/update-app-project-89b3469310d84696450242e02fa33d5b.yml"
       },
       "backup": {
@@ -4741,13 +4741,26 @@
       "name": "Cartouche",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.21.1/Cartouche-0.21.1.ipa",
-        "checkedAt": "2026-12-13T11:09:29Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0-Own-Certificate.ipa",
+        "checkedAt": "2026-12-13T12:27:11Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.22.0",
+          "date": "2026-12-13T12:22:53Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0-Own-Certificate.ipa",
+          "size": 28413150,
+          "sha256": "201be07b4759d6f17fcfeab4b497399425d04332761d03860c501a8ebdddfea0",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0-Own-Certificate.ipa",
+          "sourceAssetName": "Cartouche-0.22.0-Own-Certificate.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.22.0"
+        },
         {
           "buildVersion": "0.21.1",
           "date": "2026-12-10T15:08:43Z",
