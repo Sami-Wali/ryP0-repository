@@ -46565,9 +46565,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-example-kazumi-364d8606",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/49048291629",
+        "configId": "com-example-kazumi-364d8606",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/49125448696",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -46594,13 +46594,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-13T11:53:10Z",
-        "checkedDownloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
+        "checkedAt": "2026-12-13T16:16:18Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "af4374704539f7a5702fed786660fa0b36969b5c",
+          "date": "2026-12-13T15:05:21Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-af4374704539f7a5702fed786660fa0b36969b5c-fd96e6390026.ipa",
+          "size": 30687616,
+          "sha256": "fd96e639002638136b9b9ba7b87acfb26b60b5ab0d2f71a55f6123904bc9c5ef",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/16680464584/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20500"
+        },
         {
           "version": "2.5.0",
           "date": "2026-12-13T11:51:25Z",
