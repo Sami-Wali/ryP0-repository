@@ -22245,13 +22245,26 @@
       "name": "AltLoad",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-13T16:07:01Z",
-        "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.0/AltLoad.ipa",
+        "checkedAt": "2026-12-13T16:26:15Z",
+        "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.3.1",
+          "date": "2026-12-13T16:20:55Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "upstreamAssetURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.3.1/AltLoad.ipa",
+          "size": 12843834,
+          "sha256": "391ed19b53d5e0f7cd3fffb66141e7ceee404e74a51e2d43ea12b77c19e640c9",
+          "ipaBundleIdentifier": "com.mirazbakis.altload",
+          "sourceAssetName": "AltLoad.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "22",
+          "sourceAppName": "AltLoad"
+        },
         {
           "version": "v2.3.0",
           "date": "2026-12-13T15:44:55Z",
