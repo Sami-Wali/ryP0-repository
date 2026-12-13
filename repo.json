@@ -2071,13 +2071,26 @@
       "name": "NusaNX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-        "checkedAt": "2026-12-12T23:07:01Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-13T03:30:29Z",
+        "checkedDownloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "NusaNX-0.4",
+          "date": "2026-12-13T03:28:35Z",
+          "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+          "upstreamAssetURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.4/NusaNX.0.4.ipa",
+          "size": 12293158,
+          "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8",
+          "ipaBundleIdentifier": "com.nusanx.studio",
+          "sourceAssetName": "NusaNX.0.4.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "40",
+          "sourceAppName": "NusaNX"
+        },
         {
           "buildVersion": "4",
           "date": "2026-11-29T11:54:38Z",
