@@ -49029,7 +49029,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-linkpass888-airbeep-97a0139d",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49107413297",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49114069043",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49056,13 +49056,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-1e7cb0002bdeafee4a0df57847bf0ef8e9d46e73-c1b4b5ed2df4.ipa",
-        "checkedAt": "2026-12-13T12:11:47Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-f523619118446ac23d71e770c8c7de3000307f9e-99802f294a9c.ipa",
+        "checkedAt": "2026-12-13T13:16:38Z",
         "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "f523619118446ac23d71e770c8c7de3000307f9e",
+          "date": "2026-12-13T13:14:32Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-f523619118446ac23d71e770c8c7de3000307f9e-99802f294a9c.ipa",
+          "size": 260861,
+          "sha256": "99802f294a9c9a25523920be2bd38bac91aeb02ceb58d9fd308bc0a19d215a2c",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16676635218/zip",
+          "sourceAssetName": "airbeep-v3.0.5-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "23"
+        },
         {
           "version": "1e7cb0002bdeafee4a0df57847bf0ef8e9d46e73",
           "date": "2026-12-13T12:05:54Z",
