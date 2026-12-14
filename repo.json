@@ -49427,13 +49427,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-b1a6b4165a1d9df46c1e8eeb4b00055fc7edc32a-4ce1bdf855e1.ipa",
-        "checkedAt": "2026-12-14T07:22:24Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-14T07:27:12Z",
+        "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987,
+          "sha256": "d5845be656c55a4b283a049c9d84f690ca3f27c0b7259d68d675a2e4e7dc619e",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "sourceAssetName": "airbeep-v3.0.7-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "26"
+        },
         {
           "version": "b1a6b4165a1d9df46c1e8eeb4b00055fc7edc32a",
           "date": "2026-12-14T07:19:07Z",
