@@ -37074,7 +37074,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-1ff0e3ae75e3d0da72d39e2cd4ac5d09",
-        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/49212714918",
+        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/49214208213",
         "workflowPath": ".github/workflows/update-app-project-1ff0e3ae75e3d0da72d39e2cd4ac5d09.yml"
       },
       "backup": {
@@ -37106,13 +37106,26 @@
       "name": "PiliPlus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1002a58fa27e106e74615b6176ef88e10ae37633-58c952c366bf.ipa",
-        "checkedAt": "2026-12-14T04:49:23Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
+        "checkedAt": "2026-12-14T04:59:24Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d1fdfa18618360f85386334789d20c58a169647a",
+          "date": "2026-12-14T04:42:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
+          "size": 25119556,
+          "sha256": "6e6319ca4f1e22487e1827fb4667679c91b46e3cebeb3b39555f835bab649a47",
+          "upstreamAssetURL": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/actions/artifacts/16718770613/zip",
+          "sourceAssetName": "PiliPlus_ios_2.2.1+5680.ipa",
+          "sourceAppName": "PiliPlus",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "releaseChannel": "actions",
+          "buildVersion": "5680"
+        },
         {
           "version": "1002a58fa27e106e74615b6176ef88e10ae37633",
           "date": "2026-12-14T04:30:02Z",
