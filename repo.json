@@ -54849,9 +54849,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "software-iridium-b8778bc6",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/intraducine/iridium/actions/runs/44234629355",
+        "configId": "software-iridium-b8778bc6",
+        "sourceURL": "https://github.com/intraducine/iridium/actions/runs/49320491597",
         "workflowPath": ".github/workflows/update-app-software-iridium-b8778bc6.yml"
       },
       "backup": {
@@ -54877,13 +54877,25 @@
       "name": "Iridium",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/software-iridium-b8778bc6-ecb4a63ea25d7b0f66715ef7a7cb1afd62a10d87-d1e9c02cfdc9.ipa",
-        "checkedAt": "2026-12-14T11:36:54Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/software-iridium-b8778bc6-ceb15959d76982974579d6c0b6487258f7587948-034901571c8a.ipa",
+        "checkedAt": "2026-12-14T18:55:11Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ceb15959d76982974579d6c0b6487258f7587948",
+          "date": "2026-12-14T15:21:08Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/software-iridium-b8778bc6-ceb15959d76982974579d6c0b6487258f7587948-034901571c8a.ipa",
+          "size": 245416723,
+          "sha256": "034901571c8a686ec89c9d38161ea7657a296568182948793688e21658f9b54c",
+          "upstreamAssetURL": "https://api.github.com/repos/intraducine/iridium/actions/artifacts/16779312194/zip",
+          "sourceAssetName": "Iridium-unsigned.ipa",
+          "ipaBundleIdentifier": "software.iridium",
+          "releaseChannel": "actions",
+          "buildVersion": "231.1"
+        },
         {
           "buildVersion": "221.1",
           "date": "2026-11-18T04:03:15Z",
