@@ -4088,24 +4088,24 @@
       "name": "ZYX",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-14T12:12:30Z",
         "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-        "checkedAt": "2026-12-14T11:36:54Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "ZYX music which change your way listening and using music app",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "ios-native-latest",
-          "date": "2026-12-14T11:26:25Z",
+          "date": "2026-12-14T12:10:36Z",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-          "size": 2727494,
-          "sha256": "5eaee347aa12f0f28611c03f8bb6f5558c5d5c7a6aced0266d946765414f7088",
+          "size": 2760348,
+          "sha256": "1db36cebfc8d174c35992e42a2793208522ab287be0776a37eb93b49ad1ecb95",
           "ipaBundleIdentifier": "com.henrywizzrd.zyx.ios",
           "sourceAssetName": "ZYX-iOS-native-unsigned.ipa",
           "releaseChannel": "prerelease",
-          "buildVersion": "69",
+          "buildVersion": "75",
           "sourceAppName": "ZYX iOS"
         },
         {
