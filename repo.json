@@ -49640,7 +49640,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-linkpass888-airbeep-97a0139d",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49234176420",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49341941619",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49667,13 +49667,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
-        "checkedAt": "2026-12-14T11:36:54Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-ce950e1139759b5ce1d0435b311ab2cc4db2bb64-0377808d49ff.ipa",
+        "checkedAt": "2026-12-14T18:48:02Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ce950e1139759b5ce1d0435b311ab2cc4db2bb64",
+          "date": "2026-12-14T16:59:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-ce950e1139759b5ce1d0435b311ab2cc4db2bb64-0377808d49ff.ipa",
+          "size": 258104,
+          "sha256": "0377808d49ffaaca643a2934ea3d46c8cade2f6d960d8a621971a2d266bb80a9",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16794368960/zip",
+          "sourceAssetName": "airbeep-v3.0.7-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "26"
+        },
         {
           "version": "v3.0.7",
           "date": "2026-12-14T07:24:35Z",
