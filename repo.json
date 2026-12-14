@@ -20398,8 +20398,8 @@
       "bundleIdentifier": "io.github.ttyd-port.us",
       "bundleIdentifiers": [
         "io.github.ttyd-port.eu",
-        "io.github.ttyd-port.jp",
-        "io.github.ttyd-port.us"
+        "io.github.ttyd-port.us",
+        "io.github.ttyd-port.jp"
       ],
       "catalogID": "project-713f4cdc36162e2464f8f7265c298b5b",
       "category": "Ports",
@@ -20418,13 +20418,91 @@
       "name": "paper-cut",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-eu-ios-unsigned.ipa",
-        "checkedAt": "2026-12-14T11:36:54Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-14T12:57:54Z",
+        "checkedDownloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-eu-ios-unsigned.ipa",
+          "size": 180393,
+          "sha256": "b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961",
+          "ipaBundleIdentifier": "io.github.ttyd-port.eu",
+          "sourceAssetName": "papercut-0.7.0-eu-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut (EU)"
+        },
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-ios-unsigned.ipa",
+          "size": 90807113,
+          "sha256": "df5d748962203017aed796778d0caee5dac9de3f8c728e5e398b29710a580ec4",
+          "ipaBundleIdentifier": "io.github.ttyd-port.us",
+          "sourceAssetName": "papercut-0.7.0-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut"
+        },
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-jp-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-jp-ios-unsigned.ipa",
+          "size": 180394,
+          "sha256": "df5954a6da55cce270dd611480777b3b73595b1b000b715599f7dea44ed17502",
+          "ipaBundleIdentifier": "io.github.ttyd-port.jp",
+          "sourceAssetName": "papercut-0.7.0-jp-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut (JP)"
+        },
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-move-from-eu-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-move-from-eu-ios-unsigned.ipa",
+          "size": 180393,
+          "sha256": "b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961",
+          "ipaBundleIdentifier": "io.github.ttyd-port.eu",
+          "sourceAssetName": "papercut-0.7.0-move-from-eu-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut (EU)"
+        },
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-move-from-jp-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-move-from-jp-ios-unsigned.ipa",
+          "size": 180394,
+          "sha256": "df5954a6da55cce270dd611480777b3b73595b1b000b715599f7dea44ed17502",
+          "ipaBundleIdentifier": "io.github.ttyd-port.jp",
+          "sourceAssetName": "papercut-0.7.0-move-from-jp-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut (JP)"
+        },
+        {
+          "version": "v0.7.0",
+          "date": "2026-12-14T12:50:42Z",
+          "downloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-us-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.0/papercut-0.7.0-us-ios-unsigned.ipa",
+          "size": 90807113,
+          "sha256": "df5d748962203017aed796778d0caee5dac9de3f8c728e5e398b29710a580ec4",
+          "ipaBundleIdentifier": "io.github.ttyd-port.us",
+          "sourceAssetName": "papercut-0.7.0-us-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "10",
+          "sourceAppName": "Paper Cut"
+        },
         {
           "buildVersion": "10",
           "date": "2026-11-28T18:23:10Z",
