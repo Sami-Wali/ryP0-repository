@@ -46833,7 +46833,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/49139051230",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/49217113500",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -46860,13 +46860,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-eaabbe8ee4c8474b77bda76080ce5414ccb23497-b3c7f38de8c6.ipa",
-        "checkedAt": "2026-12-14T05:13:06Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
+        "checkedAt": "2026-12-14T05:24:26Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d6bd84698b29ce9a4b49909b504427ef5369c68f",
+          "date": "2026-12-14T05:08:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-d6bd84698b29ce9a4b49909b504427ef5369c68f-83969ce44690.ipa",
+          "size": 30683296,
+          "sha256": "83969ce446904f81abc39abe51e8ca330c2329486184bad2c81379a961004b02",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/16719153267/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20500"
+        },
         {
           "version": "eaabbe8ee4c8474b77bda76080ce5414ccb23497",
           "date": "2026-12-13T17:13:39Z",
