@@ -49306,7 +49306,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-linkpass888-airbeep-97a0139d",
-        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49122366246",
+        "sourceURL": "https://github.com/LinkPass888/AirBeep/actions/runs/49192255285",
         "workflowPath": ".github/workflows/update-app-com-linkpass888-airbeep-97a0139d.yml"
       },
       "backup": {
@@ -49333,13 +49333,25 @@
       "name": "AieBeep",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-a4363c0481c087e5f37731b2716bfb25b85cd41e-b5ab81375759.ipa",
-        "checkedAt": "2026-12-13T23:11:38Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-71bd51f6b2fd23c18ae8f5bb7914acceafa44a5c-b71bea21ed17.ipa",
+        "checkedAt": "2026-12-14T01:34:59Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "71bd51f6b2fd23c18ae8f5bb7914acceafa44a5c",
+          "date": "2026-12-14T01:31:22Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-linkpass888-airbeep-97a0139d-71bd51f6b2fd23c18ae8f5bb7914acceafa44a5c-b71bea21ed17.ipa",
+          "size": 255855,
+          "sha256": "b71bea21ed1703b3812e29a700a67a8463d446fbe294e8be21f3f621918c2ca3",
+          "upstreamAssetURL": "https://api.github.com/repos/LinkPass888/AirBeep/actions/artifacts/16708846829/zip",
+          "sourceAssetName": "airbeep-v3.0.6-unsigned.ipa",
+          "ipaBundleIdentifier": "com.linkpass888.airbeep",
+          "releaseChannel": "actions",
+          "buildVersion": "20"
+        },
         {
           "version": "a4363c0481c087e5f37731b2716bfb25b85cd41e",
           "date": "2026-12-13T14:35:31Z",
