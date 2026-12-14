@@ -4512,13 +4512,26 @@
       "name": "CyPort",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.7/CyPort-1.7-2.3.1%2B2.5%2B2.51-unsigned.ipa",
-        "checkedAt": "2026-12-14T05:13:06Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-14T10:58:11Z",
+        "checkedDownloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.8/CyPort-1.8-2.3.1%2B2.5%2B2.51-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Thijs2004/CyPort.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.8",
+          "date": "2026-12-14T10:54:12Z",
+          "downloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.8/CyPort-1.8-2.3.1%2B2.5%2B2.51-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.8/CyPort-1.8-2.3.1%2B2.5%2B2.51-unsigned.ipa",
+          "size": 191539069,
+          "sha256": "70d04c2fb538dcd2485a1b2bcc6f2aa1f8da7c2feac649439b2ce8d48d4b011f",
+          "ipaBundleIdentifier": "com.example.cyport",
+          "sourceAssetName": "CyPort-1.8-2.3.1+2.5+2.51-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "5832355",
+          "sourceAppName": "CyPort"
+        },
         {
           "buildVersion": "5832355",
           "date": "2026-12-09T10:18:52Z",
