@@ -16756,12 +16756,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
-        "checkedAt": "2026-12-14T11:36:54Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-14T13:03:51Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
+          "sha256": "e9e85f620526e63c9695cb9455088ba6f76d543173331a3730506187cffc5ef7",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "138",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.72",
+          "date": "2026-12-14T12:59:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles-trollstore.tipa",
+          "size": 3983564,
+          "sha256": "4f9af7c10f73fc6fc10c62995ce7339b4864e7892ce8855eba616d08ca8d0da9",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "138",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.71",
           "date": "2026-12-13T16:35:50Z",
