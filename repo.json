@@ -963,13 +963,26 @@
       "name": "SAVEFORGE",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.6/SAVEFORGE-v1.0.6.ipa",
-        "checkedAt": "2026-12-13T23:11:38Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-14T03:06:54Z",
+        "checkedDownloadURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.7/SAVEFORGE-1.0.7.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "On device save file editor for iOS, and iPadOS. (It’s my own app btw, so I allow it)",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.0.7",
+          "date": "2026-12-14T03:02:08Z",
+          "downloadURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.7/SAVEFORGE-1.0.7.ipa",
+          "upstreamAssetURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.7/SAVEFORGE-1.0.7.ipa",
+          "size": 5439450,
+          "sha256": "4bfd8aaf7e13da807623829cd3dec2fdf46e181278c48c87b6530278d3f9ad6b",
+          "ipaBundleIdentifier": "com.infifunk.SAVEFORGE",
+          "sourceAssetName": "SAVEFORGE-1.0.7.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "SAVEFORGE"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-07T05:54:55Z",
@@ -984,6 +997,10 @@
           "upstreamAssetURL": "https://github.com/infifunk/SAVEFORGE/releases/download/v1.0.6/SAVEFORGE-v1.0.6.ipa",
           "version": "1.0.6"
         }
+      ],
+      "bundleIdentifiers": [
+        "com.infifunk.SAVEFORGE",
+        "com.github.infifunk.SAVEFORGE"
       ]
     },
     {
