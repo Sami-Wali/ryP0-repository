@@ -42588,23 +42588,23 @@
       "name": "LiveContainer",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-14T02:57:39Z",
         "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-        "checkedAt": "2026-12-13T23:11:38Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "3.8.15",
-          "date": "2026-12-05T05:58:10Z",
+          "version": "nightly",
+          "date": "2026-12-14T02:54:47Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "releaseChannel": "nightly",
-          "sha256": "9f31f32a0ac0aaccfc5f603403e7197a15a79b9269d76b4f29ca8a67bdedad7f",
-          "size": 3073442,
-          "sourceAssetName": "LiveContainer.ipa",
           "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "version": "nightly"
+          "size": 3074007,
+          "sha256": "d609561df36f69bb3784704f4362f2cd8889cb9cdf3e7ff5eed5a1892568a9be",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.15"
         },
         {
           "buildVersion": "3.8.14",
