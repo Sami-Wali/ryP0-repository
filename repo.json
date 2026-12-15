@@ -37413,7 +37413,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-1ff0e3ae75e3d0da72d39e2cd4ac5d09",
-        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/49214208213",
+        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/49461399210",
         "workflowPath": ".github/workflows/update-app-project-1ff0e3ae75e3d0da72d39e2cd4ac5d09.yml"
       },
       "backup": {
@@ -37445,13 +37445,26 @@
       "name": "PiliPlus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d1fdfa18618360f85386334789d20c58a169647a-6e6319ca4f1e.ipa",
-        "checkedAt": "2026-12-14T18:58:43Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
+        "checkedAt": "2026-12-15T09:10:36Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "7929ad2322678278d5e88df0736b3871af00a8aa",
+          "date": "2026-12-15T04:14:11Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-7929ad2322678278d5e88df0736b3871af00a8aa-1785f099796a.ipa",
+          "size": 25117101,
+          "sha256": "1785f099796a4dce3639ea90a9f3cc5ffcc99e21c3a27a32661b973463f07ed8",
+          "upstreamAssetURL": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/actions/artifacts/16844210115/zip",
+          "sourceAssetName": "PiliPlus_ios_2.2.1+5681.ipa",
+          "sourceAppName": "PiliPlus",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "releaseChannel": "actions",
+          "buildVersion": "5681"
+        },
         {
           "version": "d1fdfa18618360f85386334789d20c58a169647a",
           "date": "2026-12-14T04:42:48Z",
