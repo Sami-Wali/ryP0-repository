@@ -18559,13 +18559,52 @@
       "name": "reynard-browser",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.0/Reynard-Jailbroken.ipa",
-        "checkedAt": "2026-12-15T15:15:07Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-15T15:27:22Z",
+        "checkedDownloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: minh-ton/reynard-browser.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-Jailbroken.ipa",
+          "size": 111193083,
+          "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510",
+          "ipaBundleIdentifier": "com.minh-ton.Reynard",
+          "sourceAssetName": "Reynard-Jailbroken.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "b23e5be",
+          "sourceAppName": "Reynard"
+        },
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa",
+          "upstreamAssetURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard-TrollStore.tipa",
+          "size": 111237702,
+          "sha256": "c99a8665cb2363f46e5e6ce1fd5211c0d1cab5632e0281da2fcc04a8fee0ff3f",
+          "ipaBundleIdentifier": "com.minh-ton.Reynard",
+          "sourceAssetName": "Reynard-TrollStore.tipa",
+          "releaseChannel": "beta",
+          "buildVersion": "b23e5be",
+          "sourceAppName": "Reynard"
+        },
+        {
+          "version": "0.25.1",
+          "date": "2026-12-15T15:21:21Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+          "upstreamAssetURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.25.1/Reynard.ipa",
+          "size": 111138226,
+          "sha256": "6af598282788379a7fe49dabdfee2e9b98b9a4212566fe69a7b4a32d6c7bc4da",
+          "ipaBundleIdentifier": "com.minh-ton.Reynard",
+          "sourceAssetName": "Reynard.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "b23e5be",
+          "sourceAppName": "Reynard"
+        },
         {
           "version": "0.25.0",
           "date": "2026-12-13T09:56:25Z",
