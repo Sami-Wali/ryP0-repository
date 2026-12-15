@@ -561,10 +561,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-c3280a565e64904b82daa079694428b3",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX",
+        "configId": "project-c3280a565e64904b82daa079694428b3",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/49429236158",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "bundleIdentifier": "com.iamgasgass.iloaderx",
@@ -588,13 +588,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.tipa",
-        "checkedAt": "2026-12-14T18:58:43Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-05aabab69cadaba7beadb08dfbe868481fc94bfe-d2c8eb8233bf.tipa",
+        "checkedAt": "2026-12-15T09:04:27Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "05aabab69cadaba7beadb08dfbe868481fc94bfe",
+          "date": "2026-12-15T00:27:39Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-05aabab69cadaba7beadb08dfbe868481fc94bfe-d2c8eb8233bf.tipa",
+          "size": 20195254,
+          "sha256": "d2c8eb8233bf9c02b8772f9305c9226af2d74911843866e191c88d0553bee735",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/16827899579/zip",
+          "sourceAssetName": "iLoaderX.tipa",
+          "sourceArchiveEntry": "iLoaderX.tipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "59"
+        },
         {
           "buildVersion": "58",
           "date": "2026-12-10T19:05:10Z",
