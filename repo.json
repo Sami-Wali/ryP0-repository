@@ -1175,13 +1175,26 @@
       "name": "IPA WATCH",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.5/IPA-Watch-1.3.5-unsigned.ipa",
-        "checkedAt": "2026-12-16T09:18:17Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-16T12:20:18Z",
+        "checkedDownloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Please add IPA Watch, a free, open-source app that tracks updates for sideloaded iOS apps. Please use the original IPA from GitHub Releases",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.3.6",
+          "date": "2026-12-16T12:15:59Z",
+          "downloadURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ahalotaibi/IPA-Watch/releases/download/v1.3.6/IPA-Watch-1.3.6-unsigned.ipa",
+          "size": 6921220,
+          "sha256": "454313c79addb7a8236c3734863b10a402e1148301c8ba05d42e8b2ca2d38fd1",
+          "ipaBundleIdentifier": "org.ipawatch.app",
+          "sourceAssetName": "IPA-Watch-1.3.6-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "IPA Watch"
+        },
         {
           "version": "v1.3.5",
           "date": "2026-12-15T05:57:07Z",
