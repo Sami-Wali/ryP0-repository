@@ -378,24 +378,24 @@
       "name": "iBuilder",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-16T09:10:40Z",
         "checkedDownloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
-        "checkedAt": "2026-12-16T03:17:15Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "v0.2.3",
-          "date": "2026-12-16T01:49:16Z",
+          "date": "2026-12-16T09:06:45Z",
           "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
           "upstreamAssetURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.3/iBuilder-0.2.3.ipa",
-          "size": 112720085,
-          "sha256": "5ae883abdf1e8698e9d0ab85f2153ea0912907e6008012e5168d4f363bc4401a",
+          "size": 112721224,
+          "sha256": "77bd7cce6c689cf68db58da668a6be7adfa496fee8d591a4b4bc0b0e500cdc78",
           "ipaBundleIdentifier": "dev.ibuilder.app",
           "sourceAssetName": "iBuilder-0.2.3.ipa",
           "releaseChannel": "release",
-          "buildVersion": "202612160138",
+          "buildVersion": "202612160905",
           "sourceAppName": "iBuilderNX"
         },
         {
