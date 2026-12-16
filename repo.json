@@ -1025,13 +1025,26 @@
       "name": "Skyrim for iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa",
-        "checkedAt": "2026-12-16T09:18:17Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-16T10:50:33Z",
+        "checkedDownloadURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.2/SKYgame.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Arefaris/skyrim-ios.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.2",
+          "date": "2026-12-16T10:45:20Z",
+          "downloadURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.2/SKYgame.ipa",
+          "upstreamAssetURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.2/SKYgame.ipa",
+          "size": 54400455,
+          "sha256": "76b09261c2c762fe25d205cf63e00eb260e8089a0b376503130e5b63f075c506",
+          "ipaBundleIdentifier": "dev.fnvshim.game",
+          "sourceAssetName": "SKYgame.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "1",
+          "sourceAppName": "SKYgame"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-04T13:52:01Z",
@@ -1046,6 +1059,9 @@
           "upstreamAssetURL": "https://github.com/Arefaris/skyrim-ios/releases/download/v0.1/SKYgame.ipa",
           "version": "0.1"
         }
+      ],
+      "bundleIdentifiers": [
+        "dev.fnvshim.game"
       ]
     },
     {
