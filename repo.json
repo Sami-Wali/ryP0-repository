@@ -20031,10 +20031,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-f898930d3389c29be00602fe5365a1ac",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.10",
+        "configId": "project-f898930d3389c29be00602fe5365a1ac",
+        "sourceURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.2.0",
         "workflowPath": ".github/workflows/update-app-project-f898930d3389c29be00602fe5365a1ac.yml"
       },
       "backup": {
@@ -20066,13 +20066,26 @@
       "name": "Kazumi for iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.10/Kazumi_ios_v3.1.10_no_sign.ipa",
-        "checkedAt": "2026-12-16T09:18:17Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+        "checkedAt": "2026-12-16T09:40:05Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "原生 SwiftUI 实现Kazumi，支持Anskip自动跳过片头片尾，支持番剧更新提醒，原版有的都有，没有的也有。",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.2.0",
+          "date": "2026-12-16T09:38:22Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "size": 20629713,
+          "sha256": "fb9ef50b906c636dc4e39d1263f18b85772fdef31963fa88a06178c53a2a1ed6",
+          "upstreamAssetURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
+          "sourceAssetName": "Kazumi_ios_v3.2.0_no_sign.ipa",
+          "sourceAppName": "Kazumi",
+          "ipaBundleIdentifier": "com.linkpass.kazumi",
+          "releaseChannel": "release",
+          "buildVersion": "30200"
+        },
         {
           "buildVersion": "30110",
           "date": "2026-12-12T07:24:26Z",
