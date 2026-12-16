@@ -22179,13 +22179,26 @@
       "name": "PPSSPP",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
-        "checkedAt": "2026-12-16T15:19:46Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-16T21:14:45Z",
+        "checkedDownloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.0.1",
+          "date": "2026-12-16T21:12:14Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "upstreamAssetURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size": 20507061,
+          "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
+          "ipaBundleIdentifier": "org.ppsspp.ppsspp",
+          "sourceAssetName": "PPSSPP-iOS-v2.0.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "20000.1.0",
+          "sourceAppName": "PPSSPP"
+        },
         {
           "buildVersion": "20000.0.0",
           "date": "2026-12-09T14:05:46Z",
