@@ -37057,13 +37057,26 @@
       "name": "BCD",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1012/BCD.ipa",
-        "checkedAt": "2026-12-16T03:17:15Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-16T08:02:14Z",
+        "checkedDownloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "He’s",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.1.1014",
+          "date": "2026-12-16T07:59:10Z",
+          "downloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "upstreamAssetURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1014/BCD.ipa",
+          "size": 240701010,
+          "sha256": "a42aff559b049ba549add00d3d217f434c0b69888064e5fb4d6406ace3818e29",
+          "ipaBundleIdentifier": "com.thebcd69.bcd",
+          "sourceAssetName": "BCD.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "1014",
+          "sourceAppName": "BCD"
+        },
         {
           "version": "v0.1.1012",
           "date": "2026-12-14T12:09:20Z",
