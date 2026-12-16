@@ -55626,13 +55626,19 @@
       "name": "StikDebug",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-        "checkedAt": "2026-12-16T03:17:15Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+        "checkedAt": "2026-12-16T06:15:08Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: Requires LocalDevVPN, cannot be natively used inside LiveContainer to enable JIT for the same LiveContainer.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661
+        },
         {
           "date": "2026-12-10T00:00:00Z",
           "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
