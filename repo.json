@@ -16995,12 +16995,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
-        "checkedAt": "2026-12-16T15:19:46Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-16T17:20:07Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.73-preview-sdk27",
+          "date": "2026-12-16T17:19:31Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
+          "size": 4012249,
+          "sha256": "a0ef181e3359fa4087e54ba666ed8b6f45187bf01f2001f37c80f9366a56f989",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "139",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.73-preview-sdk27",
+          "date": "2026-12-16T17:19:31Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles-trollstore.tipa",
+          "size": 4012524,
+          "sha256": "bbb1bfe4f09a5180ced7b0257f88fbcc3cd196045515793dfd1319443ce8a132",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "139",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.73",
           "date": "2026-12-16T11:50:24Z",
