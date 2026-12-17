@@ -76,12 +76,25 @@
       "name": "Harbor",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/5.0/Harbor.ipa",
-        "checkedAt": "2026-12-17T09:24:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T14:53:20Z",
+        "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor6.0/Harbor.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "harbor6.0",
+          "date": "2026-12-17T14:46:24Z",
+          "downloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor6.0/Harbor.ipa",
+          "upstreamAssetURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/harbor6.0/Harbor.ipa",
+          "size": 171951029,
+          "sha256": "b1c0ea3db1e45cecd451aa7f163c475609fe7e7261b615401cdc51b2acda0e28",
+          "ipaBundleIdentifier": "app.harbor.ios",
+          "sourceAssetName": "Harbor.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1.0.4",
+          "sourceAppName": "Harbor"
+        },
         {
           "version": "5.0",
           "date": "2026-12-13T14:45:26Z",
