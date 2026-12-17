@@ -17182,12 +17182,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-113/WQFiles.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T17:57:07Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.74-preview-114",
+          "date": "2026-12-17T17:25:58Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles.ipa",
+          "size": 4040482,
+          "sha256": "09082c3cd2e8ee0197ef136878798359e4753395b047d049e629cf03ef3af43e",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "140",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.74-preview-114",
+          "date": "2026-12-17T17:25:58Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74-preview-114/WQFiles-trollstore.tipa",
+          "size": 4040732,
+          "sha256": "792ff32b0ecda8e065652b713bed62b521b4d0eaf1b59242c09f5f9a6b84043c",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "140",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.74-preview-113",
           "date": "2026-12-17T14:26:07Z",
