@@ -43099,12 +43099,24 @@
       "name": "NeoFreeBird-sideloaded-Twitter",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T18:54:54Z",
+        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v7.5.0",
+          "date": "2026-12-17T18:53:24Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "upstreamAssetURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "size": 307207635,
+          "sha256": "b42f7a585ea590832fa28b77b30c05646177eac1528db24f75938b282a8cd3b7",
+          "ipaBundleIdentifier": "com.atebits.Tweetie2",
+          "sourceAssetName": "NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "29"
+        },
         {
           "buildVersion": "29",
           "date": "2026-12-10T22:04:15Z",
