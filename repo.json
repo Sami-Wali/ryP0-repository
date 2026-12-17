@@ -10,6 +10,19 @@
       "category": "Ports",
       "versions": [
         {
+          "version": "2.0",
+          "date": "2026-12-17T20:38:00Z",
+          "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+          "upstreamAssetURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+          "size": 42123837,
+          "sha256": "8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5",
+          "ipaBundleIdentifier": "org.legomarvelrecomp.ios",
+          "sourceAssetName": "LegoMarvel-iOS.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "LEGO Marvel"
+        },
+        {
           "version": "1.0.1",
           "date": "2026-12-17T19:04:40Z",
           "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/1.0.1/LegoMarvel-iOS.ipa",
@@ -42,8 +55,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-17T19:08:55Z",
-        "checkedDownloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/1.0.1/LegoMarvel-iOS.ipa",
+        "checkedAt": "2026-12-17T20:42:57Z",
+        "checkedDownloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
