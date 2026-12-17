@@ -5181,7 +5181,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-89b3469310d84696450242e02fa33d5b",
-        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.22.0",
+        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.23.0",
         "workflowPath": ".github/workflows/update-app-project-89b3469310d84696450242e02fa33d5b.yml"
       },
       "backup": {
@@ -5212,13 +5212,26 @@
       "name": "Cartouche",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.22.0/Cartouche-0.22.0.ipa",
-        "checkedAt": "2026-12-17T09:24:55Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0-Own-Certificate.ipa",
+        "checkedAt": "2026-12-17T12:47:56Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.23.0",
+          "date": "2026-12-17T12:41:46Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0-Own-Certificate.ipa",
+          "size": 28494067,
+          "sha256": "d8a3b8391c15bfad14bb7a11517e43511e919d43d1aae4426630588fa4067f3a",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.23.0/Cartouche-0.23.0-Own-Certificate.ipa",
+          "sourceAssetName": "Cartouche-0.23.0-Own-Certificate.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.23.0"
+        },
         {
           "version": "v0.22.0",
           "date": "2026-12-13T12:22:53Z",
