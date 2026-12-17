@@ -57024,14 +57024,23 @@
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/Minecraft-icon.png",
       "name": "Minecraft",
       "status": {
-        "state": "unknown",
+        "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Availability could not be confirmed; Download check unavailable: TimeoutError"
+        "checkedAt": "2026-12-17T17:56:39Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#4B8B3B",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.26.71",
+          "date": "2026-12-17T17:53:34Z",
+          "downloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
+          "size": 720030341,
+          "sha256": "885d038c419b9e9cfdf7a165fbac2fbb9d0d651cfa986e82f7a8da91e0267417",
+          "ipaBundleIdentifier": "com.mojang.minecraftpe",
+          "buildVersion": "1.26.71.01"
+        },
         {
           "buildVersion": "1.26.70.03",
           "date": "2026-12-10T03:11:26Z",
