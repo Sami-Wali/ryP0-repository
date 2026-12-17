@@ -3823,13 +3823,26 @@
       "name": "Opaline",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T16:00:39Z",
+        "checkedDownloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: verback2308/Opaline.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "upstreamAssetURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "sha256": "ebad9ba6260dd435131e98e17e986ade937e5f9e4b75c769e8e843d013529e23",
+          "ipaBundleIdentifier": "com.verback.YTLite",
+          "sourceAssetName": "Opaline_1.13.0.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "639",
+          "sourceAppName": "Opaline"
+        },
         {
           "buildVersion": "600",
           "date": "2026-09-10T02:02:27Z",
@@ -3844,6 +3857,9 @@
           "upstreamAssetURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
           "version": "1.12.0"
         }
+      ],
+      "bundleIdentifiers": [
+        "com.verback.YTLite"
       ]
     },
     {
