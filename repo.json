@@ -17034,12 +17034,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27/WQFiles.ipa",
-        "checkedAt": "2026-12-17T09:24:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T10:55:18Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.73-preview-sdk27.1",
+          "date": "2026-12-17T10:50:35Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles.ipa",
+          "size": 4020538,
+          "sha256": "22efcf1645c306412ef08d527d18de6468983ee74af0fe7f5862447cb51cd871",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "139",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.73-preview-sdk27.1",
+          "date": "2026-12-17T10:50:35Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73-preview-sdk27.1/WQFiles-trollstore.tipa",
+          "size": 4020795,
+          "sha256": "20313afea690468f0df38cad8678aee24a83b9dd245b3ec8559ffb97f7e0817f",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "139",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.73-preview-sdk27",
           "date": "2026-12-16T17:19:31Z",
