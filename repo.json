@@ -616,7 +616,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/49429236158",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50053935977",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "bundleIdentifier": "com.iamgasgass.iloaderx",
@@ -640,13 +640,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.1/iLoaderX.ipa",
-        "checkedAt": "2026-12-17T09:24:55Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-436bf961987f.ipa",
+        "checkedAt": "2026-12-17T12:58:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2312949bf576b467aab25f9d9daed402d6aa4d51",
+          "date": "2026-12-17T12:34:14Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-436bf961987f.ipa",
+          "size": 20616484,
+          "sha256": "436bf961987fb107ad6260757bc14d293b95082316f2593bb0a3f6bfd81464ce",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17117352975/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "62"
+        },
         {
           "version": "v1.7.1",
           "date": "2026-12-15T12:33:24Z",
