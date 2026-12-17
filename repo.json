@@ -629,7 +629,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50053935977",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50113087950",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "bundleIdentifier": "com.iamgasgass.iloaderx",
@@ -653,13 +653,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2312949bf576b467aab25f9d9daed402d6aa4d51-ae43a1350f1a.tipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-a454ed2ed758.ipa",
+        "checkedAt": "2026-12-17T17:58:31Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
+          "date": "2026-12-17T17:23:28Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-a454ed2ed758.ipa",
+          "size": 20670556,
+          "sha256": "a454ed2ed758ce4eeab93ca34a71a925972732d85fbc875df9b021fd0735fc33",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17144029461/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "63"
+        },
         {
           "version": "2312949bf576b467aab25f9d9daed402d6aa4d51",
           "date": "2026-12-17T12:34:14Z",
