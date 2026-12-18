@@ -4313,7 +4313,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261218-0055-fe4cedd",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261218-0730-c479a5f",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "backup": {
@@ -4346,13 +4346,26 @@
       "name": "GameStream",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0055-fe4cedd/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-18T07:22:38Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0730-c479a5f/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-18T07:34:15Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ITZproVenom/Gamestream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-beta-20261218-0730-c479a5f",
+          "date": "2026-12-18T07:30:38Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0730-c479a5f/Arcveil-unsigned.ipa",
+          "size": 25789416,
+          "sha256": "74ac839fcfc387b673a7951493197b4679d01b004e12294185f5a79b45c36ed4",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0730-c479a5f/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1039"
+        },
         {
           "version": "ios-beta-20261218-0055-fe4cedd",
           "date": "2026-12-18T00:55:35Z",
