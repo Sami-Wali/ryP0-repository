@@ -11577,13 +11577,26 @@
       "name": "dusklight",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-18T00:13:31Z",
+        "checkedDownloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.0.4",
+          "date": "2026-12-18T00:11:13Z",
+          "downloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "upstreamAssetURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.4/Dusklight-v2.0.4-ios-arm64.ipa",
+          "size": 37094188,
+          "sha256": "35a44ef8011d514febb2ffac661971458e736c9dea70d6277c6378a999288cc9",
+          "ipaBundleIdentifier": "dev.twilitrealm.dusk",
+          "sourceAssetName": "Dusklight-v2.0.4-ios-arm64.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "2.0.4.0",
+          "sourceAppName": "Dusklight"
+        },
         {
           "buildVersion": "2.0.3.0",
           "date": "2026-09-30T07:06:44Z",
