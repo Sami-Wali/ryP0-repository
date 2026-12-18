@@ -1,6 +1,42 @@
 {
   "apps": [
     {
+      "name": "Atlas Client",
+      "catalogID": "app-fe27a58557e74c09990e492b7b3c84e5",
+      "bundleIdentifier": "net.atlasclient.ios.atlaspe",
+      "developerName": "Unknown Developer",
+      "localizedDescription": "Minecraft Bedrock Launcher",
+      "subtitle": "Minecraft Bedrock Launcher",
+      "category": "Games",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-18T13:47:58Z",
+          "downloadURL": "https://cdn.atlasclient.net/ios/launcher/latest",
+          "size": 23238614,
+          "buildVersion": "18",
+          "sha256": "34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb",
+          "ipaBundleIdentifier": "net.atlasclient.ios.atlaspe"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/net.atlasclient.ios.atlaspe-34ceba085d11.png",
+      "updatePolicy": "static",
+      "appType": "Static",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://cdn.atlasclient.net/ios/launcher/latest",
+        "checkedAt": "2026-12-18T13:48:05Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "direct-url",
+        "historyLimit": 3,
+        "deliveryMode": "direct-source",
+        "originURL": "https://cdn.atlasclient.net/ios/launcher/latest",
+        "sourceURL": "https://cdn.atlasclient.net/ios/launcher/latest"
+      }
+    },
+    {
       "name": "LegoMarveliOS",
       "catalogID": "project-85b0ba527adbb24e0e960c99552bc921",
       "bundleIdentifier": "org.legomarvelrecomp.ios",
