@@ -4085,13 +4085,26 @@
       "name": "Vesper",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.4/Vesper.ipa",
-        "checkedAt": "2026-12-18T07:22:38Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-18T10:38:53Z",
+        "checkedDownloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: DjangoCustard225/Vesper.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.6",
+          "date": "2026-12-18T10:36:14Z",
+          "downloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
+          "upstreamAssetURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.6/Vesper.ipa",
+          "size": 17891615,
+          "sha256": "7d625754f8bd165cb0ddf3850ac59e5c20ed69dacce62bd79179ff2d109d9a03",
+          "ipaBundleIdentifier": "app.vesper",
+          "sourceAssetName": "Vesper.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "60",
+          "sourceAppName": "Vesper"
+        },
         {
           "buildVersion": "54",
           "date": "2026-11-22T14:38:06Z",
