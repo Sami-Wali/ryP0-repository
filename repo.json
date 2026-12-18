@@ -4287,7 +4287,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261218-0023-e76da41",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261218-0055-fe4cedd",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "backup": {
@@ -4320,13 +4320,26 @@
       "name": "GameStream",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0023-e76da41/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-18T00:29:49Z",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0055-fe4cedd/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-18T01:01:05Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ITZproVenom/Gamestream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-beta-20261218-0055-fe4cedd",
+          "date": "2026-12-18T00:55:35Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0055-fe4cedd/Arcveil-unsigned.ipa",
+          "size": 25768903,
+          "sha256": "b6a1ee6466741d51640b57e636e882d1efa8ac8c855c9e1b4bfa5a59ad56ad03",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261218-0055-fe4cedd/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1037"
+        },
         {
           "version": "ios-beta-20261218-0023-e76da41",
           "date": "2026-12-18T00:23:41Z",
