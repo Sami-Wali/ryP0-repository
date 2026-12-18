@@ -45498,13 +45498,25 @@
       "name": "Cyanide",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-        "checkedAt": "2026-12-18T21:47:27Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-18T22:45:07Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: kolbicz/Cyanide.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.42.0-test1",
+          "date": "2026-12-18T22:41:31Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0-test1/Cyanide-1.42.0.ipa",
+          "size": 9887890,
+          "sha256": "d3c16bc03ad29f523f03be53e4c4d9326e4653c84d3c986c27c89d7bfc939cc6",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-1.42.0.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1042001"
+        },
         {
           "version": "v1.42.0",
           "date": "2026-12-14T00:17:10Z",
