@@ -16886,12 +16886,25 @@
       "name": "Regitela",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-        "checkedAt": "2026-12-19T09:50:18Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-19T14:25:01Z",
+        "checkedDownloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.1",
+          "date": "2026-12-19T14:19:51Z",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "upstreamAssetURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230,
+          "sha256": "408b1470b88ed93fd90c3a8a8f05bd6f538519e60d376601635c8159d39043c9",
+          "ipaBundleIdentifier": "com.ichitaso.regitela",
+          "sourceAssetName": "Regitela_1.1.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Regitela"
+        },
         {
           "version": "v1.1.0",
           "date": "2026-12-13T21:39:13Z",
