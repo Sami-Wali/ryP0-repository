@@ -487,13 +487,26 @@
       "name": "MusicSimp",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
-        "checkedAt": "2026-12-19T03:49:12Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-19T06:25:34Z",
+        "checkedDownloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "A cross-platform music app using YouTube Music for backend",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.9.0",
+          "date": "2026-12-19T06:24:45Z",
+          "downloadURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "size": 34695327,
+          "sha256": "1006997a44e1b7139a0803e9cc005783baf18bbac75c30114cba17a2b2f78031",
+          "ipaBundleIdentifier": "com.maxrave.simpmusic",
+          "sourceAssetName": "SimpMusic-2.9.0-c2162d5-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "66",
+          "sourceAppName": "SimpMusic"
+        },
         {
           "buildVersion": "65",
           "date": "2026-12-12T10:26:05Z",
@@ -515,7 +528,10 @@
         "sha256": "febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c",
         "size": 33894555,
         "week": "2026-12-18"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.maxrave.simpmusic"
+      ]
     },
     {
       "appType": "Daily Update",
