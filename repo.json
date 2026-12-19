@@ -52986,13 +52986,25 @@
       "name": "Factorio",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
-        "checkedAt": "2026-12-19T15:51:19Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-19T18:32:05Z",
+        "checkedDownloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.4.0",
+          "date": "2026-12-19T18:29:48Z",
+          "downloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+          "upstreamAssetURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.4.0/FactorioPad-template.ipa",
+          "size": 3338639,
+          "sha256": "98b3822b0319dad21f81ff76e38fe7632f5ba9924f33fc2bf6d658d9ea8b9007",
+          "ipaBundleIdentifier": "pl.adrian.FactorioPad",
+          "sourceAssetName": "FactorioPad-template.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "16"
+        },
         {
           "buildVersion": "15",
           "date": "2026-11-22T18:04:42Z",
