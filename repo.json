@@ -2991,7 +2991,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-b781558809afdd11e35bee268dbd3d9d",
-        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/50423030936",
+        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/50505961080",
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
@@ -3022,13 +3022,27 @@
       "name": "Neroli",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c2ee3b7644e9f962190d927a6c9546ec1443e551-8971d5ae357b.ipa",
-        "checkedAt": "2026-12-19T15:51:19Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96-4ae5e77962f3.ipa",
+        "checkedAt": "2026-12-19T16:07:08Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96",
+          "date": "2026-12-19T15:37:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-1b76caea0f0118fe4a0ca076eb0268fd4fbb1a96-4ae5e77962f3.ipa",
+          "size": 12540975,
+          "sha256": "4ae5e77962f3da362c87acacccd8c37113758476e6b8c0b91e6fd6f56c8391ac",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Neroli/actions/artifacts/17318290622/zip",
+          "sourceAssetName": "Neroli-unsigned.ipa",
+          "sourceArchiveEntry": "Neroli-unsigned.ipa",
+          "sourceAppName": "Neroli",
+          "ipaBundleIdentifier": "org.jmillz269.neroli",
+          "releaseChannel": "actions",
+          "buildVersion": "0"
+        },
         {
           "version": "c2ee3b7644e9f962190d927a6c9546ec1443e551",
           "date": "2026-12-19T01:07:30Z",
