@@ -289,13 +289,26 @@
       "name": "iDream",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.3-nightly/iDream-v0.0.3-nightly.ipa",
-        "checkedAt": "2026-12-19T09:50:18Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-19T12:55:34Z",
+        "checkedDownloadURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.4/iDream-v0.0.4.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: JacobSalih/iDream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.0.4",
+          "date": "2026-12-19T12:50:44Z",
+          "downloadURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.4/iDream-v0.0.4.ipa",
+          "upstreamAssetURL": "https://github.com/JacobSalih/iDream/releases/download/v0.0.4/iDream-v0.0.4.ipa",
+          "size": 17230178,
+          "sha256": "ab6457b3810a24a4688c70eab1ca20cbe505456a4da27fb84ca697e712d688c4",
+          "ipaBundleIdentifier": "com.henge.app",
+          "sourceAssetName": "iDream-v0.0.4.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "268",
+          "sourceAppName": "iDream"
+        },
         {
           "version": "v0.0.3-nightly",
           "date": "2026-12-14T19:26:45Z",
