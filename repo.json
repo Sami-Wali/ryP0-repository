@@ -6896,12 +6896,25 @@
       "name": "HermesEnabler",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
-        "checkedAt": "2026-12-19T09:50:18Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-19T12:45:05Z",
+        "checkedDownloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.7",
+          "date": "2026-12-19T12:41:28Z",
+          "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+          "upstreamAssetURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.7/HermesEnabler.ipa",
+          "size": 1054007,
+          "sha256": "5123c69cb638aabd78a721904cf958ab13ab6335c0d980636ae3851a269c790a",
+          "ipaBundleIdentifier": "com.example.HermesEnabler",
+          "sourceAssetName": "HermesEnabler.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1",
+          "sourceAppName": "HermesEnabler"
+        },
         {
           "buildVersion": "1",
           "date": "2026-11-30T15:21:19Z",
