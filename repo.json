@@ -48538,7 +48538,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/50223279276",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/50444834135",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -48564,13 +48564,26 @@
       "localizedDescription": "GitHub project request: Predidit/Kazumi.",
       "name": "Kazumi",
       "status": {
-        "state": "update-error",
-        "checkedAt": "2026-12-19T04:59:16Z",
-        "message": "Private updater: The read operation timed out"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+        "checkedAt": "2026-12-19T05:02:14Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "7a85ff32103d0ab0912addd3f5fabc9223354c57",
+          "date": "2026-12-19T04:43:30Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7a85ff32103d0ab0912addd3f5fabc9223354c57-ca380ad990a0.ipa",
+          "size": 31564297,
+          "sha256": "ca380ad990a08d5e76e8fca1c1722f5fe304142d8728e4a41e3392361d944ad3",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/17292283426/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20500"
+        },
         {
           "version": "be8dfb38c2cdc202d5b169324c9fc393349ec6d5",
           "date": "2026-12-18T04:15:22Z",
