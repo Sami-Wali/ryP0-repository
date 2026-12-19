@@ -2946,10 +2946,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-b781558809afdd11e35bee268dbd3d9d",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/47992395891",
+        "configId": "project-b781558809afdd11e35bee268dbd3d9d",
+        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/50412831340",
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
@@ -2980,13 +2980,27 @@
       "name": "Neroli",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7-d9f7da6142a5.ipa",
-        "checkedAt": "2026-12-18T21:47:27Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
+        "checkedAt": "2026-12-19T00:20:44Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d9245690744755464fd810cb8379f84c7a6d9c96",
+          "date": "2026-12-18T23:45:46Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-d9245690744755464fd810cb8379f84c7a6d9c96-e4d3918e8d6d.ipa",
+          "size": 12532742,
+          "sha256": "e4d3918e8d6d235b70bb51781c26a3c9d2899106f4c3522f7449142a3ff366a5",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Neroli/actions/artifacts/17280315533/zip",
+          "sourceAssetName": "Neroli-unsigned.ipa",
+          "sourceArchiveEntry": "Neroli-unsigned.ipa",
+          "sourceAppName": "Neroli",
+          "ipaBundleIdentifier": "org.jmillz269.neroli",
+          "releaseChannel": "actions",
+          "buildVersion": "0"
+        },
         {
           "buildVersion": "0",
           "date": "2026-12-08T05:12:10Z",
