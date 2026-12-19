@@ -34317,10 +34317,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-2b683ab30368a9600fd53fe715fbcda5",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/nathanialf/ico-pc/actions/runs/49018902751",
+        "configId": "project-2b683ab30368a9600fd53fe715fbcda5",
+        "sourceURL": "https://github.com/nathanialf/ico-pc/actions/runs/50460944988",
         "workflowPath": ".github/workflows/update-app-project-2b683ab30368a9600fd53fe715fbcda5.yml"
       },
       "backup": {
@@ -34351,13 +34351,27 @@
       "name": "ico-pc",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-        "checkedAt": "2026-12-19T03:49:12Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+        "checkedAt": "2026-12-19T07:47:28Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2601abb634d3d086a8ab5c6e6f96968331812102",
+          "date": "2026-12-19T07:39:44Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-2b683ab30368a9600fd53fe715fbcda5-2601abb634d3d086a8ab5c6e6f96968331812102-66594e0571c9.ipa",
+          "size": 11654356,
+          "sha256": "66594e0571c98130178e7327089badb9e887aaadc6e8904afc3da92eb5fd3729",
+          "upstreamAssetURL": "https://api.github.com/repos/nathanialf/ico-pc/actions/artifacts/17298971447/zip",
+          "sourceAssetName": "ico-pc-v0.12.6-ios-unsigned.ipa",
+          "sourceArchiveEntry": "ico-pc-v0.12.6-ios-unsigned.ipa",
+          "sourceAppName": "ICO",
+          "ipaBundleIdentifier": "com.defnf.icopc",
+          "releaseChannel": "actions",
+          "buildVersion": "0.12.6"
+        },
         {
           "version": "v0.12.5",
           "date": "2026-12-15T12:28:59Z",
