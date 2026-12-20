@@ -3017,7 +3017,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-b781558809afdd11e35bee268dbd3d9d",
-        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/50653933710",
+        "sourceURL": "https://github.com/JMillz269/Neroli/actions/runs/50665465822",
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
@@ -3048,13 +3048,27 @@
       "name": "Neroli",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-38afab4692969ef8b7b46e7f83dc1c993d9e9b73-8f4e7208ed35.ipa",
-        "checkedAt": "2026-12-20T17:31:08Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+        "checkedAt": "2026-12-20T19:16:43Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "06d247bd892bebe3e933435a1a39d73ebcac2718",
+          "date": "2026-12-20T18:49:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-06d247bd892bebe3e933435a1a39d73ebcac2718-4430ea76badf.ipa",
+          "size": 12557771,
+          "sha256": "4430ea76badf8ddce6c0eb74364f611fbf6c5124b9a2c8476a0039fa1923577c",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Neroli/actions/artifacts/17382712427/zip",
+          "sourceAssetName": "Neroli-unsigned.ipa",
+          "sourceArchiveEntry": "Neroli-unsigned.ipa",
+          "sourceAppName": "Neroli",
+          "ipaBundleIdentifier": "org.jmillz269.neroli",
+          "releaseChannel": "actions",
+          "buildVersion": "0"
+        },
         {
           "version": "38afab4692969ef8b7b46e7f83dc1c993d9e9b73",
           "date": "2026-12-20T17:01:39Z",
