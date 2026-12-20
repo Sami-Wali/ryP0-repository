@@ -42953,7 +42953,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-615d86a9e61e488c9803deb087829c90",
-        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574547866",
+        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50625058991",
         "workflowPath": ".github/workflows/update-app-app-615d86a9e61e488c9803deb087829c90.yml"
       },
       "backup": {
@@ -42983,13 +42983,25 @@
       "name": "Air",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-b977e62b5cbecbe324296bc7db842fa30be8d1a3-602e44538906.ipa",
-        "checkedAt": "2026-12-20T09:54:23Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-01409253e1b4a0437a53ab17843c92138dcefa4f-f54bd11fb909.ipa",
+        "checkedAt": "2026-12-20T12:56:17Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "01409253e1b4a0437a53ab17843c92138dcefa4f",
+          "date": "2026-12-20T12:27:29Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-01409253e1b4a0437a53ab17843c92138dcefa4f-f54bd11fb909.ipa",
+          "size": 239104430,
+          "sha256": "f54bd11fb90984fed80f7b077133a6486576aaed177d3360f518bff6f1e2145d",
+          "upstreamAssetURL": "https://api.github.com/repos/herbrine8403/Amethyst-iOS-MyRemastered/actions/artifacts/17366342755/zip",
+          "sourceAssetName": "com.air-devs.air-6.0.0-ios.ipa",
+          "ipaBundleIdentifier": "com.air-devs.air",
+          "releaseChannel": "actions",
+          "buildVersion": "6.0.0"
+        },
         {
           "version": "b977e62b5cbecbe324296bc7db842fa30be8d1a3",
           "date": "2026-12-20T03:14:51Z",
