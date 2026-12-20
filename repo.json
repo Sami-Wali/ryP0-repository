@@ -42901,7 +42901,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-615d86a9e61e488c9803deb087829c90",
-        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574190179",
+        "sourceURL": "https://github.com/herbrine8403/Amethyst-iOS-MyRemastered/actions/runs/50574547866",
         "workflowPath": ".github/workflows/update-app-app-615d86a9e61e488c9803deb087829c90.yml"
       },
       "backup": {
@@ -42931,13 +42931,25 @@
       "name": "Air",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-dc3eb81e9a720cfcc549e85f5795771b61b0e8ac-875171b0130e.ipa",
-        "checkedAt": "2026-12-20T03:35:12Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-b977e62b5cbecbe324296bc7db842fa30be8d1a3-602e44538906.ipa",
+        "checkedAt": "2026-12-20T03:40:04Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "b977e62b5cbecbe324296bc7db842fa30be8d1a3",
+          "date": "2026-12-20T03:14:51Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-615d86a9e61e488c9803deb087829c90-b977e62b5cbecbe324296bc7db842fa30be8d1a3-602e44538906.ipa",
+          "size": 239103362,
+          "sha256": "602e44538906d94e24007d55a13d3afbaec8ccdb51bf3d91132e4423b9c839a5",
+          "upstreamAssetURL": "https://api.github.com/repos/herbrine8403/Amethyst-iOS-MyRemastered/actions/artifacts/17345187903/zip",
+          "sourceAssetName": "com.air-devs.air-6.0.0-ios.ipa",
+          "ipaBundleIdentifier": "com.air-devs.air",
+          "releaseChannel": "actions",
+          "buildVersion": "6.0.0"
+        },
         {
           "version": "dc3eb81e9a720cfcc549e85f5795771b61b0e8ac",
           "date": "2026-12-20T03:10:48Z",
