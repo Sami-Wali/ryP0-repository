@@ -57884,7 +57884,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "xenios",
-        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.4-build-12561",
+        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.5-build-12570",
         "workflowPath": ".github/workflows/update-app-xenios.yml"
       },
       "backup": {
@@ -57910,13 +57910,25 @@
       "name": "Xenios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.4-build-12561-e6b9b3782f3a.ipa",
-        "checkedAt": "2026-12-20T09:54:23Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+        "checkedAt": "2026-12-20T11:26:59Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF5733",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "release-v2.4.5-build-12570",
+          "date": "2026-12-20T11:23:09Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.5-build-12570-31704d7631d6.ipa",
+          "size": 46836401,
+          "sha256": "31704d7631d675fa2af674b4fcf2694cd90572112e244f45c36c7e764e1030dd",
+          "upstreamAssetURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.5-build-12570/xenios_ios_iphone_ipad.ipa",
+          "sourceAssetName": "xenios_ios_iphone_ipad.ipa",
+          "ipaBundleIdentifier": "com.xenios.jp",
+          "releaseChannel": "release",
+          "buildVersion": "12570"
+        },
         {
           "version": "release-v2.4.4-build-12561",
           "date": "2026-12-20T07:46:22Z",
