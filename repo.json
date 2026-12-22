@@ -4318,13 +4318,26 @@
       "name": "APP",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-22T04:53:02Z",
-        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.9/APP_3.2.9.ipa",
+        "checkedAt": "2026-12-22T09:23:10Z",
+        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pxx917144686/APP.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-12-22T09:21:21Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "upstreamAssetURL": "https://github.com/pxx917144686/APP/releases/download/3.3.0/APP_3.3.0.ipa",
+          "size": 70074513,
+          "sha256": "0f5143f8e3851acb8c3150dbfea957ace0531e30198ab297bc0a7571a36490e3",
+          "ipaBundleIdentifier": "com.pxx917144686.App",
+          "sourceAssetName": "APP_3.3.0.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "APP"
+        },
         {
           "version": "3.2.9",
           "date": "2026-12-22T04:48:11Z",
