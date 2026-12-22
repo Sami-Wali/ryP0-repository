@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Postal 2",
+      "catalogID": "project-ccda56ae8d7021f04b54e54d8940f9c1",
+      "bundleIdentifier": "com.postal2.ios",
+      "developerName": "erdogan-k",
+      "localizedDescription": "Postal 2 for ios",
+      "subtitle": "Postal 2 for ios",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21T18:41:05Z",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+          "size": 38285021,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3",
+          "sourceAppName": "Postal 2",
+          "sourceAssetName": "Postal2-iOS-unsigned.ipa",
+          "ipaBundleIdentifier": "com.postal2.ios",
+          "upstreamAssetURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.postal2.ios-4e1024de255f.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+        "checkedAt": "2026-12-22T04:40:21Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
+        "sourceURL": "https://github.com/erdogan-k/Postal-2-iOS"
+      },
+      "githubURL": "https://github.com/erdogan-k/Postal-2-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-ccda56ae8d7021f04b54e54d8940f9c1",
+        "sourceURL": "https://github.com/erdogan-k/Postal-2-iOS",
+        "workflowPath": ".github/workflows/update-app-project-ccda56ae8d7021f04b54e54d8940f9c1.yml"
+      }
+    },
+    {
       "name": "GoldenNugget-mobile",
       "catalogID": "project-c61e95af5f134d16fe38b03317fd6596",
       "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
