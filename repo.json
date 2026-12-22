@@ -55634,13 +55634,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-22T16:36:47Z",
-        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+        "checkedAt": "2026-12-22T21:19:16Z",
+        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.2.232-og",
+          "date": "2026-12-22T21:13:35Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "upstreamAssetURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira.Nightly.232.og.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "232"
+        },
         {
           "version": "0.2.231-og",
           "date": "2026-12-22T16:27:33Z",
