@@ -9559,7 +9559,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-9f0e28b80d39fb8d31db92c7f207617d",
-        "sourceURL": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.0",
+        "sourceURL": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.1",
         "workflowPath": ".github/workflows/update-app-project-9f0e28b80d39fb8d31db92c7f207617d.yml"
       },
       "backup": {
@@ -9591,13 +9591,26 @@
       "name": "GestaltX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-        "checkedAt": "2026-12-22T13:38:20Z",
+        "checkedDownloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
+        "checkedAt": "2026-12-22T15:48:30Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: huamidev/GestaltX.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.2.1",
+          "date": "2026-12-22T15:46:50Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
+          "size": 7143454,
+          "sha256": "bbccae70e3b06a282fb2237f37991ad0d4c09f1d42a59cc720633d07e9cf4b62",
+          "upstreamAssetURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.1/GestaltX_1.2.1.ipa",
+          "sourceAssetName": "GestaltX_1.2.1.ipa",
+          "sourceAppName": "GestaltX",
+          "ipaBundleIdentifier": "com.huami.gestultx",
+          "releaseChannel": "release",
+          "buildVersion": "12222343"
+        },
         {
           "version": "v1.2.0",
           "date": "2026-12-22T13:32:36Z",
