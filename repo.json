@@ -1,6 +1,56 @@
 {
   "apps": [
     {
+      "name": "Facet",
+      "catalogID": "project-a5147ba6d72022951ef8ab03714f92a5",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "b60a95af6e7863d75d34d907f88201d7f5b44da4",
+          "date": "2026-12-21T22:47:24Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.huami.facet-990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0.tipa",
+          "size": 2760942,
+          "buildVersion": "1",
+          "releaseChannel": "actions",
+          "sha256": "990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0",
+          "sourceAppName": "Facet",
+          "sourceAssetName": "Facet_0.2.6.tipa",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/17487359517/zip",
+          "sourceArchiveEntry": "Facet_0.2.6.tipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.huami.facet-990cd00f708f.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.huami.facet-990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0.tipa",
+        "checkedAt": "2026-12-22T04:28:01Z",
+        "message": "Imported and mirrored after IPA validation"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "mirror-release",
+        "originURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/17487359517/zip",
+        "sourceURL": "https://github.com/huami1314/Facet"
+      },
+      "githubURL": "https://github.com/huami1314/Facet",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
+        "sourceURL": "https://github.com/huami1314/Facet",
+        "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
+      }
+    },
+    {
       "name": "Atlas Client",
       "catalogID": "app-fe27a58557e74c09990e492b7b3c84e5",
       "bundleIdentifier": "net.atlasclient.ios.atlaspe",
