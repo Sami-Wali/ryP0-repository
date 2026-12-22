@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Hacki",
+      "catalogID": "project-1fe4482be14953775f1838abc3cf4693",
+      "bundleIdentifier": "com.jiaqi.hacki",
+      "developerName": "asac123",
+      "localizedDescription": "GitHub project request: asac123/Hacki.",
+      "subtitle": "GitHub project request: asac123/Hacki.",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "4.0.0",
+          "date": "2026-12-09T17:41:14Z",
+          "downloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+          "size": 19244300,
+          "buildVersion": "400",
+          "releaseChannel": "release",
+          "sha256": "5d0c81f8ec63c9d92e822f51c209d8724b15df16335cb9c2103926ae98579c5e",
+          "sourceAppName": "Hacki",
+          "sourceAssetName": "Hacki-zh-4.0.0.ipa",
+          "ipaBundleIdentifier": "com.jiaqi.hacki",
+          "upstreamAssetURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.jiaqi.hacki-5d0c81f8ec63.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+        "checkedAt": "2026-12-22T04:37:26Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/asac123/Hacki/releases/download/v4.0.0-zh1/Hacki-zh-4.0.0.ipa",
+        "sourceURL": "https://github.com/asac123/Hacki"
+      },
+      "githubURL": "https://github.com/asac123/Hacki",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-1fe4482be14953775f1838abc3cf4693",
+        "sourceURL": "https://github.com/asac123/Hacki",
+        "workflowPath": ".github/workflows/update-app-project-1fe4482be14953775f1838abc3cf4693.yml"
+      }
+    },
+    {
       "name": "Nsfmw ios",
       "catalogID": "project-ca5d5a2d69a960da51f1dfd880add745",
       "bundleIdentifier": "com.bep1s.nfsmwios",
