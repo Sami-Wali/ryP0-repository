@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Nsfmw ios",
+      "catalogID": "project-ca5d5a2d69a960da51f1dfd880add745",
+      "bundleIdentifier": "com.bep1s.nfsmwios",
+      "developerName": "erdogan-k",
+      "localizedDescription": "Nsfmw ios fork for Europe rom support",
+      "subtitle": "Nsfmw ios fork for Europe rom support",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "0.6.2",
+          "date": "2026-12-15T16:58:26Z",
+          "downloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
+          "size": 30800476,
+          "buildVersion": "13",
+          "releaseChannel": "release",
+          "sha256": "1c49f472f2ec632691f16a428d1f4f48d0a3c994004c16448cfefe6b4884ae31",
+          "sourceAppName": "NFS Most Wanted",
+          "sourceAssetName": "NFSMW-PAL-EU-0.6.2.ipa",
+          "ipaBundleIdentifier": "com.bep1s.nfsmwios",
+          "upstreamAssetURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bep1s.nfsmwios-1c49f472f2ec.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
+        "checkedAt": "2026-12-22T04:36:21Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/erdogan-k/nfsmw-ios/releases/download/v0.6.2-pal-eu/NFSMW-PAL-EU-0.6.2.ipa",
+        "sourceURL": "https://github.com/erdogan-k/nfsmw-ios"
+      },
+      "githubURL": "https://github.com/erdogan-k/nfsmw-ios",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-ca5d5a2d69a960da51f1dfd880add745",
+        "sourceURL": "https://github.com/erdogan-k/nfsmw-ios",
+        "workflowPath": ".github/workflows/update-app-project-ca5d5a2d69a960da51f1dfd880add745.yml"
+      }
+    },
+    {
       "name": "Guitar-Hero-III-for-iOS",
       "catalogID": "project-2f6b3b97106c35f2e7d6c6cd81c783bb",
       "bundleIdentifier": "com.bc.gh3ios",
