@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Guitar-Hero-III-for-iOS",
+      "catalogID": "project-2f6b3b97106c35f2e7d6c6cd81c783bb",
+      "bundleIdentifier": "com.bc.gh3ios",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Guitar-Hero-III-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/Guitar-Hero-III-for-iOS.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-12-18T23:50:38Z",
+          "downloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+          "size": 1800808,
+          "buildVersion": "1.0.2",
+          "releaseChannel": "release",
+          "sha256": "6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd",
+          "sourceAppName": "Guitar Hero III",
+          "sourceAssetName": "Guitar.Hero.III.ipa",
+          "ipaBundleIdentifier": "com.bc.gh3ios",
+          "upstreamAssetURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.gh3ios-6b8240054c51.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+        "checkedAt": "2026-12-22T04:35:03Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS/releases/download/v1.0.2/Guitar.Hero.III.ipa",
+        "sourceURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS"
+      },
+      "githubURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-2f6b3b97106c35f2e7d6c6cd81c783bb",
+        "sourceURL": "https://github.com/b4ttycre4se/Guitar-Hero-III-for-iOS",
+        "workflowPath": ".github/workflows/update-app-project-2f6b3b97106c35f2e7d6c6cd81c783bb.yml"
+      }
+    },
+    {
       "name": "3uFPSync-iOS",
       "catalogID": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
       "bundleIdentifier": "com.sociart.fpsync",
