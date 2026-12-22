@@ -55307,13 +55307,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/xbox-test-4/Madeira.0.2.227.Xbox.test.4.ipa",
-        "checkedAt": "2026-12-22T10:04:49Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-22T10:34:32Z",
+        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.2.230-og",
+          "date": "2026-12-22T10:31:06Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "upstreamAssetURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
+          "size": 366405722,
+          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira.Nightly.230.og.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "230"
+        },
         {
           "version": "xbox-test-4",
           "date": "2026-12-22T09:00:42Z",
