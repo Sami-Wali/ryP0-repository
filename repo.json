@@ -5186,14 +5186,27 @@
       "localizedDescription": "GitHub project request: frs0n/GestaltEdit.",
       "name": "GestaltEdit",
       "status": {
-        "checkedAt": "2026-12-22T10:04:49Z",
-        "checkedDownloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedAt": "2026-12-22T14:17:59Z",
+        "checkedDownloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0/GestaltEdit-v3.0-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: frs0n/GestaltEdit.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0",
+          "date": "2026-12-22T14:17:18Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0/GestaltEdit-v3.0-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0/GestaltEdit-v3.0-unsigned.ipa",
+          "size": 7271122,
+          "sha256": "0b89b7c1f09ad4205d073cd413e8cf2ffee838a56e12ce019c2f2f08c6fe06f2",
+          "ipaBundleIdentifier": "me.ssus.gestaltedit1",
+          "sourceAssetName": "GestaltEdit-v3.0-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "14",
+          "sourceAppName": "GestaltEdit"
+        },
         {
           "buildVersion": "14",
           "date": "2026-11-17T14:42:05Z",
@@ -5208,6 +5221,10 @@
           "upstreamAssetURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
           "version": "2.3.1"
         }
+      ],
+      "bundleIdentifiers": [
+        "me.ssus.gestaltedit1",
+        "me.ssus.gestaltedit"
       ]
     },
     {
