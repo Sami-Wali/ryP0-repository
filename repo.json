@@ -260,6 +260,20 @@
       "category": "Sideloading",
       "versions": [
         {
+          "version": "e559e7cc16c766d70fa6f715526c4e47e136bea6",
+          "date": "2026-12-22T10:59:44Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e559e7cc16c766d70fa6f715526c4e47e136bea6-14c34634bd0d.ipa",
+          "size": 6033920,
+          "sha256": "14c34634bd0db0305f8fdf82429b6855d9a85ecfbbf718c28429299a81ec2346",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17537294929/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "9"
+        },
+        {
           "version": "96dcafc80c14b84092bfd780d79236df0946bc7c",
           "date": "2026-12-22T10:26:42Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
@@ -308,8 +322,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96dcafc80c14b84092bfd780d79236df0946bc7c-938e1431dab7.ipa",
-        "checkedAt": "2026-12-22T10:35:43Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e559e7cc16c766d70fa6f715526c4e47e136bea6-14c34634bd0d.ipa",
+        "checkedAt": "2026-12-22T11:03:59Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -324,7 +338,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/51033851679",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/51040277007",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "bundleIdentifiers": [
