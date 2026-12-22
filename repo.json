@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "3uFPSync-iOS",
+      "catalogID": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Sideloading",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "date": "2026-12-21T16:20:45Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "size": 6033058,
+          "buildVersion": "6",
+          "releaseChannel": "release",
+          "sha256": "f95529508f76613456ea3c97919addc9bd99a50d8f26d6ec74aef0412cdaaf17",
+          "sourceAppName": "3uFPSync-iOS",
+          "sourceAssetName": "3uFPSync-iOS-1.0.6-unsigned.ipa",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "upstreamAssetURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.sociart.fpsync-f95529508f76.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+        "checkedAt": "2026-12-22T04:34:00Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.0.6/3uFPSync-iOS-1.0.6-unsigned.ipa",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS"
+      },
+      "githubURL": "https://github.com/soci-art/3uFPSync-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS",
+        "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
+      }
+    },
+    {
       "name": "TrollSign",
       "catalogID": "project-f7c0a871ce6728721481416f10d6d656",
       "bundleIdentifier": "com.trollsign.app",
