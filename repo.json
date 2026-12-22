@@ -13237,37 +13237,37 @@
       "name": "WQManager",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-22T10:27:45Z",
         "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-        "checkedAt": "2026-12-22T10:04:49Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "v0.7.2",
-          "date": "2026-12-22T04:30:47Z",
+          "date": "2026-12-22T10:24:21Z",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
           "upstreamAssetURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-          "size": 1852373,
-          "sha256": "7ba8e79392afe786cddc45843f6172e45da3f2d1f065f3c15bcf7e7afe0afa81",
+          "size": 1878423,
+          "sha256": "48fbf1ef3426a0114d0883d4b492c12cf6441d27c0545258b13ea112b9fae6fb",
           "ipaBundleIdentifier": "mumu.pduola.HDManager",
           "sourceAssetName": "HDmanager-0.7.2.ipa",
           "releaseChannel": "release",
-          "buildVersion": "13",
+          "buildVersion": "14",
           "sourceAppName": "HDmanager"
         },
         {
           "version": "v0.7.2",
-          "date": "2026-12-22T04:30:47Z",
+          "date": "2026-12-22T10:24:21Z",
           "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
           "upstreamAssetURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
-          "size": 1800338,
-          "sha256": "df15fd5bbc556e5c44e2f772e489532a4fd4675150a6d1abebdc7d2e273e8eb7",
+          "size": 1823141,
+          "sha256": "f4c16c60ef6d396490592632603fa78d377f1b661e6f5f3ac313f627c0ada6af",
           "ipaBundleIdentifier": "mumu.pduola.WQManager",
           "sourceAssetName": "WQManager-0.7.2.ipa",
           "releaseChannel": "release",
-          "buildVersion": "11",
+          "buildVersion": "12",
           "sourceAppName": "WQManager"
         },
         {
