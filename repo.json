@@ -62403,15 +62403,21 @@
       "localizedDescription": "This is a modded version of YouTube Music. This comes with the following tweaks:\nReturn-YouTube-Music-Dislikes, YTMABConfig, YouMusicPiP, VolumeBoostYT and Downloading. You can see more information about the mod at: https://github.com/Mark02-2012/YTMUltimatePLUS",
       "name": "YT Music",
       "status": {
-        "state": "broken",
-        "checkedDownloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
-        "checkedAt": "2026-12-23T22:12:45Z",
-        "message": "Download returned HTTP 404"
+        "state": "healthy",
+        "checkedDownloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_9.51.1.ipa",
+        "checkedAt": "2026-12-23T23:40:59Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Mod by Mark02-2012",
       "tintColor": "#848ef9",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "9.51.1",
+          "date": "2026-12-24T00:00:00Z",
+          "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_1.4_9.51.1.ipa",
+          "size": 111689208
+        },
         {
           "date": "2026-11-08T00:00:00Z",
           "downloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
