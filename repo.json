@@ -38517,13 +38517,26 @@
       "name": "RewindBox",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-        "checkedAt": "2026-12-22T22:06:59Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T00:10:53Z",
+        "checkedDownloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.0.12",
+          "date": "2026-12-23T00:07:43Z",
+          "downloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "upstreamAssetURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.12/RewindBox-0.0.12.ipa",
+          "size": 373145082,
+          "sha256": "64651bde7006b63d50312f549a23354c343b9bfb99b18d5e140525f4bfd7f11c",
+          "ipaBundleIdentifier": "com.neogamelab.neostation",
+          "sourceAssetName": "RewindBox-0.0.12.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "968",
+          "sourceAppName": "RewindBox"
+        },
         {
           "buildVersion": "721",
           "date": "2026-11-10T19:41:55Z",
