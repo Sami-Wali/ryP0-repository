@@ -1441,10 +1441,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-c3280a565e64904b82daa079694428b3",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50932547682",
+        "configId": "project-c3280a565e64904b82daa079694428b3",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51356941966",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -1475,13 +1475,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-        "checkedAt": "2026-12-23T10:09:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
+        "checkedAt": "2026-12-23T15:02:14Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "date": "2026-12-23T14:32:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
+          "size": 25531743,
+          "sha256": "290797b9249b0d4a9083854964f3d24862d9e48320c9ab84a3737b0e59483518",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17675546035/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "74"
+        },
         {
           "buildVersion": "73",
           "date": "2026-12-22T00:11:38Z",
