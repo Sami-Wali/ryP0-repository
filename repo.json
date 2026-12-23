@@ -13467,13 +13467,39 @@
       "name": "WQManager",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/HDmanager-0.7.2.ipa",
-        "checkedAt": "2026-12-23T04:08:04Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T08:12:49Z",
+        "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "upstreamAssetURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+          "size": 1885247,
+          "sha256": "128e28e571e720069c0923f981f14e29a7a55b89c49b66806fb8858f394a867f",
+          "ipaBundleIdentifier": "mumu.pduola.HDManager",
+          "sourceAssetName": "HDmanager-0.7.3.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "15",
+          "sourceAppName": "HDmanager"
+        },
+        {
+          "version": "v0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "upstreamAssetURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "size": 1830324,
+          "sha256": "4680d544a44b66a7a9eb721210d0915427673c71d76ab2c574d162ed4979331b",
+          "ipaBundleIdentifier": "mumu.pduola.WQManager",
+          "sourceAssetName": "WQManager-0.7.3.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "13",
+          "sourceAppName": "WQManager"
+        },
         {
           "buildVersion": "14",
           "date": "2026-12-22T10:24:21Z",
