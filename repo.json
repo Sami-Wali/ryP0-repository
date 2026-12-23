@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Spotube",
+      "catalogID": "project-9ab7e181da0961416cf0c6fb0704fa5c",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "localizedDescription": "GitHub project request: team-spotube/spotube.",
+      "subtitle": "GitHub project request: team-spotube/spotube.",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-23T12:00:03Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+          "size": 48108818,
+          "buildVersion": "1",
+          "releaseChannel": "nightly",
+          "sha256": "76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0",
+          "sourceAppName": "Spotube",
+          "sourceAssetName": "Spotube-ios.ipa",
+          "ipaBundleIdentifier": "org.spotube.spotube.Spotube",
+          "upstreamAssetURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.spotube.spotube.Spotube-76b9437bb03e.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+        "checkedAt": "2026-12-23T16:50:07Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+        "sourceURL": "https://github.com/team-spotube/spotube"
+      },
+      "githubURL": "https://github.com/team-spotube/spotube",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-9ab7e181da0961416cf0c6fb0704fa5c",
+        "sourceURL": "https://github.com/team-spotube/spotube",
+        "workflowPath": ".github/workflows/update-app-project-9ab7e181da0961416cf0c6fb0704fa5c.yml"
+      }
+    },
+    {
       "name": "OSS Document Scanner and OSS Wallet",
       "catalogID": "project-5e882d390b9644a9f849b2e124106d54",
       "bundleIdentifier": "com.akylas.cardwallet",
