@@ -25894,10 +25894,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-d2b372b8cdc3db0c68349a8d5147eae4",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.4",
+        "configId": "project-d2b372b8cdc3db0c68349a8d5147eae4",
+        "sourceURL": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5",
         "workflowPath": ".github/workflows/update-app-project-d2b372b8cdc3db0c68349a8d5147eae4.yml"
       },
       "backup": {
@@ -25928,13 +25928,26 @@
       "name": "Breeze",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.4/Breeze-iOS-v3.1.4.ipa",
-        "checkedAt": "2026-12-23T10:09:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+        "checkedAt": "2026-12-23T10:28:10Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: deretame/Breeze.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.1.5",
+          "date": "2026-12-23T10:23:15Z",
+          "downloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "sha256": "dd484cbef44a0af39f19c88235abdfff5f8d6567a3f1cbbc96a5f62922ca07da",
+          "upstreamAssetURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.5/Breeze-iOS-v3.1.5.ipa",
+          "sourceAssetName": "Breeze-iOS-v3.1.5.ipa",
+          "sourceAppName": "Breeze",
+          "ipaBundleIdentifier": "com.zephyr.breeze",
+          "releaseChannel": "release",
+          "buildVersion": "2228"
+        },
         {
           "buildVersion": "2227",
           "date": "2026-12-14T03:13:46Z",
