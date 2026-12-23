@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "DRIV3R-for-iOS",
+      "catalogID": "project-ab395f18d13a64c0d009b10d524216e2",
+      "bundleIdentifier": "com.bc.driv3rios",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-23T00:15:02Z",
+          "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "size": 227307424,
+          "buildVersion": "1051",
+          "releaseChannel": "release",
+          "sha256": "32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099",
+          "sourceAppName": "Driv3r: Definitive Edition",
+          "sourceAssetName": "Driv3rDefinitiveEdition.ipa",
+          "ipaBundleIdentifier": "com.bc.driv3rios",
+          "upstreamAssetURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driv3rios-32dac09cbf72.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+        "checkedAt": "2026-12-23T16:53:30Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+        "sourceURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS"
+      },
+      "githubURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-ab395f18d13a64c0d009b10d524216e2",
+        "sourceURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS",
+        "workflowPath": ".github/workflows/update-app-project-ab395f18d13a64c0d009b10d524216e2.yml"
+      }
+    },
+    {
       "name": "OSS Weather",
       "catalogID": "project-a4f861df2ba2a5a996274e92b17eabd9",
       "bundleIdentifier": "com.akylas.weather",
