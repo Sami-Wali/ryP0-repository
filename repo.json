@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "OSS Document Scanner and OSS Wallet",
+      "catalogID": "project-5e882d390b9644a9f849b2e124106d54",
+      "bundleIdentifier": "com.akylas.cardwallet",
+      "developerName": "ossappscollective",
+      "localizedDescription": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
+      "subtitle": "Similar to the last request I made, this is made by the same group and includes both their document scanner and wallet apps in the same repo. While available in the App Store, they provide prebuilt IPAs that can be easily sideloaded.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.00.3",
+          "date": "2026-12-09T13:04:22Z",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+          "size": 30877464,
+          "buildVersion": "73",
+          "releaseChannel": "alpha",
+          "sha256": "d4b6fda9a1800cd63223f96b9e137b8c1746ef90d803edc7ec3270fa42b2b6dc",
+          "sourceAppName": "OSS Card Wallet",
+          "sourceAssetName": "nsdocumentscanner.ipa",
+          "ipaBundleIdentifier": "com.akylas.cardwallet",
+          "upstreamAssetURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.cardwallet-d4b6fda9a180.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+        "checkedAt": "2026-12-23T16:20:01Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
+        "sourceURL": "https://github.com/ossappscollective/OSS-DocumentScanner"
+      },
+      "githubURL": "https://github.com/ossappscollective/OSS-DocumentScanner",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-5e882d390b9644a9f849b2e124106d54",
+        "sourceURL": "https://github.com/ossappscollective/OSS-DocumentScanner",
+        "workflowPath": ".github/workflows/update-app-project-5e882d390b9644a9f849b2e124106d54.yml"
+      }
+    },
+    {
       "appType": "Daily Update",
       "automation": {
         "configId": "project-ccda56ae8d7021f04b54e54d8940f9c1",
