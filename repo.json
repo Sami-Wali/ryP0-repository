@@ -19259,12 +19259,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
-        "checkedAt": "2026-12-23T16:10:21Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T16:21:08Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.91-preview-128",
+          "date": "2026-12-23T16:16:26Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles.ipa",
+          "size": 4372892,
+          "sha256": "98fce017787d09e5dc036242c697acf994363a8bd87d26964d45282a0064abcf",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "160",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.91-preview-128",
+          "date": "2026-12-23T16:16:26Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91-preview-128/WQFiles-trollstore.tipa",
+          "size": 4373152,
+          "sha256": "323119e1347566e0544e726e203b56a9dab467779649b555946587711715ebc8",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "160",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.91",
           "date": "2026-12-23T14:59:39Z",
