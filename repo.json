@@ -1656,7 +1656,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51356941966",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51461001195",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -1687,13 +1687,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
-        "checkedAt": "2026-12-23T22:12:45Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-f9e922a7d9a7.ipa",
+        "checkedAt": "2026-12-23T23:32:16Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5b4ea00708d7822fee7d194bc00382ea56121ecb",
+          "date": "2026-12-23T23:12:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5b4ea00708d7822fee7d194bc00382ea56121ecb-f9e922a7d9a7.ipa",
+          "size": 25766425,
+          "sha256": "f9e922a7d9a782ae7b9563071ea06a71fc0783f63253716004e1f45f66917d9f",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17718336442/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "79"
+        },
         {
           "version": "v1.7.6",
           "date": "2026-12-23T17:33:53Z",
