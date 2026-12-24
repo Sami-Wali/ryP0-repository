@@ -3542,13 +3542,26 @@
       "name": "Horizon PE",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.6/HorizonPE-1.1.6.ipa",
-        "checkedAt": "2026-12-24T10:15:02Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-24T11:57:36Z",
+        "checkedDownloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Horizon ios port made with much better controls and care.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.7",
+          "date": "2026-12-24T11:56:39Z",
+          "downloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+          "upstreamAssetURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.7/HorizonPE-1.1.7.ipa",
+          "size": 55971900,
+          "sha256": "bb926bf93ea9b2fa9307f78c169265ae6002d5e097669e117b8f43ae8ac32272",
+          "ipaBundleIdentifier": "dev.horizon.pocketedition",
+          "sourceAssetName": "HorizonPE-1.1.7.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "438",
+          "sourceAppName": "Horizon PE"
+        },
         {
           "version": "v1.1.6",
           "date": "2026-12-23T23:10:22Z",
