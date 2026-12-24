@@ -56520,10 +56520,9 @@
       "localizedDescription": "",
       "name": "Madeira",
       "status": {
-        "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f-f5a32238442e.ipa",
-        "checkedAt": "2026-12-24T16:47:53Z",
-        "message": "Updated by private automation"
+        "state": "update-error",
+        "checkedAt": "2026-12-24T16:48:47Z",
+        "message": "Private updater: GitHub API closed connection before completing its response."
       },
       "subtitle": "",
       "updatePolicy": "daily",
