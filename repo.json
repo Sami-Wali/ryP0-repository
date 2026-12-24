@@ -26041,7 +26041,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-83b07021643b9ed0bd00b972e2fca6f6",
-        "sourceURL": "https://github.com/mirazbakis/AltLoad/actions/runs/51617511080",
+        "sourceURL": "https://github.com/mirazbakis/AltLoad/actions/runs/51630372688",
         "workflowPath": ".github/workflows/update-app-project-83b07021643b9ed0bd00b972e2fca6f6.yml"
       },
       "backup": {
@@ -26073,13 +26073,26 @@
       "name": "AltLoad",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
-        "checkedAt": "2026-12-24T16:16:14Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
+        "checkedAt": "2026-12-24T17:15:31Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "9d50137c945890f293527cae6dd9a7b58cfc26e5",
+          "date": "2026-12-24T17:02:25Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-9d50137c945890f293527cae6dd9a7b58cfc26e5-6dba89c0cda0.ipa",
+          "size": 19460742,
+          "sha256": "6dba89c0cda061793e6a260e24daa4de061294259d508d5d04a873ac87a29d3b",
+          "upstreamAssetURL": "https://api.github.com/repos/mirazbakis/AltLoad/actions/artifacts/17785479860/zip",
+          "sourceAssetName": "AltLoad.ipa",
+          "sourceAppName": "AltLoad",
+          "ipaBundleIdentifier": "com.mirazbakis.altload",
+          "releaseChannel": "actions",
+          "buildVersion": "29"
+        },
         {
           "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
           "date": "2026-12-24T15:44:01Z",
