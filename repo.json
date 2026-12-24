@@ -56376,9 +56376,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-willfaust-madeora-e97f8532",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/44052105243",
+        "configId": "com-willfaust-madeora-e97f8532",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/51517951806",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -56404,13 +56404,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-24T05:28:58Z",
-        "checkedDownloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d11793fbc92c480a20abf499c2f040e5663460b8-8056fbaeae49.ipa",
+        "checkedAt": "2026-12-24T06:26:40Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d11793fbc92c480a20abf499c2f040e5663460b8",
+          "date": "2026-12-24T05:28:26Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d11793fbc92c480a20abf499c2f040e5663460b8-8056fbaeae49.ipa",
+          "size": 247604675,
+          "sha256": "8056fbaeae49f2be10132c25d76e9582051a609c178ab8a3cd46edfd1dca6579",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/17742469040/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "233"
+        },
         {
           "version": "v0.3.0",
           "date": "2026-12-24T05:23:51Z",
