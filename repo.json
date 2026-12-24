@@ -56520,10 +56520,9 @@
       "localizedDescription": "",
       "name": "Madeira",
       "status": {
-        "state": "healthy",
-        "checkedDownloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-        "checkedAt": "2026-12-24T16:16:14Z",
-        "message": "Download is available"
+        "state": "update-error",
+        "checkedAt": "2026-12-24T16:39:23Z",
+        "message": "Private updater: GitHub API closed connection before completing its response."
       },
       "subtitle": "",
       "updatePolicy": "daily",
