@@ -56520,13 +56520,26 @@
       "localizedDescription": "",
       "name": "Madeira",
       "status": {
-        "state": "update-error",
-        "checkedAt": "2026-12-24T16:48:47Z",
-        "message": "Private updater: GitHub API closed connection before completing its response."
+        "state": "healthy",
+        "checkedAt": "2026-12-24T16:53:57Z",
+        "checkedDownloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.3.4",
+          "date": "2026-12-24T16:41:45Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "upstreamAssetURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+          "size": 426374210,
+          "sha256": "39d468d67f649e9dbd72eb35de9958154dd29ce4a80a83b3acb4debe211c6839",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira-0.3.4.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "304"
+        },
         {
           "version": "9521fd87f91b079c71e7a4df9cb6c2d20cfc3a6f",
           "date": "2026-12-24T15:40:17Z",
