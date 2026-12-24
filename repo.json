@@ -5738,13 +5738,26 @@
       "name": "GestaltEdit",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.2/GestaltEdit-v3.0.2-adhoc.ipa",
-        "checkedAt": "2026-12-24T10:15:02Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-24T14:37:29Z",
+        "checkedDownloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: frs0n/GestaltEdit.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.4",
+          "date": "2026-12-24T14:35:12Z",
+          "downloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+          "upstreamAssetURL": "https://github.com/frs0n/GestaltEdit/releases/download/v3.0.4/GestaltEdit-v3.0.4-adhoc.ipa",
+          "size": 6031105,
+          "sha256": "1c6aac943c8aff50d55bdd7b0d9cf5797006e8995576cd8926a7a3038f720553",
+          "ipaBundleIdentifier": "me.ssus.gestaltedit1",
+          "sourceAssetName": "GestaltEdit-v3.0.4-adhoc.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "18",
+          "sourceAppName": "GestaltEdit"
+        },
         {
           "version": "v3.0.2",
           "date": "2026-12-22T14:42:21Z",
