@@ -56456,13 +56456,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-696a531ef9cec47b0142ecb825a5e06e15ea7694-516a6c00922a.ipa",
-        "checkedAt": "2026-12-24T11:12:41Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-24T11:18:14Z",
+        "checkedDownloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.3.3",
+          "date": "2026-12-24T11:05:15Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "upstreamAssetURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "sha256": "e60aa76f5d5306dd99ed43861ae94b5a193be0313a1d652b1a03071464a26820",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira-0.3.3.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "236"
+        },
         {
           "version": "696a531ef9cec47b0142ecb825a5e06e15ea7694",
           "date": "2026-12-24T09:55:48Z",
