@@ -6641,13 +6641,26 @@
       "name": "ZYX",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-24T02:25:55Z",
-        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+        "checkedAt": "2026-12-24T02:50:51Z",
+        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "ZYX music which change your way listening and using music app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "test-build-695",
+          "date": "2026-12-24T02:47:28Z",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/test-build-695/Zyx-unsigned.ipa",
+          "size": 46669849,
+          "sha256": "d37952603a6ddd954deb6db2281efce0642c978d8f07f81be70dfef7d05b3f0b",
+          "ipaBundleIdentifier": "com.henrywizzrd.zyx",
+          "sourceAssetName": "Zyx-unsigned.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "695",
+          "sourceAppName": "Zyx"
+        },
         {
           "version": "v1.5.0",
           "date": "2026-12-24T02:21:21Z",
