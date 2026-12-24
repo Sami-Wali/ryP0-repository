@@ -30354,10 +30354,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-3c27f9223659f404df544efbe467a17a",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/oledz-i/Hinoki/releases/tag/v2.0.1",
+        "configId": "project-3c27f9223659f404df544efbe467a17a",
+        "sourceURL": "https://github.com/oledz-i/Hinoki/releases/tag/v3.0.0",
         "workflowPath": ".github/workflows/update-app-project-3c27f9223659f404df544efbe467a17a.yml"
       },
       "backup": {
@@ -30388,13 +30388,26 @@
       "name": "Vita3KiOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v2.0.1/Hinoki-2.0.1.ipa",
-        "checkedAt": "2026-12-24T16:16:14Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+        "checkedAt": "2026-12-24T17:13:09Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.0",
+          "date": "2026-12-24T17:07:27Z",
+          "downloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+          "size": 39575262,
+          "sha256": "c70074cb08e1741e20ce8e82a8407fa4835966ee29fd0addfaa9272ed09c1c4f",
+          "upstreamAssetURL": "https://github.com/oledz-i/Hinoki/releases/download/v3.0.0/Hinoki-3.0.0.ipa",
+          "sourceAssetName": "Hinoki-3.0.0.ipa",
+          "sourceAppName": "Hinoki",
+          "ipaBundleIdentifier": "org.vita3k.ios",
+          "releaseChannel": "release",
+          "buildVersion": "653"
+        },
         {
           "buildVersion": "448",
           "date": "2026-12-07T13:22:30Z",
