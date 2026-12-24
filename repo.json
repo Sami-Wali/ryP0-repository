@@ -26038,10 +26038,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-83b07021643b9ed0bd00b972e2fca6f6",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/mirazbakis/AltLoad/actions/runs/36167622927",
+        "configId": "project-83b07021643b9ed0bd00b972e2fca6f6",
+        "sourceURL": "https://github.com/mirazbakis/AltLoad/actions/runs/51617511080",
         "workflowPath": ".github/workflows/update-app-project-83b07021643b9ed0bd00b972e2fca6f6.yml"
       },
       "backup": {
@@ -26073,13 +26073,26 @@
       "name": "AltLoad",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-        "checkedAt": "2026-12-24T10:15:02Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
+        "checkedAt": "2026-12-24T15:53:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "8eeaa7809e073fd596580ce3e254f396ae535dc7",
+          "date": "2026-12-24T15:44:01Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-83b07021643b9ed0bd00b972e2fca6f6-8eeaa7809e073fd596580ce3e254f396ae535dc7-5e54f747a4cc.ipa",
+          "size": 18116749,
+          "sha256": "5e54f747a4ccf6ce2de3f34d8486729225199abf0f6c773eb98e596b07f4106f",
+          "upstreamAssetURL": "https://api.github.com/repos/mirazbakis/AltLoad/actions/artifacts/17781791889/zip",
+          "sourceAssetName": "AltLoad.ipa",
+          "sourceAppName": "AltLoad",
+          "ipaBundleIdentifier": "com.mirazbakis.altload",
+          "releaseChannel": "actions",
+          "buildVersion": "29"
+        },
         {
           "version": "v3.0.0",
           "date": "2026-12-23T14:36:41Z",
