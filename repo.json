@@ -205,6 +205,19 @@
       "category": "Social",
       "versions": [
         {
+          "version": "v6.3.0",
+          "date": "2026-12-25T16:44:32Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "upstreamAssetURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+          "size": 49096748,
+          "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+          "ipaBundleIdentifier": "org.spotube.spotube.Spotube",
+          "sourceAssetName": "Spotube-ios.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Spotube"
+        },
+        {
           "version": "1.0",
           "date": "2026-12-23T12:00:03Z",
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
@@ -224,9 +237,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-25T16:48:14Z",
+        "checkedDownloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -249,7 +262,10 @@
         "sha256": "76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0",
         "size": 48108818,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "org.spotube.spotube.Spotube"
+      ]
     },
     {
       "name": "OSS Document Scanner and OSS Wallet",
