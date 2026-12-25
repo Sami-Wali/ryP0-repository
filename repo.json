@@ -10,6 +10,32 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "emulators-v0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 122659284,
+          "sha256": "8289e42a272f4e21332e0202d615a654f0bd5b422d389051bd5bcad7909e17f2",
+          "ipaBundleIdentifier": "org.xenith.wiiu",
+          "sourceAssetName": "Xenith-WiiU-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "114",
+          "sourceAppName": "Xenith Wii U"
+        },
+        {
+          "version": "emulators-v0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Xbox-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 81047458,
+          "sha256": "481c894ba2e88e3b5b6a46421c40e084c3dfad1e509d3f2b061f2ef82a0088b5",
+          "ipaBundleIdentifier": "org.xenith.xbox",
+          "sourceAssetName": "Xenith-Xbox-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "114",
+          "sourceAppName": "Xenith Xbox"
+        },
+        {
           "version": "0.3.1",
           "date": "2026-12-25T04:34:41Z",
           "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
@@ -30,9 +56,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
-        "checkedAt": "2026-12-25T07:04:27Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-25T07:09:36Z",
+        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-WiiU-Emulators-Only.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -48,7 +74,12 @@
         "configId": "project-fd061d3f32e9e9b72ceb3e72bfa30ae6",
         "sourceURL": "https://github.com/ibuhs/Xenith",
         "workflowPath": ".github/workflows/update-app-project-fd061d3f32e9e9b72ceb3e72bfa30ae6.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "org.xenith.wiiu",
+        "org.xenith.xbox",
+        "org.xenith.app"
+      ]
     },
     {
       "name": "DRIV3R-for-iOS",
