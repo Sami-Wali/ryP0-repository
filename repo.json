@@ -1983,13 +1983,39 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-fa3ec7fdf05941a2d33a5acba4fded6762240104-54c403e84dde.tipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-25T15:03:35Z",
+        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.8.0",
+          "date": "2026-12-25T14:50:10Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
+          "size": 26266207,
+          "sha256": "033edb7d46e9e233b1443c2caa4fc59cc3778dc07b92afa29003c6d45d910b2b",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "sourceAssetName": "iLoaderX.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "93",
+          "sourceAppName": "iLoader X"
+        },
+        {
+          "version": "v1.8.0",
+          "date": "2026-12-25T14:49:56Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.ipa",
+          "size": 26173861,
+          "sha256": "0101bf935c2d10df3d52f6bc18e86fd1631593efa57a6ea7889f0809e50452bd",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "sourceAssetName": "iLoaderX.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "93",
+          "sourceAppName": "iLoader X"
+        },
         {
           "version": "fa3ec7fdf05941a2d33a5acba4fded6762240104",
           "date": "2026-12-25T12:58:32Z",
