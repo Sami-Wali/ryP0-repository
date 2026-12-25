@@ -599,7 +599,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/51757528120",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/51760520129",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "bundleIdentifier": "com.sociart.fpsync",
@@ -623,13 +623,27 @@
       "name": "3uFPSync-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-d245749ad8872ff0594dd6de8883e3b8b17f4757-3fce384ae043.ipa",
-        "checkedAt": "2026-12-25T08:54:06Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96ee7c1e2c2c7b1f64a5a9ad064df5cd3da7df44-fc14bdcd86a6.ipa",
+        "checkedAt": "2026-12-25T09:13:57Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "96ee7c1e2c2c7b1f64a5a9ad064df5cd3da7df44",
+          "date": "2026-12-25T09:08:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-96ee7c1e2c2c7b1f64a5a9ad064df5cd3da7df44-fc14bdcd86a6.ipa",
+          "size": 6885404,
+          "sha256": "fc14bdcd86a630b74ad7130ded95cce91d47475a592d0847f592e2dffb062418",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17838826793/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "d245749ad8872ff0594dd6de8883e3b8b17f4757",
           "date": "2026-12-25T08:45:25Z",
