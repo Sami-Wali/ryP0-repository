@@ -53419,13 +53419,25 @@
       "name": "kartpad",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.15/KartPad-v0.8.15-ios-for-padmint.ipa",
-        "checkedAt": "2026-12-25T02:42:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-25T05:24:13Z",
+        "checkedDownloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: chrissotraidis/kartpad.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.8.16",
+          "date": "2026-12-25T05:21:17Z",
+          "downloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
+          "upstreamAssetURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.16/KartPad-v0.8.16-ios-for-padmint.ipa",
+          "size": 9633086,
+          "sha256": "f60a82d9856475ed916190c03eb4f88496dcf8438d0d8951584c64f9d6240cf8",
+          "ipaBundleIdentifier": "dev.kartpad.app",
+          "sourceAssetName": "KartPad-v0.8.16-ios-for-padmint.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "282"
+        },
         {
           "buildVersion": "281",
           "date": "2026-12-18T08:29:45Z",
