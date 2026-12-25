@@ -10,6 +10,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v0.3.11",
+          "date": "2026-12-25T18:02:13Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "size": 5388638,
+          "sha256": "a55df6338b229b4cd9abcf6f969c1891dd67d2a1a9ffc513197e637ab5f03404",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "98",
+          "sourceAppName": "DroidDeck"
+        },
+        {
           "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
           "date": "2026-12-25T17:23:06Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
@@ -30,9 +43,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
-        "checkedAt": "2026-12-25T17:43:10Z",
-        "message": "Imported and mirrored after IPA validation"
+        "checkedAt": "2026-12-25T18:03:20Z",
+        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -48,7 +61,10 @@
         "configId": "project-79f8761f730776ba370bf1ae3725476a",
         "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS",
         "workflowPath": ".github/workflows/update-app-project-79f8761f730776ba370bf1ae3725476a.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.droiddeck.ios"
+      ]
     },
     {
       "name": "Xenith",
