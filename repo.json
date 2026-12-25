@@ -50978,7 +50978,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "org-zhaohe-miniwatts-c828cf18",
-        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/51710501460",
+        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/51713952786",
         "workflowPath": ".github/workflows/update-app-org-zhaohe-miniwatts-c828cf18.yml"
       },
       "backup": {
@@ -51005,13 +51005,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-c4b997ef4c9095ff28bc748da7c107dae42edf2c-509812d62158.ipa",
-        "checkedAt": "2026-12-25T02:43:49Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
+        "checkedAt": "2026-12-25T03:28:54Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "53183884698e28ad568bb051c5da21680b188e8c",
+          "date": "2026-12-25T03:03:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
+          "size": 3533308,
+          "sha256": "21cc08103ed10942abe27767e702e817a83a10e74aeb64a4b314dffb7883c2c5",
+          "upstreamAssetURL": "https://api.github.com/repos/ResistanceTo/MiniWatts/actions/artifacts/17821488231/zip",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "releaseChannel": "actions",
+          "buildVersion": "30"
+        },
         {
           "version": "c4b997ef4c9095ff28bc748da7c107dae42edf2c",
           "date": "2026-12-25T02:35:58Z",
