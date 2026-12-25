@@ -50976,9 +50976,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "org-zhaohe-miniwatts-c828cf18",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/49987100735",
+        "configId": "org-zhaohe-miniwatts-c828cf18",
+        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/50755102099",
         "workflowPath": ".github/workflows/update-app-org-zhaohe-miniwatts-c828cf18.yml"
       },
       "backup": {
@@ -51005,13 +51005,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
-        "checkedAt": "2026-12-24T16:16:14Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-50621aa24cfabcdb11a6941548af89f968a3fed9-612d625d1196.ipa",
+        "checkedAt": "2026-12-25T02:31:11Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "50621aa24cfabcdb11a6941548af89f968a3fed9",
+          "date": "2026-12-21T07:53:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-50621aa24cfabcdb11a6941548af89f968a3fed9-612d625d1196.ipa",
+          "size": 3383904,
+          "sha256": "612d625d11965058ff10eb9c3fc72ef8a78eb3fc5f39723fcf04bd93e9b9282d",
+          "upstreamAssetURL": "https://api.github.com/repos/ResistanceTo/MiniWatts/actions/artifacts/17817799811/zip",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "releaseChannel": "actions",
+          "buildVersion": "27"
+        },
         {
           "buildVersion": "25",
           "date": "2026-12-17T05:51:52Z",
