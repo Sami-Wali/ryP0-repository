@@ -51005,13 +51005,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
-        "checkedAt": "2026-12-25T03:28:54Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-25T03:33:32Z",
+        "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "30"
+        },
         {
           "version": "53183884698e28ad568bb051c5da21680b188e8c",
           "date": "2026-12-25T03:03:31Z",
