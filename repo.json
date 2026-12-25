@@ -61824,7 +61824,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "sideinstaller",
-        "sourceURL": "https://github.com/FrizzleM/SideInstaller/actions/runs/51780441478",
+        "sourceURL": "https://github.com/FrizzleM/SideInstaller/actions/runs/51825912331",
         "workflowPath": ".github/workflows/update-app-sideinstaller.yml"
       },
       "backup": {
@@ -61846,13 +61846,25 @@
       "name": "SideInstaller",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-1cc513ac83dfc473cbc6909115b99515a63d3ecd-0f63a7f95ae3.ipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-11c08685a948483420fa97680b9c48b299467f74-cb075bc6135e.ipa",
+        "checkedAt": "2026-12-25T18:19:55Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF2D55",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "11c08685a948483420fa97680b9c48b299467f74",
+          "date": "2026-12-25T18:01:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-11c08685a948483420fa97680b9c48b299467f74-cb075bc6135e.ipa",
+          "size": 13495993,
+          "sha256": "cb075bc6135e98443d91c8518fb478ef8197e22bada5a5b48aaf6ee8909735d5",
+          "upstreamAssetURL": "https://api.github.com/repos/FrizzleM/SideInstaller/actions/artifacts/17864663116/zip",
+          "sourceAssetName": "SideInstaller.ipa",
+          "ipaBundleIdentifier": "com.frizzlem.sideinstaller",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "1cc513ac83dfc473cbc6909115b99515a63d3ecd",
           "date": "2026-12-25T11:49:46Z",
