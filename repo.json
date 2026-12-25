@@ -1353,13 +1353,26 @@
       "name": "keyreach",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.5/KeyReach-1.0.5-unsigned.ipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-25T16:12:53Z",
+        "checkedDownloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Please add KeyReach, my free Arabic–English keyboard for iPhone with 20 Kuwaiti stickers, clipboard history, favorites, and customizable themes. Please link to the official GitHub Releases so users can follow future updates.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.0.6",
+          "date": "2026-12-25T16:12:18Z",
+          "downloadURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.6/KeyReach-1.0.6-unsigned.ipa",
+          "size": 2834445,
+          "sha256": "50123663f2fe7e6b70129b27774b5957a67bce675f2c23a1bf36366e8eace771",
+          "ipaBundleIdentifier": "dev.keyreach.beta",
+          "sourceAssetName": "KeyReach-1.0.6-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "5",
+          "sourceAppName": "KeyReach"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-15T05:20:45Z",
