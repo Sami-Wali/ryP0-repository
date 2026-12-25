@@ -1,6 +1,56 @@
 {
   "apps": [
     {
+      "name": "DroidDeck-iOS",
+      "catalogID": "project-79f8761f730776ba370bf1ae3725476a",
+      "bundleIdentifier": "com.droiddeck.ios",
+      "developerName": "Droid-Deck",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
+          "date": "2026-12-25T17:23:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
+          "size": 5388633,
+          "buildVersion": "97",
+          "releaseChannel": "actions",
+          "sha256": "f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c",
+          "sourceAppName": "DroidDeck",
+          "sourceAssetName": "DroidDeck.ipa",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17862568316/zip",
+          "sourceArchiveEntry": "DroidDeck.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
+        "checkedAt": "2026-12-25T17:43:10Z",
+        "message": "Imported and mirrored after IPA validation"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "mirror-release",
+        "originURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17862568316/zip",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS"
+      },
+      "githubURL": "https://github.com/Droid-Deck/DroidDeck-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-79f8761f730776ba370bf1ae3725476a",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS",
+        "workflowPath": ".github/workflows/update-app-project-79f8761f730776ba370bf1ae3725476a.yml"
+      }
+    },
+    {
       "name": "Xenith",
       "catalogID": "project-fd061d3f32e9e9b72ceb3e72bfa30ae6",
       "bundleIdentifier": "org.xenith.app",
