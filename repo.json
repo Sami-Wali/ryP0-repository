@@ -10,6 +10,20 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "a3c9e6713d525455d17b42246f0e791af4ff7bf0",
+          "date": "2026-12-25T19:38:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a3c9e6713d525455d17b42246f0e791af4ff7bf0-eb19ff8a26c1.ipa",
+          "size": 5389894,
+          "sha256": "eb19ff8a26c11d7984037c227a6bdee2d114a8566219ac0ce6c842ddd86b834c",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17868897435/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "105"
+        },
+        {
           "version": "v0.3.13",
           "date": "2026-12-25T18:46:11Z",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
@@ -83,9 +97,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-25T18:48:22Z",
-        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-a3c9e6713d525455d17b42246f0e791af4ff7bf0-eb19ff8a26c1.ipa",
+        "checkedAt": "2026-12-25T19:49:14Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -99,7 +113,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-79f8761f730776ba370bf1ae3725476a",
-        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS/actions/runs/51829443309",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS/actions/runs/51837762068",
         "workflowPath": ".github/workflows/update-app-project-79f8761f730776ba370bf1ae3725476a.yml"
       },
       "bundleIdentifiers": [
