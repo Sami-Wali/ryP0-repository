@@ -1952,7 +1952,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51631089574",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51772698337",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -1983,13 +1983,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-879c8cb2b77152348b5337915e035f233f2b4acb-21b3140b6dcd.tipa",
-        "checkedAt": "2026-12-25T08:43:12Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-f58eda2b7428.ipa",
+        "checkedAt": "2026-12-25T11:19:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5037cac7bc00ae06290f5ddaf4da725356ab1b30",
+          "date": "2026-12-25T10:45:58Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-5037cac7bc00ae06290f5ddaf4da725356ab1b30-f58eda2b7428.ipa",
+          "size": 26157060,
+          "sha256": "f58eda2b742898954693d5095207eb30ac140a05e2578ed6f3bbe8dd4805d0a0",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17845131543/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "88"
+        },
         {
           "version": "879c8cb2b77152348b5337915e035f233f2b4acb",
           "date": "2026-12-24T17:06:51Z",
