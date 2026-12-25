@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Xenith",
+      "catalogID": "project-fd061d3f32e9e9b72ceb3e72bfa30ae6",
+      "bundleIdentifier": "org.xenith.app",
+      "developerName": "ibuhs",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-25T04:34:41Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
+          "size": 402336434,
+          "buildVersion": "114",
+          "releaseChannel": "release",
+          "sha256": "35d4e4087aad7911562abfe1d25755a15ca83d60846a25971781a256a2e05180",
+          "sourceAppName": "Xenith",
+          "sourceAssetName": "Xenith-Emulators-Only.ipa",
+          "ipaBundleIdentifier": "org.xenith.app",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.xenith.app-35d4e4087aad.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
+        "checkedAt": "2026-12-25T07:04:27Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
+        "sourceURL": "https://github.com/ibuhs/Xenith"
+      },
+      "githubURL": "https://github.com/ibuhs/Xenith",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-fd061d3f32e9e9b72ceb3e72bfa30ae6",
+        "sourceURL": "https://github.com/ibuhs/Xenith",
+        "workflowPath": ".github/workflows/update-app-project-fd061d3f32e9e9b72ceb3e72bfa30ae6.yml"
+      }
+    },
+    {
       "name": "DRIV3R-for-iOS",
       "catalogID": "project-ab395f18d13a64c0d009b10d524216e2",
       "bundleIdentifier": "com.bc.driv3rios",
