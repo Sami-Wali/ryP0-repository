@@ -60581,7 +60581,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-nuvio-media-579c450d",
-        "sourceURL": "https://github.com/NuvioMedia/NuvioMobile/actions/runs/51717714491",
+        "sourceURL": "https://github.com/NuvioMedia/NuvioMobile/actions/runs/51966722157",
         "workflowPath": ".github/workflows/update-app-com-nuvio-media-579c450d.yml"
       },
       "backup": {
@@ -60607,13 +60607,25 @@
       "name": "Nuvio",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-full-release.ipa",
-        "checkedAt": "2026-12-26T15:03:48Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca-cf0c13b991c1.ipa",
+        "checkedAt": "2026-12-26T17:36:22Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca",
+          "date": "2026-12-26T15:15:40Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca-cf0c13b991c1.ipa",
+          "size": 93687418,
+          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
+          "upstreamAssetURL": "https://api.github.com/repos/NuvioMedia/NuvioMobile/actions/artifacts/17925322614/zip",
+          "sourceAssetName": "nuvio-1.1.0-beta.12-full-release.ipa",
+          "ipaBundleIdentifier": "com.nuvio.media",
+          "releaseChannel": "actions",
+          "buildVersion": "170"
+        },
         {
           "version": "1.1.0-beta.11",
           "date": "2026-12-25T05:16:45Z",
