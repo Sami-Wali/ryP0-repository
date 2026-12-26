@@ -10,6 +10,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v0.3.19",
+          "date": "2026-12-26T07:53:38Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
+          "size": 5391710,
+          "sha256": "144ee5e0279d614b058ef8497038545ced2a1decfd3c1334394d20b6ef14fb22",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "124",
+          "sourceAppName": "DroidDeck"
+        },
+        {
           "version": "5c4892739085bae7c66ea0450a52ff1e6736a652",
           "date": "2026-12-26T07:38:03Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5c4892739085bae7c66ea0450a52ff1e6736a652-f0a50e8ec145.ipa",
@@ -232,9 +245,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-5c4892739085bae7c66ea0450a52ff1e6736a652-f0a50e8ec145.ipa",
-        "checkedAt": "2026-12-26T07:51:31Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-26T08:00:05Z",
+        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
