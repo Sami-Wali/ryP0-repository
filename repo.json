@@ -1182,6 +1182,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "com.akylas.cardwallet/ios/alpha/2.00.4/74",
+          "date": "2026-12-26T21:53:29Z",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
+          "upstreamAssetURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
+          "size": 30746891,
+          "sha256": "55cb033649f570d03f6062525f55485bd0120cdbd88a1f925564c9e09e3fac14",
+          "ipaBundleIdentifier": "com.akylas.cardwallet",
+          "sourceAssetName": "nsdocumentscanner.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "74",
+          "sourceAppName": "OSS Card Wallet"
+        },
+        {
           "version": "2.00.3",
           "date": "2026-12-09T13:04:22Z",
           "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
@@ -1202,9 +1215,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.3/73/nsdocumentscanner.ipa",
-        "checkedAt": "2026-12-26T21:04:49Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T21:59:08Z",
+        "checkedDownloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -1227,7 +1240,10 @@
         "sha256": "d4b6fda9a1800cd63223f96b9e137b8c1746ef90d803edc7ec3270fa42b2b6dc",
         "size": 30877464,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.akylas.cardwallet"
+      ]
     },
     {
       "appType": "Daily Update",
