@@ -10,6 +10,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v0.3.16",
+          "date": "2026-12-26T03:10:21Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+          "size": 5389932,
+          "sha256": "adba034c9c15a29082bc3363c85a40379462527803621b1d423964435bd5d253",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "113",
+          "sourceAppName": "DroidDeck"
+        },
+        {
           "version": "v0.3.15",
           "date": "2026-12-25T23:40:58Z",
           "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.15/DroidDeck.ipa",
@@ -137,9 +150,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.15/DroidDeck.ipa",
-        "checkedAt": "2026-12-26T03:01:40Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T03:13:19Z",
+        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
