@@ -64119,7 +64119,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "jessi",
-        "sourceURL": "https://github.com/Baconium/JESSI/releases/tag/1.2",
+        "sourceURL": "https://github.com/Baconium/JESSI/releases/tag/1.2.1",
         "workflowPath": ".github/workflows/update-app-jessi.yml"
       },
       "backup": {
@@ -64139,13 +64139,25 @@
       "name": "JESSI",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2-d8ac45e35ad9.ipa",
-        "checkedAt": "2026-12-26T09:02:49Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2.1-53d166c8c853.ipa",
+        "checkedAt": "2026-12-26T10:55:05Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#4A90E2",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2026-12-26T10:53:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/jessi-1.2.1-53d166c8c853.ipa",
+          "size": 19092560,
+          "sha256": "53d166c8c8534697878f6bc6aeee2583cab08d4bec138fbcbcb77bf9e28f6f2a",
+          "upstreamAssetURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa",
+          "sourceAssetName": "JESSI.ipa",
+          "ipaBundleIdentifier": "com.baconmania.jessi",
+          "releaseChannel": "release",
+          "buildVersion": "1"
+        },
         {
           "version": "1.2",
           "date": "2026-12-24T19:53:41Z",
