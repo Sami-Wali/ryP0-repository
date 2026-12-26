@@ -7112,10 +7112,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-7e91e4c7a3133592f51ad806522e9424",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/latest-ios",
+        "configId": "project-7e91e4c7a3133592f51ad806522e9424",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261226-1113-cf86f4f",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "backup": {
@@ -7148,13 +7148,26 @@
       "name": "GameStream",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-26T09:02:49Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1113-cf86f4f/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-26T11:29:03Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ITZproVenom/Gamestream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-beta-20261226-1113-cf86f4f",
+          "date": "2026-12-26T11:24:44Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1113-cf86f4f/Arcveil-unsigned.ipa",
+          "size": 35873655,
+          "sha256": "af2fe2f82bd813b6a6f2847faafcffd78a3c4420606494c3a15553eb4c05b55f",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1113-cf86f4f/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1056"
+        },
         {
           "buildVersion": "1045",
           "date": "2026-12-18T17:33:10Z",
