@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "ePhone",
+      "catalogID": "project-5644964dc84eb3d82bac88f48750fc71",
+      "bundleIdentifier": "com.ephone.app",
+      "developerName": "ePhone-ios",
+      "localizedDescription": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "2.2.6",
+          "date": "2026-12-26T17:44:45Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63145861,
+          "buildVersion": "73",
+          "releaseChannel": "release",
+          "sha256": "3d8700d894260a9663b24f26d7e13b82de66580ea261fb9de742d3ece6c9d2ba",
+          "sourceAppName": "ePhone",
+          "sourceAssetName": "ePhone-2.2.6-adhoc.ipa",
+          "ipaBundleIdentifier": "com.ephone.app",
+          "upstreamAssetURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ephone.app-3d8700d89426.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+        "checkedAt": "2026-12-26T18:47:55Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+        "sourceURL": "https://github.com/ePhone-ios/ePhone"
+      },
+      "githubURL": "https://github.com/ePhone-ios/ePhone",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-5644964dc84eb3d82bac88f48750fc71",
+        "sourceURL": "https://github.com/ePhone-ios/ePhone",
+        "workflowPath": ".github/workflows/update-app-project-5644964dc84eb3d82bac88f48750fc71.yml"
+      }
+    },
+    {
       "name": "lara-f2",
       "catalogID": "project-f3f7105fe267929ef9679dbdd165a614",
       "bundleIdentifier": "com.roooot.lara",
