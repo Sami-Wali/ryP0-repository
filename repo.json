@@ -4014,13 +4014,26 @@
       "name": "BrogueCE-1.15.1-zh-ios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0/BrogueCE-1.16-zh-ios-unsigned.ipa",
-        "checkedAt": "2026-12-26T03:01:40Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T03:17:50Z",
+        "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: asac123/BrogueCE-1.15.1-zh-ios.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v8.0.1",
+          "date": "2026-12-26T03:15:39Z",
+          "downloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v8.0.1/BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "size": 1502380,
+          "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6",
+          "ipaBundleIdentifier": "com.broguece.ios-zh",
+          "sourceAssetName": "BrogueCE-1.16-zh-ios-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "BrogueCE"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-12T15:42:36Z",
