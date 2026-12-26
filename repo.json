@@ -2424,7 +2424,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51942671240",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51946530032",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -2455,13 +2455,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
-        "checkedAt": "2026-12-26T11:56:01Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-8ef54db7d28e.ipa",
+        "checkedAt": "2026-12-26T13:04:57Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "date": "2026-12-26T12:17:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-8ef54db7d28e.ipa",
+          "size": 26926827,
+          "sha256": "8ef54db7d28ea9bd378a14c1668b9db1d9dbcded17c73f0f9b9a306c3cec08a4",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17913910066/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "100"
+        },
         {
           "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
           "date": "2026-12-26T11:42:05Z",
