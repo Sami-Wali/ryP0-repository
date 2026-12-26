@@ -60,6 +60,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v2.2.6-build.73",
+          "date": "2026-12-26T18:56:33Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "upstreamAssetURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
+          "size": 63168714,
+          "sha256": "88efb57be86cb8695a16fbd2fdb5fa2bdd078df1d8c15a1de425e02fa6dba881",
+          "ipaBundleIdentifier": "com.ephone.app",
+          "sourceAssetName": "ePhone-2.2.6-adhoc.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "73",
+          "sourceAppName": "ePhone"
+        },
+        {
           "version": "2.2.6",
           "date": "2026-12-26T17:44:45Z",
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
@@ -80,9 +93,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-26T18:58:54Z",
         "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.6-build.73/ePhone-2.2.6-adhoc.ipa",
-        "checkedAt": "2026-12-26T18:47:55Z",
-        "message": "Imported from verified upstream source"
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -98,7 +111,10 @@
         "configId": "project-5644964dc84eb3d82bac88f48750fc71",
         "sourceURL": "https://github.com/ePhone-ios/ePhone",
         "workflowPath": ".github/workflows/update-app-project-5644964dc84eb3d82bac88f48750fc71.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.ephone.app"
+      ]
     },
     {
       "name": "lara-f2",
