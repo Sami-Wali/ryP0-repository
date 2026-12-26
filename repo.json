@@ -57711,9 +57711,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "org-emexlabs-nyxian-c609773b",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/emexlab/Nyxian/actions/runs/42585173810",
+        "configId": "org-emexlabs-nyxian-c609773b",
+        "sourceURL": "https://github.com/emexlab/Nyxian/actions/runs/51918440026",
         "workflowPath": ".github/workflows/update-app-org-emexlabs-nyxian-c609773b.yml"
       },
       "backup": {
@@ -57740,13 +57740,25 @@
       "name": "Nyxian",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-emexlabs-nyxian-c609773b-9236c22f146a0f63bb597e629573e151ae4d4df7-1a9a666b9fee.ipa",
-        "checkedAt": "2026-12-26T09:02:49Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-d53b32d305aea4e42c1ef531e5014d37726e22a1-dfc5022c8c69.ipa",
+        "checkedAt": "2026-12-26T13:57:50Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d53b32d305aea4e42c1ef531e5014d37726e22a1",
+          "date": "2026-12-26T07:56:16Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-d53b32d305aea4e42c1ef531e5014d37726e22a1-dfc5022c8c69.ipa",
+          "size": 132628630,
+          "sha256": "dfc5022c8c69e0d029656b99693c3e99dc5e0607289ccfbad5b56ce55a93e426",
+          "upstreamAssetURL": "https://api.github.com/repos/emexlab/Nyxian/actions/artifacts/17915421751/zip",
+          "sourceAssetName": "Nyxian.ipa",
+          "ipaBundleIdentifier": "org.emexlabs.nyxian",
+          "releaseChannel": "actions",
+          "buildVersion": "20261226.190.RELEASE"
+        },
         {
           "buildVersion": "20261109.2.RELEASE",
           "date": "2026-11-09T08:20:02Z",
