@@ -578,6 +578,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "ios/alpha/3.03.3/174",
+          "date": "2026-12-26T14:53:53Z",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+          "upstreamAssetURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+          "size": 27430793,
+          "sha256": "642ba39b69244ebcd5719866d2ada047ad75781dc0cd28e38acba5c317f1b74f",
+          "ipaBundleIdentifier": "com.akylas.weather",
+          "sourceAssetName": "ossweather.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "174",
+          "sourceAppName": "OSS Weather"
+        },
+        {
           "version": "3.03.1",
           "date": "2026-12-14T21:40:33Z",
           "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
@@ -598,9 +611,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
-        "checkedAt": "2026-12-26T09:02:49Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T14:58:43Z",
+        "checkedDownloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.3/174/ossweather.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -623,7 +636,10 @@
         "sha256": "643e3e54c4c83b41e9afd5778822069ddd18b4bb81515254b9a32b18894c6935",
         "size": 27575878,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.akylas.weather"
+      ]
     },
     {
       "name": "Spotube",
