@@ -37514,12 +37514,25 @@
       "name": "ipa-wo-hynis-jutsu",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.70/Minecraft-Hynis%2BHyniSwizzleFPS-26.70.ipa",
-        "checkedAt": "2026-12-26T03:01:40Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T08:45:12Z",
+        "checkedDownloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v26.71",
+          "date": "2026-12-26T08:39:25Z",
+          "downloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+          "upstreamAssetURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.71/Minecraft-Hynis%2BHyniSwizzleFPS-26.71.ipa",
+          "size": 392029992,
+          "sha256": "4a18564866d5630d0194bfd6bfc40cae5cbe66523aff305339979ab0b7f87e2f",
+          "ipaBundleIdentifier": "com.mojang.minecraftpe.hynis",
+          "sourceAssetName": "Minecraft-Hynis+HyniSwizzleFPS-26.71.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "26.71",
+          "sourceAppName": "Minecraft Hynis"
+        },
         {
           "buildVersion": "26.70",
           "date": "2026-12-09T02:25:29Z",
