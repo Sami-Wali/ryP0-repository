@@ -550,13 +550,26 @@
       "name": "Postal 2",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v30/Postal2-iOS-unsigned.ipa",
-        "checkedAt": "2026-12-25T21:00:33Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T00:43:19Z",
+        "checkedDownloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Postal 2 for ios",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-v31",
+          "date": "2026-12-26T00:40:57Z",
+          "downloadURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/erdogan-k/Postal-2-iOS/releases/download/ios-v31/Postal2-iOS-v31-unsigned.ipa",
+          "size": 37795418,
+          "sha256": "05e4db316809fcf2483584f90c79d6c0fe36f4ca89c22a198c07626a7a776482",
+          "ipaBundleIdentifier": "com.postal2.ios",
+          "sourceAssetName": "Postal2-iOS-v31-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Postal 2"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-21T18:41:05Z",
@@ -578,7 +591,10 @@
         "sha256": "4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3",
         "size": 38285021,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.postal2.ios"
+      ]
     },
     {
       "appType": "Daily Update",
