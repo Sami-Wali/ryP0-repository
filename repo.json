@@ -6754,13 +6754,26 @@
       "name": "Gester",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
-        "checkedAt": "2026-12-26T03:01:40Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T06:58:12Z",
+        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: sasobhabha/Gester.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3",
+          "date": "2026-12-26T06:53:33Z",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
+          "upstreamAssetURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
+          "size": 1340318,
+          "sha256": "57e80e70690b768aee989bfbaba1db93929a540f8c793315574748536198547a",
+          "ipaBundleIdentifier": "com.shashwath.gester",
+          "sourceAssetName": "Gester.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Gester"
+        },
         {
           "buildVersion": "241",
           "date": "2026-11-08T21:48:08Z",
@@ -6774,6 +6787,10 @@
           "upstreamAssetURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
           "version": "2.4.1"
         }
+      ],
+      "bundleIdentifiers": [
+        "com.shashwath.gester",
+        "com.kamui.escape"
       ]
     },
     {
