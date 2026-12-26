@@ -2442,13 +2442,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-2d17cdb6a162.tipa",
-        "checkedAt": "2026-12-26T11:55:05Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
+        "checkedAt": "2026-12-26T11:56:01Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
+          "date": "2026-12-26T11:42:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
+          "size": 26920036,
+          "sha256": "e10f99167174e3ee7d219be7107c6b6cf40bd0c03a59fc386046a5e095fcdc29",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17909593615/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "98"
+        },
         {
           "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
           "date": "2026-12-26T11:42:05Z",
