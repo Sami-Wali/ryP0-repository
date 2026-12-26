@@ -1196,6 +1196,19 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "com.akylas.documentscanner/ios/alpha/2.00.4/95",
+          "date": "2026-12-26T22:14:10Z",
+          "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+          "upstreamAssetURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
+          "size": 28426725,
+          "sha256": "f0097983aeb143f4590ff79d9c22db12e25d2b49a5a9691e0b4d83e3ef4e3c8a",
+          "ipaBundleIdentifier": "com.akylas.documentscanner",
+          "sourceAssetName": "nsdocumentscanner.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "95",
+          "sourceAppName": "OSS Document Scanner"
+        },
+        {
           "version": "com.akylas.cardwallet/ios/alpha/2.00.4/74",
           "date": "2026-12-26T21:53:29Z",
           "downloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
@@ -1229,8 +1242,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-26T21:59:08Z",
-        "checkedDownloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.cardwallet/ios/alpha/2.00.4/74/nsdocumentscanner.ipa",
+        "checkedAt": "2026-12-26T22:19:57Z",
+        "checkedDownloadURL": "https://github.com/ossappscollective/OSS-DocumentScanner/releases/download/com.akylas.documentscanner/ios/alpha/2.00.4/95/nsdocumentscanner.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
@@ -1256,6 +1269,7 @@
         "week": "2026-12-25"
       },
       "bundleIdentifiers": [
+        "com.akylas.documentscanner",
         "com.akylas.cardwallet"
       ]
     },
