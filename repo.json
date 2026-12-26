@@ -2344,7 +2344,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51788714613",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51929876398",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -2375,13 +2375,27 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.8.0/iLoaderX.tipa",
-        "checkedAt": "2026-12-26T09:02:49Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-e15ec12d98ef.ipa",
+        "checkedAt": "2026-12-26T09:59:57Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "e4e3c62a19e15a94625ac74bd3e7e034127060c3",
+          "date": "2026-12-26T09:43:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e4e3c62a19e15a94625ac74bd3e7e034127060c3-e15ec12d98ef.ipa",
+          "size": 26697787,
+          "sha256": "e15ec12d98eff28e18b10b049eff0a1d1ff4c670c1b658c72913555401a3360f",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17905960269/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "95"
+        },
         {
           "version": "v1.8.0",
           "date": "2026-12-25T14:50:10Z",
