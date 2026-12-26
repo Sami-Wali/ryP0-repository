@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Spider-Man-3-for-iOS",
+      "catalogID": "project-a1ef27aadbfd93e3c3411b1019de17a4",
+      "bundleIdentifier": "dev.sm3.probe",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/Spider-Man-3-for-iOS.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-24T02:38:01Z",
+          "downloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+          "size": 25936757,
+          "buildVersion": "219",
+          "releaseChannel": "release",
+          "sha256": "00314d830affa90ad780d3a85d60e0e2eb7bc014abe05409cd72c10398aaba8e",
+          "sourceAppName": "Spider-Man 3",
+          "sourceAssetName": "Spider-Man.3.ipa",
+          "ipaBundleIdentifier": "dev.sm3.probe",
+          "upstreamAssetURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/dev.sm3.probe-00314d830aff.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+        "checkedAt": "2026-12-26T18:49:07Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
+        "sourceURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS"
+      },
+      "githubURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-a1ef27aadbfd93e3c3411b1019de17a4",
+        "sourceURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS",
+        "workflowPath": ".github/workflows/update-app-project-a1ef27aadbfd93e3c3411b1019de17a4.yml"
+      }
+    },
+    {
       "name": "ePhone",
       "catalogID": "project-5644964dc84eb3d82bac88f48750fc71",
       "bundleIdentifier": "com.ephone.app",
