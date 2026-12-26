@@ -61075,13 +61075,25 @@
       "name": "Nuvio",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca-cf0c13b991c1.ipa",
-        "checkedAt": "2026-12-26T21:04:49Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-26T23:00:22Z",
+        "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.1.0-beta.12",
+          "date": "2026-12-26T22:55:02Z",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+          "upstreamAssetURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-full-release.ipa",
+          "size": 93687418,
+          "sha256": "cf0c13b991c192448de33012e1a5d2ec32b87660195425e29f333dd30ac09047",
+          "ipaBundleIdentifier": "com.nuvio.media",
+          "sourceAssetName": "nuvio-1.1.0-beta.12-full-release.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "170"
+        },
         {
           "version": "a0c3c417f9e158f8077fb9f2a5c59a0d9829d6ca",
           "date": "2026-12-26T15:15:40Z",
