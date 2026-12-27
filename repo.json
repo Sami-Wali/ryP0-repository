@@ -32206,7 +32206,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4a1a129c09874263ac2e03acc0269a61",
-        "sourceURL": "https://github.com/JMillz269/Ymir-iOS/actions/runs/52138822424",
+        "sourceURL": "https://github.com/JMillz269/Ymir-iOS/actions/runs/52155449684",
         "workflowPath": ".github/workflows/update-app-project-4a1a129c09874263ac2e03acc0269a61.yml"
       },
       "backup": {
@@ -32237,13 +32237,27 @@
       "name": "Ymir-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-578d585db5e0ffefe286d2ef55f92c41c33c0442-eedbdabf5697.ipa",
-        "checkedAt": "2026-12-27T17:47:22Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-309e73a565d48fee5d7f5d21dec048bae459d291-f781cc1bce2d.ipa",
+        "checkedAt": "2026-12-27T19:24:26Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "309e73a565d48fee5d7f5d21dec048bae459d291",
+          "date": "2026-12-27T18:52:49Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4a1a129c09874263ac2e03acc0269a61-309e73a565d48fee5d7f5d21dec048bae459d291-f781cc1bce2d.ipa",
+          "size": 10773926,
+          "sha256": "f781cc1bce2d97cdce5751f342f35de60e4a27b7cec84cfa539a51fe96d7d214",
+          "upstreamAssetURL": "https://api.github.com/repos/JMillz269/Ymir-iOS/actions/artifacts/17994504118/zip",
+          "sourceAssetName": "ymir-ios-arm64-309e73a5.ipa",
+          "sourceArchiveEntry": "ymir-ios-arm64-309e73a5.ipa",
+          "sourceAppName": "Ymir",
+          "ipaBundleIdentifier": "io.github.jmillz269.ymir",
+          "releaseChannel": "actions",
+          "buildVersion": "0.4.4"
+        },
         {
           "version": "578d585db5e0ffefe286d2ef55f92c41c33c0442",
           "date": "2026-12-27T16:37:21Z",
