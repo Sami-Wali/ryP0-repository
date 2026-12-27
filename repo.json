@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "HotCards",
+      "catalogID": "project-ef609a2c4e69b5b08edd6380cef28f84",
+      "bundleIdentifier": "cn.naivetomcat.hotcards",
+      "developerName": "NaiveTomcat",
+      "localizedDescription": "GitHub project request: NaiveTomcat/HotCards.",
+      "subtitle": "GitHub project request: NaiveTomcat/HotCards.",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "1.4.0",
+          "date": "2026-12-20T12:18:06Z",
+          "downloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
+          "size": 5370356,
+          "buildVersion": "6",
+          "releaseChannel": "release",
+          "sha256": "a3b9a0d29440cf49e498d603545102b10fb7fbd431e21845e0c4ae3793fae196",
+          "sourceAppName": "HotCards",
+          "sourceAssetName": "HotCards-unsigned.ipa",
+          "ipaBundleIdentifier": "cn.naivetomcat.hotcards",
+          "upstreamAssetURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/cn.naivetomcat.hotcards-a3b9a0d29440.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
+        "checkedAt": "2026-12-27T00:47:44Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
+        "sourceURL": "https://github.com/NaiveTomcat/HotCards"
+      },
+      "githubURL": "https://github.com/NaiveTomcat/HotCards",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-ef609a2c4e69b5b08edd6380cef28f84",
+        "sourceURL": "https://github.com/NaiveTomcat/HotCards",
+        "workflowPath": ".github/workflows/update-app-project-ef609a2c4e69b5b08edd6380cef28f84.yml"
+      }
+    },
+    {
       "name": "FilzaJailed27",
       "catalogID": "project-770b051798601a6f1a1f54cbaf63d38e",
       "bundleIdentifier": "com.34306.filza5",
