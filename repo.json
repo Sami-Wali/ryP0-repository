@@ -292,6 +292,20 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "5fdb9e6c717e3375654253d2d52f0ca6918c6f89",
+          "date": "2026-12-27T10:38:09Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5fdb9e6c717e3375654253d2d52f0ca6918c6f89-75dd887ea8a5.ipa",
+          "size": 8462343,
+          "sha256": "75dd887ea8a548a2104bb7ae7a5edad593fda2565ada719735b4b670a0f22b9f",
+          "upstreamAssetURL": "https://api.github.com/repos/Ping-2o/lara-f2/actions/artifacts/17971196614/zip",
+          "sourceAssetName": "lara.ipa",
+          "sourceArchiveEntry": "lara.ipa",
+          "sourceAppName": "lara-f2",
+          "ipaBundleIdentifier": "com.roooot.lara",
+          "releaseChannel": "actions",
+          "buildVersion": "25"
+        },
+        {
           "version": "5daea415bfc818f26e7b3a65fd223bf54822e2a2",
           "date": "2026-12-27T10:35:57Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5daea415bfc818f26e7b3a65fd223bf54822e2a2-0a8ea55db911.ipa",
@@ -494,8 +508,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5daea415bfc818f26e7b3a65fd223bf54822e2a2-0a8ea55db911.ipa",
-        "checkedAt": "2026-12-27T10:45:50Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-5fdb9e6c717e3375654253d2d52f0ca6918c6f89-75dd887ea8a5.ipa",
+        "checkedAt": "2026-12-27T10:54:49Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -510,7 +524,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-f3f7105fe267929ef9679dbdd165a614",
-        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52095836105",
+        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52096074950",
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
       },
       "bundleIdentifiers": [
