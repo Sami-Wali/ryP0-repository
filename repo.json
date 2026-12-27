@@ -48115,13 +48115,39 @@
       "name": "ytkace",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-        "checkedAt": "2026-12-27T21:09:32Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T21:47:16Z",
+        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: itzzace/ytkace.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.3.2",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
+          "sha256": "3a038a13928421021c571a1e4c1e43b12c289c6891425f1c627feea4d6cca67c",
+          "ipaBundleIdentifier": "com.google.ios.youtube",
+          "sourceAssetName": "YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21.51.1",
+          "sourceAppName": "YouTube"
+        },
+        {
+          "version": "v1.3.2",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 135166270,
+          "sha256": "e3be16ead8b2b941db1ec93595ed5f7759951626aa786f6158bb989476b76290",
+          "ipaBundleIdentifier": "com.google.ios.youtube",
+          "sourceAssetName": "YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21.33.6",
+          "sourceAppName": "YouTube"
+        },
         {
           "version": "v1.3.1",
           "date": "2026-12-22T18:51:28Z",
