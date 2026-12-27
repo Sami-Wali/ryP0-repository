@@ -2932,7 +2932,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52141870236",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52143816332",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "bundleIdentifier": "com.sociart.fpsync",
@@ -2956,13 +2956,27 @@
       "name": "3uFPSync-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-515cdfb2e5dc19f71e2deb80426f9b2f146fa437-4f896a7b625d.ipa",
-        "checkedAt": "2026-12-27T17:09:41Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ec26a236559316182c696a058da9090c494c4d46-adc9d6d34a75.ipa",
+        "checkedAt": "2026-12-27T17:24:39Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ec26a236559316182c696a058da9090c494c4d46",
+          "date": "2026-12-27T17:17:50Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-ec26a236559316182c696a058da9090c494c4d46-adc9d6d34a75.ipa",
+          "size": 10416443,
+          "sha256": "adc9d6d34a75743adbad3b26a26332581ffe48ff7e6620e720f6c64fc3f2a185",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17989412560/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "515cdfb2e5dc19f71e2deb80426f9b2f146fa437",
           "date": "2026-12-27T17:02:19Z",
