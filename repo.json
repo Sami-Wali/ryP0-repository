@@ -61250,7 +61250,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-willfaust-madeora-e97f8532",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52144035408",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52181392190",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -61276,13 +61276,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aff164aa74315ce04dc729495c2ac5b9d4e664ff-f24ad4e66b37.ipa",
-        "checkedAt": "2026-12-27T21:09:32Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-2a8617e2f601de143db30cdf874edf0810e3d25d-95ff728cf92d.ipa",
+        "checkedAt": "2026-12-27T22:58:24Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2a8617e2f601de143db30cdf874edf0810e3d25d",
+          "date": "2026-12-27T22:29:46Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-2a8617e2f601de143db30cdf874edf0810e3d25d-95ff728cf92d.ipa",
+          "size": 290528996,
+          "sha256": "95ff728cf92d840642e313230349ba2b945ca8ee422a1bcfc818fb712fab84a6",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/18004858510/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "323"
+        },
         {
           "version": "aff164aa74315ce04dc729495c2ac5b9d4e664ff",
           "date": "2026-12-27T17:19:34Z",
