@@ -3330,13 +3330,26 @@
       "name": "alink-apps-plus",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-27T04:35:27Z",
-        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+        "checkedAt": "2026-12-27T07:35:53Z",
+        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.4.5-build333",
+          "date": "2026-12-27T07:30:29Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
+          "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.5-build333/ALink-Apps-Plus-1.4.5-build333.ipa",
+          "size": 580241076,
+          "sha256": "088ae3abe1498ad80e011cdcf79e7c54861726c289cb968ec0b52475605d3bd6",
+          "ipaBundleIdentifier": "com.pcgger.alink.apps.plus",
+          "sourceAssetName": "ALink-Apps-Plus-1.4.5-build333.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "333",
+          "sourceAppName": "ALink Apps+"
+        },
         {
           "version": "v1.4.4-build332",
           "date": "2026-12-27T04:33:06Z",
