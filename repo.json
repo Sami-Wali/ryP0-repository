@@ -2821,7 +2821,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52125096839",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52127409914",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "bundleIdentifier": "com.sociart.fpsync",
@@ -2845,13 +2845,27 @@
       "name": "3uFPSync-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-05b603bba8cca08668e14a294117c7d1bb48ed14-f7a1e96f4684.ipa",
-        "checkedAt": "2026-12-27T15:08:24Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-de11e2053f1206970499a84a0e0d1e0fe6841ed4-4bb1eb9d554a.ipa",
+        "checkedAt": "2026-12-27T15:15:10Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "de11e2053f1206970499a84a0e0d1e0fe6841ed4",
+          "date": "2026-12-27T15:05:47Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-de11e2053f1206970499a84a0e0d1e0fe6841ed4-4bb1eb9d554a.ipa",
+          "size": 10400530,
+          "sha256": "4bb1eb9d554afd560f7d43786feb5a3ec36b1acfff35dcf5d359802a4d3e3925",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/17982394351/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "05b603bba8cca08668e14a294117c7d1bb48ed14",
           "date": "2026-12-27T14:46:56Z",
