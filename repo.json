@@ -139,6 +139,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "beta-2",
+          "date": "2026-12-27T17:40:19Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-2/Cyanide-2.0.1-beta2.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-2/Cyanide-2.0.1-beta2.ipa",
+          "size": 7720342,
+          "sha256": "d2333413e5489857eb7ed4178ed26382813a35426037ed1b54e8d3205823b6e3",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.1-beta2.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000001",
+          "sourceAppName": "Cyanide"
+        },
+        {
           "version": "2.0.0",
           "date": "2026-12-26T17:34:04Z",
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
@@ -159,9 +172,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
-        "checkedAt": "2026-12-27T15:08:24Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T17:48:10Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-2/Cyanide-2.0.1-beta2.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -177,7 +190,10 @@
         "configId": "project-b6d9b76dc788fcd2ac8068a6de062241",
         "sourceURL": "https://github.com/kolbicz/Cyanide-terminus",
         "workflowPath": ".github/workflows/update-app-project-b6d9b76dc788fcd2ac8068a6de062241.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.zeroxjf.ios-cyanide1"
+      ]
     },
     {
       "name": "Spider-Man-3-for-iOS",
