@@ -321,6 +321,20 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "a9b4595af8f2a9bbf3245afdb115821b605e0717",
+          "date": "2026-12-27T18:30:32Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-a9b4595af8f2a9bbf3245afdb115821b605e0717-587d89d63912.ipa",
+          "size": 14591695,
+          "sha256": "587d89d63912227d24a57c1877d46e3850f1aa07fcd8b0f4179b7f3bf3b26da4",
+          "upstreamAssetURL": "https://api.github.com/repos/Ping-2o/lara-f2/actions/artifacts/17993876320/zip",
+          "sourceAssetName": "lara.ipa",
+          "sourceArchiveEntry": "lara.ipa",
+          "sourceAppName": "lara-f2",
+          "ipaBundleIdentifier": "com.roooot.lara",
+          "releaseChannel": "actions",
+          "buildVersion": "31"
+        },
+        {
           "version": "v1.0.30",
           "date": "2026-12-27T18:17:51Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
@@ -643,9 +657,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-27T18:18:47Z",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.30/lara-f2.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-a9b4595af8f2a9bbf3245afdb115821b605e0717-587d89d63912.ipa",
+        "checkedAt": "2026-12-27T18:46:27Z",
+        "message": "Updated by private automation"
       },
       "importSource": {
         "method": "github",
@@ -659,12 +673,12 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-f3f7105fe267929ef9679dbdd165a614",
-        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52118324967",
+        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52152759037",
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
       },
       "bundleIdentifiers": [
-        "com.example.calk1.lara",
-        "com.roooot.lara"
+        "com.roooot.lara",
+        "com.example.calk1.lara"
       ]
     },
     {
