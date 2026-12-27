@@ -59951,7 +59951,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "org-emexlabs-nyxian-c609773b",
-        "sourceURL": "https://github.com/emexlab/Nyxian/actions/runs/51918440026",
+        "sourceURL": "https://github.com/emexlab/Nyxian/actions/runs/52092620830",
         "workflowPath": ".github/workflows/update-app-org-emexlabs-nyxian-c609773b.yml"
       },
       "backup": {
@@ -59978,13 +59978,25 @@
       "name": "Nyxian",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-d53b32d305aea4e42c1ef531e5014d37726e22a1-dfc5022c8c69.ipa",
-        "checkedAt": "2026-12-27T15:08:24Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-273a8b05ff2c7a79a4efcb942c5a9b2142d74557-1e51a368c41b.ipa",
+        "checkedAt": "2026-12-27T15:59:52Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "273a8b05ff2c7a79a4efcb942c5a9b2142d74557",
+          "date": "2026-12-27T10:08:04Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-emexlabs-nyxian-c609773b-273a8b05ff2c7a79a4efcb942c5a9b2142d74557-1e51a368c41b.ipa",
+          "size": 132629820,
+          "sha256": "1e51a368c41bba7fba8803ced5f4d595d8e1853fbedb6beda2acd23ad81a57b3",
+          "upstreamAssetURL": "https://api.github.com/repos/emexlab/Nyxian/actions/artifacts/17985133019/zip",
+          "sourceAssetName": "Nyxian.ipa",
+          "ipaBundleIdentifier": "org.emexlabs.nyxian",
+          "releaseChannel": "actions",
+          "buildVersion": "20261227.2.RELEASE"
+        },
         {
           "version": "d53b32d305aea4e42c1ef531e5014d37726e22a1",
           "date": "2026-12-26T07:56:16Z",
