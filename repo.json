@@ -276,6 +276,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.19",
+          "date": "2026-12-27T07:12:25Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.19/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.19/lara-f2.ipa",
+          "size": 6716386,
+          "sha256": "ea366513a2507adb608a8668dd0804fa5443b00c31d3acfcc56cff0a27222924",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "20",
+          "sourceAppName": "lara-f2"
+        },
+        {
           "version": "v1.0.18",
           "date": "2026-12-27T07:05:18Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
@@ -386,8 +399,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-27T07:08:52Z",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
+        "checkedAt": "2026-12-27T07:13:45Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.19/lara-f2.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
