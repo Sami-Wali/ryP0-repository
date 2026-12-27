@@ -8137,13 +8137,26 @@
       "name": "Gester",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T04:08:22Z",
+        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: sasobhabha/Gester.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5-icon-dock",
+          "date": "2026-12-27T04:04:00Z",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "upstreamAssetURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "size": 1355601,
+          "sha256": "9f9ea496356089f6036a6b690b10a36c4df85bbde4728263ff9b41651c3083df",
+          "ipaBundleIdentifier": "com.shashwath.gester",
+          "sourceAssetName": "Gester.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Gester"
+        },
         {
           "version": "v3",
           "date": "2026-12-26T06:53:33Z",
