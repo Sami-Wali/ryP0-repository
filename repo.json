@@ -27927,13 +27927,26 @@
       "name": "iRAM-Plus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.2/iRAM-Plus.ipa",
-        "checkedAt": "2026-12-26T21:04:49Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T01:23:22Z",
+        "checkedDownloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.3.3",
+          "date": "2026-12-27T01:19:36Z",
+          "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+          "upstreamAssetURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
+          "size": 4680626,
+          "sha256": "fb10fea96a26e58169a8409e62c6095e0a0f0fd7c4b6c7816733ae6e4847c6f0",
+          "ipaBundleIdentifier": "novadev.iram-plus",
+          "sourceAssetName": "iRAM-Plus.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "9",
+          "sourceAppName": "iRAM+"
+        },
         {
           "buildVersion": "8",
           "date": "2026-12-16T03:06:52Z",
