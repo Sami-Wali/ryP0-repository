@@ -276,6 +276,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.12",
+          "date": "2026-12-27T05:04:21Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+          "size": 6192150,
+          "sha256": "fec456a9d216d8c2a86677e31dfa7fd2dc173117192c58fae18ee743325f1572",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "13",
+          "sourceAppName": "lara-f2"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-26T18:17:41Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
@@ -295,9 +308,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T05:08:42Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -313,7 +326,11 @@
         "configId": "project-f3f7105fe267929ef9679dbdd165a614",
         "sourceURL": "https://github.com/Ping-2o/lara-f2",
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.example.calk1.lara",
+        "com.roooot.lara"
+      ]
     },
     {
       "name": "DroidDeck-iOS",
