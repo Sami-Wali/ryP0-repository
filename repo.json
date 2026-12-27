@@ -60,6 +60,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "3.5",
+          "date": "2026-12-27T10:24:13Z",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+          "upstreamAssetURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+          "size": 21303642,
+          "sha256": "4d306bbb89607d5403ff7d98f69dbccaf1dd83a778b59183cb4e4e3167569fba",
+          "ipaBundleIdentifier": "com.34306.filza5",
+          "sourceAssetName": "FilzaJailed27.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8",
+          "sourceAppName": "Filza"
+        },
+        {
           "version": "5.0.1",
           "date": "2026-12-26T23:03:26Z",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
@@ -80,9 +93,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
-        "checkedAt": "2026-12-27T09:07:15Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T10:28:46Z",
+        "checkedDownloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.5/FilzaJailed27.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -98,7 +111,10 @@
         "configId": "project-770b051798601a6f1a1f54cbaf63d38e",
         "sourceURL": "https://github.com/34306/FilzaJailed27",
         "workflowPath": ".github/workflows/update-app-project-770b051798601a6f1a1f54cbaf63d38e.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.34306.filza5"
+      ]
     },
     {
       "name": "Cyanide-terminus",
