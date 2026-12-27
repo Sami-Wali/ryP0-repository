@@ -62236,13 +62236,25 @@
       "name": "Husk",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T05:05:31Z",
+        "checkedDownloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.5",
+          "date": "2026-12-27T05:00:57Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "upstreamAssetURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "size": 316417852,
+          "sha256": "a3ba370ffd921393c5d60bb2ad0344d654534325b1e1346e4e25bd979d0c266b",
+          "ipaBundleIdentifier": "com.husk.app",
+          "sourceAssetName": "Husk.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "150"
+        },
         {
           "date": "2026-11-05T03:33:53Z",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
