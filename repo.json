@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Cyanide-terminus",
+      "catalogID": "project-b6d9b76dc788fcd2ac8068a6de062241",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "kolbicz",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-26T17:34:04Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
+          "size": 8364589,
+          "buildVersion": "2000000",
+          "releaseChannel": "beta",
+          "sha256": "5b9e6140e50ef0bc2006d99dec87304f445a448c572abed213206e739acf0202",
+          "sourceAppName": "Cyanide",
+          "sourceAssetName": "Cyanide-2.0.0-beta1.ipa",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zeroxjf.ios-cyanide1-5b9e6140e50e.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
+        "checkedAt": "2026-12-27T00:22:44Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
+        "sourceURL": "https://github.com/kolbicz/Cyanide-terminus"
+      },
+      "githubURL": "https://github.com/kolbicz/Cyanide-terminus",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-b6d9b76dc788fcd2ac8068a6de062241",
+        "sourceURL": "https://github.com/kolbicz/Cyanide-terminus",
+        "workflowPath": ".github/workflows/update-app-project-b6d9b76dc788fcd2ac8068a6de062241.yml"
+      }
+    },
+    {
       "name": "Spider-Man-3-for-iOS",
       "catalogID": "project-a1ef27aadbfd93e3c3411b1019de17a4",
       "bundleIdentifier": "dev.sm3.probe",
