@@ -40335,13 +40335,19 @@
       "name": "Zeus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.5-34.ipa",
-        "checkedAt": "2026-12-27T21:09:32Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.6-35.ipa",
+        "checkedAt": "2026-12-27T22:27:23Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.7.6",
+          "date": "2026-12-27T00:00:00Z",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.6-35.ipa",
+          "size": 36009820
+        },
         {
           "version": "3.7.5",
           "date": "2026-12-23T00:00:00Z",
