@@ -276,6 +276,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.18",
+          "date": "2026-12-27T07:05:18Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
+          "size": 6716299,
+          "sha256": "4d4565198f79486a60a56dc247ed108dd8d6100559f6e7b908d475fc296e0df0",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "19",
+          "sourceAppName": "lara-f2"
+        },
+        {
           "version": "v1.0.17",
           "date": "2026-12-27T06:52:04Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.17/lara-f2.ipa",
@@ -373,8 +386,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-27T06:53:47Z",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.17/lara-f2.ipa",
+        "checkedAt": "2026-12-27T07:08:52Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.18/lara-f2.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
@@ -393,8 +406,8 @@
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
       },
       "bundleIdentifiers": [
-        "com.roooot.lara",
-        "com.example.calk1.lara"
+        "com.example.calk1.lara",
+        "com.roooot.lara"
       ]
     },
     {
