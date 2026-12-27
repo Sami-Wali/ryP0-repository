@@ -48127,9 +48127,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-5d25dc266a154f1e9274170b8280263a",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/SideStore/SideStore/actions/runs/42247462541",
+        "configId": "app-5d25dc266a154f1e9274170b8280263a",
+        "sourceURL": "https://github.com/SideStore/SideStore/actions/runs/52034851048",
         "workflowPath": ".github/workflows/update-app-app-5d25dc266a154f1e9274170b8280263a.yml"
       },
       "backup": {
@@ -48158,12 +48158,24 @@
       "name": "SideStore",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-5d25dc266a154f1e9274170b8280263a-9f0b082ddce2d912322b04910b8a8dd964bf45a8-c271bf5e4dc0.ipa",
-        "checkedAt": "2026-12-26T21:04:49Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-5d25dc266a154f1e9274170b8280263a-500e7dfaa2e1c2a805afdc1cad689ca898d38941-15e63889c268.ipa",
+        "checkedAt": "2026-12-27T01:55:53Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "500e7dfaa2e1c2a805afdc1cad689ca898d38941",
+          "date": "2026-12-27T00:58:18Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-5d25dc266a154f1e9274170b8280263a-500e7dfaa2e1c2a805afdc1cad689ca898d38941-15e63889c268.ipa",
+          "size": 30738907,
+          "sha256": "15e63889c2688bf46347ca4cba6a1ba8c75646a8dcbd8763c282b5ee4b203902",
+          "upstreamAssetURL": "https://api.github.com/repos/SideStore/SideStore/actions/artifacts/17948495828/zip",
+          "sourceAssetName": "SideStore-0.7.0-pr.1870+500e7df.ipa",
+          "ipaBundleIdentifier": "com.SideStore.SideStore",
+          "releaseChannel": "actions",
+          "buildVersion": "0700"
+        },
         {
           "buildVersion": "0700",
           "date": "2026-11-06T15:54:58Z",
