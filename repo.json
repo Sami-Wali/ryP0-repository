@@ -4000,13 +4000,26 @@
       "name": "GoldenNugget-mobile",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.1.1/GoldenNuggetMobile.ipa",
-        "checkedAt": "2026-12-28T21:13:58Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-28T23:28:42Z",
+        "checkedDownloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: GoldensHQ/GoldenNugget-mobile.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "10.2",
+          "date": "2026-12-28T23:24:59Z",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "upstreamAssetURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
+          "size": 10914474,
+          "sha256": "66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9",
+          "ipaBundleIdentifier": "com.goldenshq.goldennuggetmobile",
+          "sourceAssetName": "GoldenNuggetMobile.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "15",
+          "sourceAppName": "GoldenNugget"
+        },
         {
           "buildVersion": "15",
           "date": "2026-12-21T22:50:26Z",
@@ -4028,7 +4041,10 @@
         "sha256": "62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0",
         "size": 10095765,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.goldenshq.goldennuggetmobile"
+      ]
     },
     {
       "appType": "Daily Update",
