@@ -60,6 +60,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "3.7",
+          "date": "2026-12-28T02:57:19Z",
+          "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+          "upstreamAssetURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+          "size": 21325678,
+          "sha256": "59614d19354bac1143ad854502349ed316329fbc1c8bef5987bbc4f6044c9632",
+          "ipaBundleIdentifier": "com.34306.filza5",
+          "sourceAssetName": "FilzaJailed27.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8",
+          "sourceAppName": "Filza"
+        },
+        {
           "version": "3.6",
           "date": "2026-12-27T14:01:13Z",
           "downloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
@@ -106,9 +119,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.6/FilzaJailed27.ipa",
-        "checkedAt": "2026-12-27T21:09:32Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-28T02:58:50Z",
+        "checkedDownloadURL": "https://github.com/34306/FilzaJailed27/releases/download/3.7/FilzaJailed27.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
