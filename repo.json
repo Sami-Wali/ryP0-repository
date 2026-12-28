@@ -61,11 +61,24 @@
       "versions": [
         {
           "version": "main-latest",
-          "date": "2026-12-28T07:46:41Z",
+          "date": "2026-12-28T12:15:00Z",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "size": 1334588,
+          "sha256": "4e742d0620d69ed527779393af296398ecfefdc52d866c6ecfc68c005d101cc7",
+          "ipaBundleIdentifier": "com.forcequit.demo",
+          "sourceAssetName": "Demo.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Demo"
+        },
+        {
+          "version": "main-latest",
+          "date": "2026-12-28T12:15:00Z",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
           "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "size": 2614919,
-          "sha256": "9e4ac4a4ed8da8f83bf7f875f1fbfffdc0510482d66aa250aaa044591fc2f467",
+          "size": 2617432,
+          "sha256": "67ee451ef7d17e37a16ae09f3159112642955b9191c2df4ddf3b12e94c0cae2b",
           "ipaBundleIdentifier": "com.0xjohnny.Terminus",
           "sourceAssetName": "Terminus.ipa",
           "releaseChannel": "release",
@@ -93,8 +106,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-28T09:19:04Z",
-        "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+        "checkedAt": "2026-12-28T12:19:00Z",
+        "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
@@ -113,8 +126,8 @@
         "workflowPath": ".github/workflows/update-app-project-b53ce7782c80a520e968a6b77a890f15.yml"
       },
       "bundleIdentifiers": [
-        "com.0xjohnny.Terminus",
-        "com.forcequit.demo"
+        "com.forcequit.demo",
+        "com.0xjohnny.Terminus"
       ]
     },
     {
