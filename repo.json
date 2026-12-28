@@ -60,6 +60,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "main-latest",
+          "date": "2026-12-28T07:46:41Z",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+          "size": 2614919,
+          "sha256": "9e4ac4a4ed8da8f83bf7f875f1fbfffdc0510482d66aa250aaa044591fc2f467",
+          "ipaBundleIdentifier": "com.0xjohnny.Terminus",
+          "sourceAssetName": "Terminus.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Terminus"
+        },
+        {
           "version": "1.0",
           "date": "2026-12-28T07:46:41Z",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
@@ -80,9 +93,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-        "checkedAt": "2026-12-28T09:13:03Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-28T09:19:04Z",
+        "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -98,7 +111,11 @@
         "configId": "project-b53ce7782c80a520e968a6b77a890f15",
         "sourceURL": "https://github.com/Revealer-team/Terminus",
         "workflowPath": ".github/workflows/update-app-project-b53ce7782c80a520e968a6b77a890f15.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.0xjohnny.Terminus",
+        "com.forcequit.demo"
+      ]
     },
     {
       "name": "HotCards",
