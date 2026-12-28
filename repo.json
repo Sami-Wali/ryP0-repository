@@ -334,6 +334,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "beta-5",
+          "date": "2026-12-28T23:44:34Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
+          "size": 7926962,
+          "sha256": "8dd111863be25aedca36e1680bfb2e8a6e66e8c5863e87234dc079c1a4b19137",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.7-beta5.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000007",
+          "sourceAppName": "Cyanide"
+        },
+        {
           "version": "beta-5-preview-3",
           "date": "2026-12-28T21:04:22Z",
           "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-3/Cyanide-2.0.6-beta5-preview3.ipa",
@@ -432,9 +445,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5-preview-3/Cyanide-2.0.6-beta5-preview3.ipa",
-        "checkedAt": "2026-12-28T21:13:58Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-28T23:48:42Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-5/Cyanide-2.0.7-beta5.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
