@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Terminus",
+      "catalogID": "project-b53ce7782c80a520e968a6b77a890f15",
+      "bundleIdentifier": "com.forcequit.demo",
+      "developerName": "Revealer-team",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-28T07:46:41Z",
+          "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+          "size": 1324885,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "d71971e303653feb451f6ebd96ed72c80d82d27544632ed1b2fb970130590cca",
+          "sourceAppName": "Demo",
+          "sourceAssetName": "Demo.ipa",
+          "ipaBundleIdentifier": "com.forcequit.demo",
+          "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.forcequit.demo-d71971e30365.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+        "checkedAt": "2026-12-28T09:13:03Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
+        "sourceURL": "https://github.com/Revealer-team/Terminus"
+      },
+      "githubURL": "https://github.com/Revealer-team/Terminus",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-b53ce7782c80a520e968a6b77a890f15",
+        "sourceURL": "https://github.com/Revealer-team/Terminus",
+        "workflowPath": ".github/workflows/update-app-project-b53ce7782c80a520e968a6b77a890f15.yml"
+      }
+    },
+    {
       "name": "HotCards",
       "catalogID": "project-ef609a2c4e69b5b08edd6380cef28f84",
       "bundleIdentifier": "cn.naivetomcat.hotcards",
