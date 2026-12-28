@@ -62484,7 +62484,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-willfaust-madeora-e97f8532",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52325029697",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52370213423",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -62510,13 +62510,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-22f4dc7ee7be045d431acd34314f5f955ed6533b-271539a47b75.ipa",
-        "checkedAt": "2026-12-28T19:10:47Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-1d3310a07a34febbd676e1b1bdfa67d2b3646c25-b4795d423819.ipa",
+        "checkedAt": "2026-12-28T20:08:29Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1d3310a07a34febbd676e1b1bdfa67d2b3646c25",
+          "date": "2026-12-28T19:36:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-1d3310a07a34febbd676e1b1bdfa67d2b3646c25-b4795d423819.ipa",
+          "size": 291233583,
+          "sha256": "b4795d423819345aeeafee3660d06ae6760402c7a4b9256d590889276e6a6110",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/18081328686/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "330"
+        },
         {
           "version": "22f4dc7ee7be045d431acd34314f5f955ed6533b",
           "date": "2026-12-28T15:22:19Z",
