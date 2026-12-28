@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Bootstrap",
+      "catalogID": "project-f1b2b81c9bee4975dc246007511d13bf",
+      "bundleIdentifier": "com.roothide.Bootstrap",
+      "developerName": "roothide",
+      "localizedDescription": "GitHub project request: roothide/Bootstrap.",
+      "subtitle": "GitHub project request: roothide/Bootstrap.",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-06-12T23:11:31Z",
+          "downloadURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
+          "size": 55704386,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "24c43c66579fcbf8735176b8465b58d20d0b92524e5b32ed64c60993d76ec8f5",
+          "sourceAppName": "Bootstrap",
+          "sourceAssetName": "Bootstrap.tipa",
+          "ipaBundleIdentifier": "com.roothide.Bootstrap",
+          "upstreamAssetURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/roothide/Bootstrap/main/Bootstrap/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
+        "checkedAt": "2026-12-28T09:14:24Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
+        "sourceURL": "https://github.com/roothide/Bootstrap"
+      },
+      "githubURL": "https://github.com/roothide/Bootstrap",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-f1b2b81c9bee4975dc246007511d13bf",
+        "sourceURL": "https://github.com/roothide/Bootstrap",
+        "workflowPath": ".github/workflows/update-app-project-f1b2b81c9bee4975dc246007511d13bf.yml"
+      }
+    },
+    {
       "name": "Terminus",
       "catalogID": "project-b53ce7782c80a520e968a6b77a890f15",
       "bundleIdentifier": "com.forcequit.demo",
