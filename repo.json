@@ -54670,13 +54670,25 @@
       "name": "TiebaPure-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-        "checkedAt": "2026-12-28T21:13:58Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-28T22:04:40Z",
+        "checkedDownloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.5.0",
+          "date": "2026-12-28T22:01:14Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "size": 9640960,
+          "sha256": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba",
+          "ipaBundleIdentifier": "dev.infinityf4p.tiebapure",
+          "sourceAssetName": "TiebaPure-v1.5.0-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "60"
+        },
         {
           "buildVersion": "59",
           "date": "2026-10-10T06:07:37Z",
