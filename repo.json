@@ -529,6 +529,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.1.0",
+          "date": "2026-12-28T14:37:22Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.0/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.0/lara-f2.ipa",
+          "size": 14457497,
+          "sha256": "ba2d1be7ab6ae5f2bdbb2325078de7487d1168acbf74f9e269068c11de6f0b44",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "43",
+          "sourceAppName": "lara-f2"
+        },
+        {
           "version": "e4357ce93a83a1415b21108f58f490357efb9193",
           "date": "2026-12-28T11:52:04Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-e4357ce93a83a1415b21108f58f490357efb9193-da9ec769df76.ipa",
@@ -1009,9 +1022,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-e4357ce93a83a1415b21108f58f490357efb9193-da9ec769df76.ipa",
-        "checkedAt": "2026-12-28T12:10:14Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-28T14:39:05Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.1.0/lara-f2.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -1029,8 +1042,8 @@
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
       },
       "bundleIdentifiers": [
-        "com.roooot.lara",
-        "com.example.calk1.lara"
+        "com.example.calk1.lara",
+        "com.roooot.lara"
       ]
     },
     {
