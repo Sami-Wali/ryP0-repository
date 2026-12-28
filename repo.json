@@ -38700,13 +38700,26 @@
       "name": "Dartotsu-Downloader",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-28T17:10:22Z",
-        "checkedDownloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/31ecbad/Dartotsu-iOS-main.ipa",
+        "checkedAt": "2026-12-28T19:50:20Z",
+        "checkedDownloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/73c3f97/Dartotsu-iOS-main.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: grayankit/Dartotsu-Downloader.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "73c3f97",
+          "date": "2026-12-28T19:47:02Z",
+          "downloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/73c3f97/Dartotsu-iOS-main.ipa",
+          "upstreamAssetURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/73c3f97/Dartotsu-iOS-main.ipa",
+          "size": 89684637,
+          "sha256": "51c0b03ade28f2d71a944e6c76f87019772d3c60912b88652c88dcb128287301",
+          "ipaBundleIdentifier": "ani.aayush262.dartotsu",
+          "sourceAssetName": "Dartotsu-iOS-main.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "1.2.2",
+          "sourceAppName": "Dartotsu"
+        },
         {
           "version": "31ecbad",
           "date": "2026-12-28T17:08:28Z",
