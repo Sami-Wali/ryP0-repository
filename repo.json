@@ -5461,13 +5461,27 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-d958916c4d4222ca2d0b62b17790ef283e2b49c7-47566db058e4.ipa",
-        "checkedAt": "2026-12-29T15:39:36Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-d958916c4d4222ca2d0b62b17790ef283e2b49c7-5066cae7d933.tipa",
+        "checkedAt": "2026-12-29T15:40:11Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d958916c4d4222ca2d0b62b17790ef283e2b49c7",
+          "date": "2026-12-29T15:30:30Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-d958916c4d4222ca2d0b62b17790ef283e2b49c7-5066cae7d933.tipa",
+          "size": 4374967,
+          "sha256": "5066cae7d933c5b882d06f4377e2a86584a7cac1075be157d2aab488f4693310",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/18157238474/zip",
+          "sourceAssetName": "Facet_0.4.4.tipa",
+          "sourceArchiveEntry": "Facet_0.4.4.tipa",
+          "sourceAppName": "Facet",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "releaseChannel": "actions",
+          "buildVersion": "6"
+        },
         {
           "version": "d958916c4d4222ca2d0b62b17790ef283e2b49c7",
           "date": "2026-12-29T15:30:30Z",
