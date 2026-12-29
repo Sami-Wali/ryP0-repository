@@ -57434,7 +57434,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52326572082",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52462644184",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -57461,13 +57461,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f7bfa28e31f6449d7d0a1512db1f13014a18a2a4-bff4edf621ea.ipa",
-        "checkedAt": "2026-12-29T03:15:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-a97a3692d507243a79c0661b6eebb94f69f8175e-5dc04ee774ce.ipa",
+        "checkedAt": "2026-12-29T06:31:13Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "a97a3692d507243a79c0661b6eebb94f69f8175e",
+          "date": "2026-12-29T06:14:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-a97a3692d507243a79c0661b6eebb94f69f8175e-5dc04ee774ce.ipa",
+          "size": 31529732,
+          "sha256": "5dc04ee774ce9fc7b5fc87113b483eb65c25d239e95c66757f85131679001543",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/18120324204/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20502"
+        },
         {
           "version": "f7bfa28e31f6449d7d0a1512db1f13014a18a2a4",
           "date": "2026-12-28T15:30:51Z",
