@@ -5427,7 +5427,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
-        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52527891442",
+        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52536650413",
         "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
       },
       "bundleIdentifier": "com.huami.facet",
@@ -5448,13 +5448,27 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-29T13:38:57Z",
-        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.4/Facet_0.4.4.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-49d9808c3607cd88f7b4d000acc8175eac1a4ffa-c740c09da343.ipa",
+        "checkedAt": "2026-12-29T14:09:42Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "49d9808c3607cd88f7b4d000acc8175eac1a4ffa",
+          "date": "2026-12-29T14:02:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-49d9808c3607cd88f7b4d000acc8175eac1a4ffa-c740c09da343.ipa",
+          "size": 4158693,
+          "sha256": "c740c09da3435f29db0787eab6f2b3a6b27e562db7a9450df66b6ebbb07489e5",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/18152090938/zip",
+          "sourceAssetName": "Facet_0.4.4.ipa",
+          "sourceArchiveEntry": "Facet_0.4.4.ipa",
+          "sourceAppName": "Facet",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "releaseChannel": "actions",
+          "buildVersion": "6"
+        },
         {
           "version": "v0.4.4",
           "date": "2026-12-29T13:35:21Z",
