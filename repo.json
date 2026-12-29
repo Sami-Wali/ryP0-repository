@@ -5395,13 +5395,39 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-e52e4c554082001e464fd135fdb01e5d0702e657-59178690b939.tipa",
-        "checkedAt": "2026-12-29T09:30:04Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-29T09:39:00Z",
+        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.4.2",
+          "date": "2026-12-29T09:34:47Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.ipa",
+          "size": 4098357,
+          "sha256": "f250418b112aab003539f040f14f5793d002f8259ad2c447d54fc8565d793a5f",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "3",
+          "sourceAppName": "Facet"
+        },
+        {
+          "version": "v0.4.2",
+          "date": "2026-12-29T09:34:47Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.tipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.2/Facet_0.4.2.tipa",
+          "size": 4305130,
+          "sha256": "5324604c14cbed7a1d373e74abb2d7e6281c1343cbe376fa807ae0a19e700c9a",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.2.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "3",
+          "sourceAppName": "Facet"
+        },
         {
           "version": "e52e4c554082001e464fd135fdb01e5d0702e657",
           "date": "2026-12-29T09:19:30Z",
