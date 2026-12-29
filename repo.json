@@ -5513,13 +5513,39 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-42892d5375cc3f95a30aa609907bcca48cf8b5eb-f9dd80bfe00a.tipa",
-        "checkedAt": "2026-12-29T18:09:26Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-29T18:14:00Z",
+        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
+          "size": 4176267,
+          "sha256": "b52af33f8980b2138bc0c3aee902b8ee2f71934b77ed73f63bcc8fd2e861d2e0",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.5.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "Facet"
+        },
+        {
+          "version": "v0.4.5",
+          "date": "2026-12-29T18:09:42Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.tipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.tipa",
+          "size": 4386905,
+          "sha256": "cdcc68eb7f32bca88ee7212b55364058b764236c81c8ede0ac301dde9d4a8239",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.5.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "Facet"
+        },
         {
           "version": "42892d5375cc3f95a30aa609907bcca48cf8b5eb",
           "date": "2026-12-29T17:57:52Z",
