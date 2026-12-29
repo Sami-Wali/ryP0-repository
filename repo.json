@@ -52772,12 +52772,24 @@
       "name": "LiveContainer+SideStore",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-8fcf904856c9.ipa",
-        "checkedAt": "2026-12-29T06:40:04Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-29T07:49:31Z",
+        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-29T07:48:04Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22123736,
+          "sha256": "d36b22d70ec59edc7cfc7a7f96be3d831a8ee28afd139499a55d4196184f7c11",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer+SideStore.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.18"
+        },
         {
           "version": "527ea7ec64b4a2ac9de4016cc7d20969a32e81f1",
           "date": "2026-12-29T06:35:02Z",
@@ -52788,18 +52800,6 @@
           "sourceAssetName": "LiveContainer+SideStore.ipa",
           "ipaBundleIdentifier": "com.kdt.livecontainer",
           "releaseChannel": "actions",
-          "buildVersion": "3.8.18"
-        },
-        {
-          "version": "nightly",
-          "date": "2026-12-27T13:27:15Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22045396,
-          "sha256": "c240af93c151cb488265b1432f85227e557555b5ef374a3f5560f77bd357afe9",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "sourceAssetName": "LiveContainer+SideStore.ipa",
-          "releaseChannel": "nightly",
           "buildVersion": "3.8.18"
         },
         {
