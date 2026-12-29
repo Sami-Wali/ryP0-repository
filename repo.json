@@ -541,6 +541,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v2.2.8-build.75",
+          "date": "2026-12-29T21:11:34Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
+          "upstreamAssetURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
+          "size": 63190740,
+          "sha256": "22c15c999d3db9605b65b378f24e021116029664087b4ccb3393cdd2468258cb",
+          "ipaBundleIdentifier": "com.ephone.app",
+          "sourceAssetName": "ePhone-2.2.8-adhoc.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "75",
+          "sourceAppName": "ePhone"
+        },
+        {
           "version": "v2.2.7-build.74",
           "date": "2026-12-29T17:32:32Z",
           "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.7-build.74/ePhone-2.2.7-adhoc.ipa",
@@ -587,8 +600,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-29T17:34:13Z",
-        "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.7-build.74/ePhone-2.2.7-adhoc.ipa",
+        "checkedAt": "2026-12-29T21:16:27Z",
+        "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.8-build.75/ePhone-2.2.8-adhoc.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
