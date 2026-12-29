@@ -55068,9 +55068,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.0.2",
+        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
+        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52476519475",
         "workflowPath": ".github/workflows/update-app-app-8e7e6db5a310455f85d91f822b18c6ea.yml"
       },
       "backup": {
@@ -55100,13 +55100,25 @@
       "name": "TiebaPure-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-        "checkedAt": "2026-12-29T03:15:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
+        "checkedAt": "2026-12-29T08:00:05Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
+          "date": "2026-12-29T07:52:51Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
+          "size": 9555946,
+          "sha256": "3f3f2640bb5920a356b2576b887273bd62e608c865a61516eb24c71d6642f5ac",
+          "upstreamAssetURL": "https://api.github.com/repos/infinityf4p/TiebaPure-iOS/actions/artifacts/18125767554/zip",
+          "sourceAssetName": "TiebaPure-unsigned.ipa",
+          "ipaBundleIdentifier": "dev.infinityf4p.tiebapure",
+          "releaseChannel": "actions",
+          "buildVersion": "61"
+        },
         {
           "version": "v1.5.0",
           "date": "2026-12-28T22:01:14Z",
