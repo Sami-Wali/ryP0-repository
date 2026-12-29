@@ -53118,9 +53118,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-d4f5309c64c94e4ea74bfcf1f0032d33",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/47169279875",
+        "configId": "app-d4f5309c64c94e4ea74bfcf1f0032d33",
+        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/52465526981",
         "workflowPath": ".github/workflows/update-app-app-d4f5309c64c94e4ea74bfcf1f0032d33.yml"
       },
       "backup": {
@@ -53149,12 +53149,24 @@
       "name": "LiveContainer",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-        "checkedAt": "2026-12-29T03:15:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-d4f5309c64c94e4ea74bfcf1f0032d33-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-548a4124be66.ipa",
+        "checkedAt": "2026-12-29T06:40:57Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "527ea7ec64b4a2ac9de4016cc7d20969a32e81f1",
+          "date": "2026-12-29T06:35:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-d4f5309c64c94e4ea74bfcf1f0032d33-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-548a4124be66.ipa",
+          "size": 3088770,
+          "sha256": "548a4124be666e9caf84585b9ac519470c902d907f478e37abfb6f6a36bf03e9",
+          "upstreamAssetURL": "https://api.github.com/repos/LiveContainer/LiveContainer/actions/artifacts/18120673118/zip",
+          "sourceAssetName": "LiveContainer.ipa",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "3.8.18"
+        },
         {
           "version": "nightly",
           "date": "2026-12-27T13:27:15Z",
