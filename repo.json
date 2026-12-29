@@ -5329,10 +5329,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/huami1314/Facet",
+        "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
+        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52456170268",
         "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
       },
       "bundleIdentifier": "com.huami.facet",
@@ -5353,13 +5353,27 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.huami.facet-990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0.tipa",
-        "checkedAt": "2026-12-29T03:15:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-038c44a21ccc3cf4a7f92be9c3b062efdaf390af-ef31f259f4fe.ipa",
+        "checkedAt": "2026-12-29T05:29:17Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "038c44a21ccc3cf4a7f92be9c3b062efdaf390af",
+          "date": "2026-12-29T05:24:27Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-038c44a21ccc3cf4a7f92be9c3b062efdaf390af-ef31f259f4fe.ipa",
+          "size": 3953355,
+          "sha256": "ef31f259f4fe8df6f58931329b6d938295759970a3db04905d83be4bdd305fd7",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/18117283211/zip",
+          "sourceAssetName": "Facet_0.4.0.ipa",
+          "sourceArchiveEntry": "Facet_0.4.0.ipa",
+          "sourceAppName": "Facet",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "releaseChannel": "actions",
+          "buildVersion": "2"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-21T22:47:24Z",
@@ -5381,7 +5395,10 @@
         "sha256": "990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0",
         "size": 2760942,
         "week": "2026-12-25"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.huami.facet"
+      ]
     },
     {
       "appType": "Static",
