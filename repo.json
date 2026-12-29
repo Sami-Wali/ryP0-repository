@@ -57771,7 +57771,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "org-zhaohe-miniwatts-c828cf18",
-        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/52505211602",
+        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/52545860343",
         "workflowPath": ".github/workflows/update-app-org-zhaohe-miniwatts-c828cf18.yml"
       },
       "backup": {
@@ -57798,13 +57798,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-b1b83e3183e3886b94015686c37570c7eea03332-18f2ed847c51.ipa",
-        "checkedAt": "2026-12-29T15:17:28Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-ac9dd9d272a7e24bca55ca4e7e56a639259d685e-ce1ed98bc6f9.ipa",
+        "checkedAt": "2026-12-29T15:25:12Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ac9dd9d272a7e24bca55ca4e7e56a639259d685e",
+          "date": "2026-12-29T14:52:35Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-ac9dd9d272a7e24bca55ca4e7e56a639259d685e-ce1ed98bc6f9.ipa",
+          "size": 5053766,
+          "sha256": "ce1ed98bc6f93066fd1bdfd54f36f3eb88604f156c8717dbdba15d1008f5a231",
+          "upstreamAssetURL": "https://api.github.com/repos/ResistanceTo/MiniWatts/actions/artifacts/18158220367/zip",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "releaseChannel": "actions",
+          "buildVersion": "37"
+        },
         {
           "version": "b1b83e3183e3886b94015686c37570c7eea03332",
           "date": "2026-12-29T10:53:51Z",
