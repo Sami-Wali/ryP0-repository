@@ -52700,9 +52700,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-f2abe97caae34e08b24fc5f72e7db77f",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/47169279875",
+        "configId": "app-f2abe97caae34e08b24fc5f72e7db77f",
+        "sourceURL": "https://github.com/LiveContainer/LiveContainer/actions/runs/52465526981",
         "workflowPath": ".github/workflows/update-app-app-f2abe97caae34e08b24fc5f72e7db77f.yml"
       },
       "backup": {
@@ -52731,12 +52731,24 @@
       "name": "LiveContainer+SideStore",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-        "checkedAt": "2026-12-29T03:15:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-8fcf904856c9.ipa",
+        "checkedAt": "2026-12-29T06:40:04Z",
+        "message": "Updated by private automation"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "527ea7ec64b4a2ac9de4016cc7d20969a32e81f1",
+          "date": "2026-12-29T06:35:02Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-8fcf904856c9.ipa",
+          "size": 22097998,
+          "sha256": "8fcf904856c999dd3af5033d7235049370b340c1ec8114126f22121307235c04",
+          "upstreamAssetURL": "https://api.github.com/repos/LiveContainer/LiveContainer/actions/artifacts/18120872777/zip",
+          "sourceAssetName": "LiveContainer+SideStore.ipa",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "3.8.18"
+        },
         {
           "version": "nightly",
           "date": "2026-12-27T13:27:15Z",
