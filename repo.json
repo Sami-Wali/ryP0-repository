@@ -3475,6 +3475,45 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "emulators-v0.3.6",
+          "date": "2026-12-29T02:46:48Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Emulators-Only.ipa",
+          "size": 403490288,
+          "sha256": "9611931d8a7572e6dbcc44fa56e6897b1a625bea8cda01fef285117dc2a45232",
+          "ipaBundleIdentifier": "org.xenith.app",
+          "sourceAssetName": "Xenith-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "141",
+          "sourceAppName": "Xenith"
+        },
+        {
+          "version": "emulators-v0.3.6",
+          "date": "2026-12-29T02:46:48Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-WiiU-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 123819572,
+          "sha256": "167957998982332fe8518bf326a536ff19ded7939669d98ca93b923ab2216d2a",
+          "ipaBundleIdentifier": "org.xenith.wiiu",
+          "sourceAssetName": "Xenith-WiiU-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "141",
+          "sourceAppName": "Xenith Wii U"
+        },
+        {
+          "version": "emulators-v0.3.6",
+          "date": "2026-12-29T02:46:48Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Xbox-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 82200848,
+          "sha256": "5b39ac7a93caa54f2074c44a80cdd9d65ecd8bf7ef44b485a2239346aceca634",
+          "ipaBundleIdentifier": "org.xenith.xbox",
+          "sourceAssetName": "Xenith-Xbox-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "141",
+          "sourceAppName": "Xenith Xbox"
+        },
+        {
           "version": "emulators-v0.3.5",
           "date": "2026-12-29T01:06:59Z",
           "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.5/Xenith-Emulators-Only.ipa",
@@ -3638,8 +3677,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-29T01:10:55Z",
-        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.5/Xenith-Emulators-Only.ipa",
+        "checkedAt": "2026-12-29T02:51:18Z",
+        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.6/Xenith-Emulators-Only.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
