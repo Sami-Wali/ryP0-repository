@@ -5360,7 +5360,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
-        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52486126158",
+        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52488369779",
         "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
       },
       "bundleIdentifier": "com.huami.facet",
@@ -5381,13 +5381,27 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-502ba00d53c50ec12b66252d2dbb4cdd469b2b45-68b23a5f61e7.tipa",
-        "checkedAt": "2026-12-29T09:16:20Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-fef351fb399f52771f992e7bfc23a066ad4b2c8c-7cd44fa33c71.ipa",
+        "checkedAt": "2026-12-29T09:19:32Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "fef351fb399f52771f992e7bfc23a066ad4b2c8c",
+          "date": "2026-12-29T09:10:32Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-fef351fb399f52771f992e7bfc23a066ad4b2c8c-7cd44fa33c71.ipa",
+          "size": 3987793,
+          "sha256": "7cd44fa33c710fa1ee9bd41a4184d912f46286eeef26afd606067fe100dd9cd8",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/18130273518/zip",
+          "sourceAssetName": "Facet_0.4.1.ipa",
+          "sourceArchiveEntry": "Facet_0.4.1.ipa",
+          "sourceAppName": "Facet",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "releaseChannel": "actions",
+          "buildVersion": "3"
+        },
         {
           "version": "502ba00d53c50ec12b66252d2dbb4cdd469b2b45",
           "date": "2026-12-29T08:56:21Z",
