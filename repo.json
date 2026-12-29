@@ -5440,7 +5440,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-a5147ba6d72022951ef8ab03714f92a5",
-        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52542924082",
+        "sourceURL": "https://github.com/huami1314/Facet/actions/runs/52544024212",
         "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
       },
       "bundleIdentifier": "com.huami.facet",
@@ -5461,13 +5461,27 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-673a760e420177b6c2c936eca5280b14b2f638ce-28c3e2c43762.tipa",
-        "checkedAt": "2026-12-29T14:45:21Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-01c260f2e64a5896a36181750ae5b01cd3166c0d-8794bee703d6.ipa",
+        "checkedAt": "2026-12-29T14:50:15Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "01c260f2e64a5896a36181750ae5b01cd3166c0d",
+          "date": "2026-12-29T14:42:28Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-01c260f2e64a5896a36181750ae5b01cd3166c0d-8794bee703d6.ipa",
+          "size": 4162118,
+          "sha256": "8794bee703d6d08e14f7f3c1501597f3048ed4e89d14223b2472a206b31b1c81",
+          "upstreamAssetURL": "https://api.github.com/repos/huami1314/Facet/actions/artifacts/18154283127/zip",
+          "sourceAssetName": "Facet_0.4.4.ipa",
+          "sourceArchiveEntry": "Facet_0.4.4.ipa",
+          "sourceAppName": "Facet",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "releaseChannel": "actions",
+          "buildVersion": "6"
+        },
         {
           "version": "673a760e420177b6c2c936eca5280b14b2f638ce",
           "date": "2026-12-29T14:36:24Z",
