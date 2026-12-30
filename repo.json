@@ -44519,14 +44519,20 @@
       "localizedDescription": "Nintendo Switch emulation for iPhone and iPad. Requires JIT and your own game dumps, keys, and firmware.",
       "name": "LemoNX",
       "status": {
-        "checkedAt": "2026-12-30T15:21:45Z",
-        "checkedDownloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.06-284/LemoNX-20261208-0823-mods316.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+        "checkedAt": "2026-12-30T19:42:38Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Nintendo Switch emulation for iPhone and iPad. Requires JIT and your own game dumps, keys, and firmware.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2026.12.30",
+          "date": "2026-12-30T19:12:42Z",
+          "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.30-465/LemoNX-2026.12.30-465.ipa",
+          "size": 139978228
+        },
         {
           "date": "2026-12-08T20:48:12Z",
           "downloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.06-284/LemoNX-20261208-0823-mods316.ipa",
