@@ -48227,13 +48227,26 @@
       "name": "PiliPlus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-1a302c67fd2736f481d11221e48e7f70f73df37b-0270ce80ec7d.ipa",
-        "checkedAt": "2026-12-30T03:19:39Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-30T06:17:53Z",
+        "checkedDownloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.2.2-pre3",
+          "date": "2026-12-30T06:13:01Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "upstreamAssetURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_ios_2.2.2%2B5765.ipa",
+          "size": 25433314,
+          "sha256": "defb5f0396553b51183ba57b44da038f6c5b828d91640ba0464be758c256d443",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "sourceAssetName": "PiliPlus_ios_2.2.2+5765.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "5765",
+          "sourceAppName": "PiliPlus"
+        },
         {
           "version": "1a302c67fd2736f481d11221e48e7f70f73df37b",
           "date": "2026-12-29T11:12:37Z",
