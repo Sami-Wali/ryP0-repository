@@ -56603,9 +56603,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52667089317",
+        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
+        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52707665676",
         "workflowPath": ".github/workflows/update-app-app-8e7e6db5a310455f85d91f822b18c6ea.yml"
       },
       "backup": {
@@ -56635,13 +56635,25 @@
       "name": "TiebaPure-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
-        "checkedAt": "2026-12-30T09:20:39Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-ad02afc380d96b6f34d05166d11caa3ca0934b4e-1938a1c9eec7.ipa",
+        "checkedAt": "2026-12-30T09:28:34Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ad02afc380d96b6f34d05166d11caa3ca0934b4e",
+          "date": "2026-12-30T07:59:58Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-ad02afc380d96b6f34d05166d11caa3ca0934b4e-1938a1c9eec7.ipa",
+          "size": 9584012,
+          "sha256": "1938a1c9eec7e3bfb2af00e3e87920fc489e8b0c7193b2ed15516b745133ce6b",
+          "upstreamAssetURL": "https://api.github.com/repos/infinityf4p/TiebaPure-iOS/actions/artifacts/18222881735/zip",
+          "sourceAssetName": "TiebaPure-unsigned.ipa",
+          "ipaBundleIdentifier": "dev.infinityf4p.tiebapure",
+          "releaseChannel": "actions",
+          "buildVersion": "65"
+        },
         {
           "buildVersion": "64",
           "date": "2026-12-30T02:58:23Z",
