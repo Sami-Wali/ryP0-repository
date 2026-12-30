@@ -56038,7 +56038,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
-        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52476519475",
+        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52667089317",
         "workflowPath": ".github/workflows/update-app-app-8e7e6db5a310455f85d91f822b18c6ea.yml"
       },
       "backup": {
@@ -56068,13 +56068,25 @@
       "name": "TiebaPure-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-3ad64e8f513630d932f034f509750faa8e3a4b6f-3f3f2640bb59.ipa",
-        "checkedAt": "2026-12-30T03:19:39Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
+        "checkedAt": "2026-12-30T03:47:38Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "873cdde89c616c0ac72e5f912a8611223eb6203a",
+          "date": "2026-12-30T02:58:23Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-873cdde89c616c0ac72e5f912a8611223eb6203a-481536ac54c8.ipa",
+          "size": 9583018,
+          "sha256": "481536ac54c8fb844574d05c694cdedaed0172b01ed90001859f7c1188af8f04",
+          "upstreamAssetURL": "https://api.github.com/repos/infinityf4p/TiebaPure-iOS/actions/artifacts/18207345286/zip",
+          "sourceAssetName": "TiebaPure-unsigned.ipa",
+          "ipaBundleIdentifier": "dev.infinityf4p.tiebapure",
+          "releaseChannel": "actions",
+          "buildVersion": "64"
+        },
         {
           "version": "3ad64e8f513630d932f034f509750faa8e3a4b6f",
           "date": "2026-12-29T07:52:51Z",
