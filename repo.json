@@ -5050,7 +5050,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52734052111",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52749507894",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "backup": {
@@ -5081,13 +5081,27 @@
       "name": "3uFPSync-iOS",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-30T11:04:40Z",
-        "checkedDownloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build6/3uFPSync-iOS-1.1.0-build6-unsigned.ipa",
-        "message": "Updated after package verification"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e5cca74875ca8ed0587b68ab621064c6c2fe82b1-cc6d747f14c9.ipa",
+        "checkedAt": "2026-12-30T12:34:20Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "e5cca74875ca8ed0587b68ab621064c6c2fe82b1",
+          "date": "2026-12-30T12:25:22Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-e5cca74875ca8ed0587b68ab621064c6c2fe82b1-cc6d747f14c9.ipa",
+          "size": 9893886,
+          "sha256": "cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/18240905689/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "7"
+        },
         {
           "version": "v1.1.0-build6",
           "date": "2026-12-30T10:59:48Z",
