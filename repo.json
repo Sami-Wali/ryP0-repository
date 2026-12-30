@@ -4746,13 +4746,26 @@
       "name": "3uFPSync-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-85c2db9ebf878d93736c19d89686708ebc5cd29c-3e5d1d91fe41.ipa",
-        "checkedAt": "2026-12-30T06:37:41Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-30T07:00:13Z",
+        "checkedDownloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.0-build4",
+          "date": "2026-12-30T06:43:18Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "size": 9889961,
+          "sha256": "3e5d1d91fe4172f37a2d1b29e512149287b605e4c5c8f50785342f4dcd7131c5",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "sourceAssetName": "3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "4",
+          "sourceAppName": "3uFPSync-iOS"
+        },
         {
           "version": "85c2db9ebf878d93736c19d89686708ebc5cd29c",
           "date": "2026-12-30T06:29:01Z",
