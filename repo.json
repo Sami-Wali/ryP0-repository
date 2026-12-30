@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Provenance",
+      "catalogID": "project-9dc0d4005f1c522fe3dc969c003820d2",
+      "bundleIdentifier": "org.provenance-emu.provenance.alpha",
+      "developerName": "Provenance-Emu",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-30T04:10:25Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828091710,
+          "buildVersion": "11879",
+          "releaseChannel": "alpha",
+          "sha256": "3ae60bccb29604b14d3086914a558308f3d06e8f2c856939337ed628be467be9",
+          "sourceAppName": "Provenance Alpha",
+          "sourceAssetName": "Provenance-iOS-NoExtensions.ipa",
+          "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.provenance-emu.provenance.alpha-3ae60bccb296.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+        "checkedAt": "2026-12-30T06:57:39Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+        "sourceURL": "https://github.com/Provenance-Emu/Provenance"
+      },
+      "githubURL": "https://github.com/Provenance-Emu/Provenance",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-9dc0d4005f1c522fe3dc969c003820d2",
+        "sourceURL": "https://github.com/Provenance-Emu/Provenance",
+        "workflowPath": ".github/workflows/update-app-project-9dc0d4005f1c522fe3dc969c003820d2.yml"
+      }
+    },
+    {
       "name": "iFly-releases",
       "catalogID": "project-9c21741812811ef78f495924030d010e",
       "bundleIdentifier": "com.joemattiello.iFly",
