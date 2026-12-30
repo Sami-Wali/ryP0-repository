@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Votol Loli",
+      "catalogID": "project-b238783a904a4f18a0a90b1144afe71b",
+      "bundleIdentifier": "com.example.votolloli",
+      "developerName": "lolikawai210",
+      "localizedDescription": "GitHub project request: lolikawai210/votolloli-release.",
+      "subtitle": "GitHub project request: lolikawai210/votolloli-release.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-28T15:23:54Z",
+          "downloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+          "size": 1749845,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "sha256": "d31a1ae1f5a61a9fa6ded0e15ae55bb58ee32e2e22cec3362004b8c5d32a0850",
+          "sourceAppName": "Votol Loli",
+          "sourceAssetName": "VotolLoli.ipa",
+          "ipaBundleIdentifier": "com.example.votolloli",
+          "upstreamAssetURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.votolloli-d31a1ae1f5a6.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+        "checkedAt": "2026-12-30T16:59:40Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
+        "sourceURL": "https://github.com/lolikawai210/votolloli-release"
+      },
+      "githubURL": "https://github.com/lolikawai210/votolloli-release",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-b238783a904a4f18a0a90b1144afe71b",
+        "sourceURL": "https://github.com/lolikawai210/votolloli-release",
+        "workflowPath": ".github/workflows/update-app-project-b238783a904a4f18a0a90b1144afe71b.yml"
+      }
+    },
+    {
       "name": "Driver-Parallel-Lines-for-iOS",
       "catalogID": "project-7672dea9a89fc9bcb3599a0028581514",
       "bundleIdentifier": "com.bc.driverplios",
