@@ -146,6 +146,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "1.0.7",
+          "date": "2026-12-30T17:01:28Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+          "size": 2805268,
+          "sha256": "06e4275ddbc30ef8f08568eb411bca3dbff0f7ae2e39bd4509842e5d272039fb",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
+        {
           "version": "1.0.6",
           "date": "2026-12-30T16:48:05Z",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
@@ -166,9 +179,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
-        "checkedAt": "2026-12-30T16:56:28Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-30T17:02:16Z",
+        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -184,7 +197,10 @@
         "configId": "project-cf83fd9914f0d22ec9501a21afbea814",
         "sourceURL": "https://github.com/34306/jinsb",
         "workflowPath": ".github/workflows/update-app-project-cf83fd9914f0d22ec9501a21afbea814.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.34306.jinsb"
+      ]
     },
     {
       "name": "hitode",
