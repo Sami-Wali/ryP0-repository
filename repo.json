@@ -6617,13 +6617,39 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-a5147ba6d72022951ef8ab03714f92a5-071955d49ad189a3feb319103d82c09dcfba5960-75612ea683b6.ipa",
-        "checkedAt": "2026-12-30T19:03:09Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-30T20:11:51Z",
+        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.8.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "9",
+          "sourceAppName": "Facet"
+        },
+        {
+          "version": "v0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.tipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.tipa",
+          "size": 4244344,
+          "sha256": "d0df8574ae4ee58021deac3a59711650643b8d69751ec3938ce023f595cc9ae6",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.8.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "9",
+          "sourceAppName": "Facet"
+        },
         {
           "version": "071955d49ad189a3feb319103d82c09dcfba5960",
           "date": "2026-12-30T18:55:39Z",
