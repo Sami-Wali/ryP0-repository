@@ -258,13 +258,26 @@
       "name": "iCube",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-30T09:57:23Z",
-        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1855/Non-Jailbroken.ipa",
+        "checkedAt": "2026-12-30T10:22:27Z",
+        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Provenance-Emu/iCube.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "alpha-1858",
+          "date": "2026-12-30T10:19:50Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1858/Non-Jailbroken.ipa",
+          "size": 146099530,
+          "sha256": "f7760e4762a2d1eb569bfd59424fcc7dda991a59c80f0f98d46455df5c5103ea",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1858",
+          "sourceAppName": "iCube SL"
+        },
         {
           "version": "alpha-1855",
           "date": "2026-12-30T09:52:02Z",
