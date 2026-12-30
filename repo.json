@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iCube",
+      "catalogID": "project-cdecd6d87fd8dccda274fb6b6c1afa84",
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "developerName": "Provenance-Emu",
+      "localizedDescription": "GitHub project request: Provenance-Emu/iCube.",
+      "subtitle": "GitHub project request: Provenance-Emu/iCube.",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T05:47:19Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
+          "size": 146075518,
+          "buildVersion": "1806",
+          "releaseChannel": "nightly",
+          "sha256": "ba6b184af7af818e006393298e7d2998e53cec9f8d86250a53bc3102b19c1752",
+          "sourceAppName": "iCube SL",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iCube-ba6b184af7af.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
+        "checkedAt": "2026-12-30T06:59:09Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
+        "sourceURL": "https://github.com/Provenance-Emu/iCube"
+      },
+      "githubURL": "https://github.com/Provenance-Emu/iCube",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-cdecd6d87fd8dccda274fb6b6c1afa84",
+        "sourceURL": "https://github.com/Provenance-Emu/iCube",
+        "workflowPath": ".github/workflows/update-app-project-cdecd6d87fd8dccda274fb6b6c1afa84.yml"
+      }
+    },
+    {
       "name": "Provenance",
       "catalogID": "project-9dc0d4005f1c522fe3dc969c003820d2",
       "bundleIdentifier": "org.provenance-emu.provenance.alpha",
