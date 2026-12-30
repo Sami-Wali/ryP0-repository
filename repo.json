@@ -1261,10 +1261,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-f3f7105fe267929ef9679dbdd165a614",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52289162840",
+        "configId": "project-f3f7105fe267929ef9679dbdd165a614",
+        "sourceURL": "https://github.com/Ping-2o/lara-f2/actions/runs/52777448505",
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
       },
       "bundleIdentifier": "com.roooot.lara",
@@ -1289,13 +1289,27 @@
       "name": "lara-f2",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.0.4-terminus/lara-f2.ipa",
-        "checkedAt": "2026-12-30T09:20:39Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
+        "checkedAt": "2026-12-30T15:15:01Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "For iOS 27.0 - 27.2.1",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "9214ae8749f28b5e7b46dcfb58ad4d4c901b5757",
+          "date": "2026-12-30T15:09:32Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-f3f7105fe267929ef9679dbdd165a614-9214ae8749f28b5e7b46dcfb58ad4d4c901b5757-d1f7663b69e4.ipa",
+          "size": 19163073,
+          "sha256": "d1f7663b69e4855c7aa7d78a6b302c9081260fdce8a847a376f7bd8dfa5b2a60",
+          "upstreamAssetURL": "https://api.github.com/repos/Ping-2o/lara-f2/actions/artifacts/18252546543/zip",
+          "sourceAssetName": "lara.ipa",
+          "sourceArchiveEntry": "lara.ipa",
+          "sourceAppName": "lara-f2",
+          "ipaBundleIdentifier": "com.roooot.lara",
+          "releaseChannel": "actions",
+          "buildVersion": "52"
+        },
         {
           "buildVersion": "52",
           "date": "2026-12-28T20:35:48Z",
