@@ -57321,9 +57321,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52707665676",
+        "configId": "app-8e7e6db5a310455f85d91f822b18c6ea",
+        "sourceURL": "https://github.com/infinityf4p/TiebaPure-iOS/actions/runs/52826120007",
         "workflowPath": ".github/workflows/update-app-app-8e7e6db5a310455f85d91f822b18c6ea.yml"
       },
       "backup": {
@@ -57352,14 +57352,26 @@
       "localizedDescription": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "name": "TiebaPure-iOS",
       "status": {
-        "checkedAt": "2026-12-30T15:21:45Z",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-ad02afc380d96b6f34d05166d11caa3ca0934b4e-1938a1c9eec7.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-5b8d235d4098cc725570d12b8160b0444de8bf67-a90b17f7daa3.ipa",
+        "checkedAt": "2026-12-30T20:29:19Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5b8d235d4098cc725570d12b8160b0444de8bf67",
+          "date": "2026-12-30T19:43:16Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-8e7e6db5a310455f85d91f822b18c6ea-5b8d235d4098cc725570d12b8160b0444de8bf67-a90b17f7daa3.ipa",
+          "size": 9593370,
+          "sha256": "a90b17f7daa3198e7163a8baac087d308074f9d42d2e7219ee3a96f61798c80a",
+          "upstreamAssetURL": "https://api.github.com/repos/infinityf4p/TiebaPure-iOS/actions/artifacts/18271804359/zip",
+          "sourceAssetName": "TiebaPure-unsigned.ipa",
+          "ipaBundleIdentifier": "dev.infinityf4p.tiebapure",
+          "releaseChannel": "actions",
+          "buildVersion": "65"
+        },
         {
           "buildVersion": "65",
           "date": "2026-12-30T07:59:58Z",
