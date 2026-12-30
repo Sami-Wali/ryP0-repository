@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "LinPad",
+      "catalogID": "project-301c3f080695ef4bd7539874bc7d1a73",
+      "bundleIdentifier": "com.valentinneagu.ish.arm64",
+      "developerName": "fspecii",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-10-03T18:14:04Z",
+          "downloadURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
+          "size": 637006026,
+          "buildVersion": "4428",
+          "releaseChannel": "release",
+          "sha256": "9e79e12a109a52131177c20caa69180d5b23c989690b80b0670d33125402e3b2",
+          "sourceAppName": "Linux for iPad",
+          "sourceAssetName": "LinPad-1.5.0.ipa",
+          "ipaBundleIdentifier": "com.valentinneagu.ish.arm64",
+          "upstreamAssetURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.valentinneagu.ish.arm64-9e79e12a109a.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
+        "checkedAt": "2026-12-30T07:07:14Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
+        "sourceURL": "https://github.com/fspecii/LinPad"
+      },
+      "githubURL": "https://github.com/fspecii/LinPad",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-301c3f080695ef4bd7539874bc7d1a73",
+        "sourceURL": "https://github.com/fspecii/LinPad",
+        "workflowPath": ".github/workflows/update-app-project-301c3f080695ef4bd7539874bc7d1a73.yml"
+      }
+    },
+    {
       "name": "ARMSX2 iOS",
       "catalogID": "app-59ee13d7930a43928dccbfde6a374fc2",
       "bundleIdentifier": "com.armsx2.ios",
