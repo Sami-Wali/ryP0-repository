@@ -196,6 +196,19 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "1.0.8",
+          "date": "2026-12-30T17:18:37Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
+          "size": 2924640,
+          "sha256": "8a10221bc08f9b3a1e476ceed64825b9156fc3e4afff60a99b6543bcf9bf76ad",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
+        {
           "version": "1.0.7",
           "date": "2026-12-30T17:01:28Z",
           "downloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
@@ -229,8 +242,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-30T17:02:16Z",
-        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/1.0.7/jinsb.ipa",
+        "checkedAt": "2026-12-30T17:23:18Z",
+        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/1.0.8/jinsb.ipa",
         "message": "Updated after package verification"
       },
       "importSource": {
