@@ -60,6 +60,20 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "f1170a9a7e6ad6b4e0845a0966995817a2a75c5f",
+          "date": "2026-12-30T08:30:58Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-f1170a9a7e6ad6b4e0845a0966995817a2a75c5f-31a278d2f202.ipa",
+          "size": 80110797,
+          "sha256": "31a278d2f20264f7250bbfbc97207c8673033026bd554b559e0a13356048076c",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18226706494/zip",
+          "sourceAssetName": "BloomBox-Signers.ipa",
+          "sourceArchiveEntry": "BloomBox-Signers.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "53003"
+        },
+        {
           "version": "c081b6374aa0360ce7450849b621de22bea56cd7",
           "date": "2026-12-30T07:10:15Z",
           "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-c081b6374aa0360ce7450849b621de22bea56cd7-9f27120de029.ipa",
@@ -94,8 +108,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-c081b6374aa0360ce7450849b621de22bea56cd7-9f27120de029.ipa",
-        "checkedAt": "2026-12-30T08:13:44Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-f1170a9a7e6ad6b4e0845a0966995817a2a75c5f-31a278d2f202.ipa",
+        "checkedAt": "2026-12-30T09:03:46Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -110,7 +124,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-256fd28554d43432e3815da1c5ad02b5",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/52700645305",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/52712347479",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "bundleIdentifiers": [
