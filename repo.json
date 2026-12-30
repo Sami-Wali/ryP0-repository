@@ -33465,13 +33465,19 @@
       "name": "Animeko",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
-        "checkedAt": "2026-12-30T03:19:39Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+        "checkedAt": "2026-12-30T05:40:40Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "6.5.1",
+          "date": "2026-12-30T00:22:07Z",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460
+        },
         {
           "version": "6.5.0",
           "date": "2026-12-29T13:30:57Z",
