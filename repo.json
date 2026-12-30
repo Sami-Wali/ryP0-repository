@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "hitode",
+      "catalogID": "project-5b38ba0490710acfc472e575ca751154",
+      "bundleIdentifier": "org.hitode.launcher",
+      "developerName": "hitode-project",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-26T21:01:13Z",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+          "size": 73711107,
+          "buildVersion": "0.3.6",
+          "releaseChannel": "release",
+          "sha256": "7075691abee049a7dd49d7df20803855fd066e0270b7c99db8c7da4423073175",
+          "sourceAppName": "Hitode",
+          "sourceAssetName": "Hitode-0.3.6-ios-trollstore.ipa",
+          "ipaBundleIdentifier": "org.hitode.launcher",
+          "upstreamAssetURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.hitode.launcher-7075691abee0.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+        "checkedAt": "2026-12-30T16:55:21Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
+        "sourceURL": "https://github.com/hitode-project/hitode"
+      },
+      "githubURL": "https://github.com/hitode-project/hitode",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-5b38ba0490710acfc472e575ca751154",
+        "sourceURL": "https://github.com/hitode-project/hitode",
+        "workflowPath": ".github/workflows/update-app-project-5b38ba0490710acfc472e575ca751154.yml"
+      }
+    },
+    {
       "name": "JoJoEoH-iOS",
       "catalogID": "project-3c61b05c19ce6c6a12836b0a05f03352",
       "bundleIdentifier": "com.devz.jojoeoh",
