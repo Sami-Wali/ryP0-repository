@@ -13718,10 +13718,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-7e91e4c7a3133592f51ad806522e9424",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261226-1652-9a27dbf",
+        "configId": "project-7e91e4c7a3133592f51ad806522e9424",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261230-2105-b7a5db5",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "backup": {
@@ -13753,14 +13753,27 @@
       "localizedDescription": "GitHub project request: ITZproVenom/Gamestream.",
       "name": "GameStream",
       "status": {
-        "checkedAt": "2026-12-30T15:21:45Z",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261226-1652-9a27dbf/Arcveil-unsigned.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-30T21:12:08Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ITZproVenom/Gamestream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-beta-20261230-2105-b7a5db5",
+          "date": "2026-12-30T21:06:22Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+          "size": 35898596,
+          "sha256": "006995b7f266dba12d445374ac0faa12004f8a6c69fa3cb232caa7513637feb8",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261230-2105-b7a5db5/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1063"
+        },
         {
           "buildVersion": "1061",
           "date": "2026-12-26T16:54:26Z",
