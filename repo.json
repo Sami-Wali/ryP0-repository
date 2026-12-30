@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "ios-cylinder",
+      "catalogID": "project-fc11b31a6b66a34b3cbd3555a0cd9a24",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "developerName": "vishalvinjapuri",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "2.0.9",
+          "date": "2026-12-29T22:21:46Z",
+          "downloadURL": "https://github.com/vishalvinjapuri/ios-cylinder/releases/download/v1.1.0/Cyanide-2.0.9-cylinder-1.1.0.ipa",
+          "size": 8909012,
+          "buildVersion": "2000009",
+          "releaseChannel": "release",
+          "sha256": "01959b4a407c1a3ef909c6ea0ea14ee8a7eef1fdf374c7dbf14cdfe2c35f518a",
+          "sourceAppName": "Cyanide Terminus",
+          "sourceAssetName": "Cyanide-2.0.9-cylinder-1.1.0.ipa",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "upstreamAssetURL": "https://github.com/vishalvinjapuri/ios-cylinder/releases/download/v1.1.0/Cyanide-2.0.9-cylinder-1.1.0.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.zeroxjf.ios-cyanide1-01959b4a407c.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/vishalvinjapuri/ios-cylinder/releases/download/v1.1.0/Cyanide-2.0.9-cylinder-1.1.0.ipa",
+        "checkedAt": "2026-12-30T17:05:41Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/vishalvinjapuri/ios-cylinder/releases/download/v1.1.0/Cyanide-2.0.9-cylinder-1.1.0.ipa",
+        "sourceURL": "https://github.com/vishalvinjapuri/ios-cylinder"
+      },
+      "githubURL": "https://github.com/vishalvinjapuri/ios-cylinder",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-fc11b31a6b66a34b3cbd3555a0cd9a24",
+        "sourceURL": "https://github.com/vishalvinjapuri/ios-cylinder",
+        "workflowPath": ".github/workflows/update-app-project-fc11b31a6b66a34b3cbd3555a0cd9a24.yml"
+      }
+    },
+    {
       "name": "Xi Lite AI",
       "catalogID": "app-5ea79a99e42e41018ea7c8183e1b64fa",
       "bundleIdentifier": "com.xilite.ai",
