@@ -376,13 +376,52 @@
       "name": "Provenance",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-30T13:00:46Z",
         "checkedDownloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-        "checkedAt": "2026-12-30T09:20:39Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
+          "size": 828138587,
+          "sha256": "74300cb71008d25665d8ff165cccb7f2ede067b87f8f6d716bae041c2ae0f374",
+          "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "sourceAssetName": "Provenance-iOS-NoExtensions.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "11884",
+          "sourceAppName": "Provenance Alpha"
+        },
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+          "size": 1239720402,
+          "sha256": "4f25b126d309a005ecdb49eb319b52e8cba5ffa1fd72d6dfc6a96e38d3e17171",
+          "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "sourceAssetName": "Provenance-iOS.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "11884",
+          "sourceAppName": "Provenance Alpha"
+        },
+        {
+          "version": "alpha",
+          "date": "2026-12-30T12:48:05Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
+          "size": 759138126,
+          "sha256": "99f4dc0ecf7a08afaa43ffe09838348a174e557ee3f9e3abf8ae0f3f3c7ecf79",
+          "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
+          "sourceAssetName": "Provenance-tvOS.ipa",
+          "releaseChannel": "alpha",
+          "buildVersion": "11884",
+          "sourceAppName": "Provenance Alpha"
+        },
         {
           "buildVersion": "11879",
           "date": "2026-12-30T04:10:25Z",
@@ -397,6 +436,9 @@
           "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "version": "3.4.0"
         }
+      ],
+      "bundleIdentifiers": [
+        "org.provenance-emu.provenance.alpha"
       ]
     },
     {
