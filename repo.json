@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "iFly-releases",
+      "catalogID": "project-9c21741812811ef78f495924030d010e",
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "developerName": "JoeMatt",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-30T06:23:24Z",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+          "size": 111822469,
+          "buildVersion": "1798610433",
+          "releaseChannel": "prerelease",
+          "sha256": "f855552661eb403b371967a5f28dd8f47def4094fc4557e884a56d2696aa3e40",
+          "sourceAppName": "iFly EMU",
+          "sourceAssetName": "iFly-1.0.0-1798610433.ipa",
+          "ipaBundleIdentifier": "com.joemattiello.iFly",
+          "upstreamAssetURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.joemattiello.iFly-f855552661eb.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+        "checkedAt": "2026-12-30T06:46:28Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
+        "sourceURL": "https://github.com/JoeMatt/iFly-releases"
+      },
+      "githubURL": "https://github.com/JoeMatt/iFly-releases",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-9c21741812811ef78f495924030d010e",
+        "sourceURL": "https://github.com/JoeMatt/iFly-releases",
+        "workflowPath": ".github/workflows/update-app-project-9c21741812811ef78f495924030d010e.yml"
+      }
+    },
+    {
       "name": "linuxios-Public",
       "catalogID": "project-772cc2f1b8ffb26590ca4398a9cdcc30",
       "bundleIdentifier": "org.linuxios.debian",
