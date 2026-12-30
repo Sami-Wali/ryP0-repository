@@ -14162,9 +14162,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-b1264593a520c6e5e0519f0d59a5edab",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-b1264593a520c6e5e0519f0d59a5edab",
         "sourceURL": "https://github.com/34306/ForceDuoApp",
         "workflowPath": ".github/workflows/update-app-project-b1264593a520c6e5e0519f0d59a5edab.yml"
       },
@@ -14184,12 +14184,12 @@
       "developerName": "34306",
       "githubProjectCard": true,
       "githubURL": "https://github.com/34306/ForceDuoApp",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.forceDuo-bd0dcd104902.png",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.34306.forceDuo-11d8cfb16e0d.png",
       "importSource": {
-        "deliveryMode": "direct-source",
-        "historyLimit": 0,
         "method": "github",
-        "originURL": "https://github.com/34306/ForceDuoApp/releases/download/1.2/ForceDuo-unsigned.ipa",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
         "sourceURL": "https://github.com/34306/ForceDuoApp"
       },
       "localizedDescription": "GitHub project request: 34306/ForceDuoApp.",
@@ -14197,24 +14197,24 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
-        "checkedAt": "2026-12-30T15:21:45Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-30T17:10:41Z",
+        "message": "Imported from verified upstream source"
       },
       "subtitle": "GitHub project request: 34306/ForceDuoApp.",
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "3",
+          "version": "2.1",
           "date": "2026-12-13T17:56:08Z",
           "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
-          "ipaBundleIdentifier": "com.34306.forceDuo",
+          "size": 534724,
+          "buildVersion": "3",
           "releaseChannel": "release",
           "sha256": "11d8cfb16e0d31b62dd092ac964807b9c4ee5651273b5ebd055b8e582ac2f24c",
-          "size": 534724,
           "sourceAppName": "Force Duo",
           "sourceAssetName": "ForceDuo-2.1-unsigned.ipa",
-          "upstreamAssetURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
-          "version": "2.1"
+          "ipaBundleIdentifier": "com.34306.forceDuo",
+          "upstreamAssetURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa"
         },
         {
           "buildVersion": "2",
