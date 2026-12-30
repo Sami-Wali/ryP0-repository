@@ -921,39 +921,39 @@
       "localizedDescription": "",
       "name": "Terminus",
       "status": {
-        "checkedAt": "2026-12-30T15:21:45Z",
+        "state": "healthy",
+        "checkedAt": "2026-12-30T19:42:12Z",
         "checkedDownloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "1",
-          "date": "2026-12-30T10:40:38Z",
+          "version": "main-latest",
+          "date": "2026-12-30T19:41:05Z",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "ipaBundleIdentifier": "com.forcequit.demo",
-          "releaseChannel": "release",
-          "sha256": "a858490d009950ef1f13bf6fbdc69cc3b77684be33a26cb204761ffd18b6d3e7",
-          "size": 1231317,
-          "sourceAppName": "Terminus",
-          "sourceAssetName": "Terminus.ipa",
           "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Terminus.ipa",
-          "version": "main-latest"
+          "size": 1231257,
+          "sha256": "ff5e283cb07e0cd7b382acf8f2ac39f02697ed2eaa98a0704c2670f2e9fb8a5e",
+          "ipaBundleIdentifier": "com.forcequit.demo",
+          "sourceAssetName": "Terminus.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Terminus"
         },
         {
-          "buildVersion": "1",
+          "version": "main-latest",
           "date": "2026-12-28T19:16:03Z",
           "downloadURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-          "ipaBundleIdentifier": "com.forcequit.demo",
-          "releaseChannel": "release",
-          "sha256": "ffcb2a21b463e896f9baa1dc365fd3e23cdfd47cad97878fc542ffd41fd07547",
-          "size": 1334910,
-          "sourceAppName": "Demo",
-          "sourceAssetName": "Demo.ipa",
           "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
-          "version": "main-latest"
+          "size": 1334910,
+          "sha256": "ffcb2a21b463e896f9baa1dc365fd3e23cdfd47cad97878fc542ffd41fd07547",
+          "ipaBundleIdentifier": "com.forcequit.demo",
+          "sourceAssetName": "Demo.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Demo"
         },
         {
           "buildVersion": "1",
