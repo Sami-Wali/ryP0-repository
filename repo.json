@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "Driver-Parallel-Lines-for-iOS",
+      "catalogID": "project-7672dea9a89fc9bcb3599a0028581514",
+      "bundleIdentifier": "com.bc.driverplios",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/Driver-Parallel-Lines-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/Driver-Parallel-Lines-for-iOS.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-28T15:53:31Z",
+          "downloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+          "size": 255159762,
+          "buildVersion": "4",
+          "releaseChannel": "release",
+          "sha256": "b0c7488293085910c52a545d80ca280b800274bef26630c2040798d593e17430",
+          "sourceAppName": "Driver: Parallel Lines",
+          "sourceAssetName": "DriverParallelLines.ipa",
+          "ipaBundleIdentifier": "com.bc.driverplios",
+          "upstreamAssetURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driverplios-b0c748829308.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+        "checkedAt": "2026-12-30T16:58:37Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
+        "sourceURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS"
+      },
+      "githubURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-7672dea9a89fc9bcb3599a0028581514",
+        "sourceURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS",
+        "workflowPath": ".github/workflows/update-app-project-7672dea9a89fc9bcb3599a0028581514.yml"
+      }
+    },
+    {
       "name": "jinsb",
       "catalogID": "project-cf83fd9914f0d22ec9501a21afbea814",
       "bundleIdentifier": "com.34306.jinsb",
