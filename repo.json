@@ -1,6 +1,42 @@
 {
   "apps": [
     {
+      "name": "Xi Lite AI",
+      "catalogID": "app-5ea79a99e42e41018ea7c8183e1b64fa",
+      "bundleIdentifier": "com.xilite.ai",
+      "developerName": "Unknown Developer",
+      "localizedDescription": "AI API client",
+      "subtitle": "AI API client",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0b1",
+          "date": "2026-12-30T17:00:40Z",
+          "downloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
+          "size": 24283947,
+          "buildVersion": "1",
+          "sha256": "99a835b68308e7a28869c05ce16766949e529fd6285e6956cdfe0c833765946f",
+          "ipaBundleIdentifier": "com.xilite.ai"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.xilite.ai-99a835b68308.png",
+      "updatePolicy": "static",
+      "appType": "Static",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
+        "checkedAt": "2026-12-30T17:00:46Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "direct-url",
+        "historyLimit": 3,
+        "deliveryMode": "direct-source",
+        "originURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1",
+        "sourceURL": "https://www.dropbox.com/scl/fi/jungq9awnz8j3p8ltzodx/Payload.ipa?rlkey=zgatmovpla09pilfukk2bnf1y&st=kkg6xxkh&dl=1"
+      }
+    },
+    {
       "name": "Votol Loli",
       "catalogID": "project-b238783a904a4f18a0a90b1144afe71b",
       "bundleIdentifier": "com.example.votolloli",
