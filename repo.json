@@ -4981,10 +4981,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52694970568",
+        "configId": "project-4d03e0c3d7cf0030dcf6b7ad45b809f6",
+        "sourceURL": "https://github.com/soci-art/3uFPSync-iOS/actions/runs/52714039125",
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "backup": {
@@ -5014,14 +5014,28 @@
       "localizedDescription": "",
       "name": "3uFPSync-iOS",
       "status": {
-        "checkedAt": "2026-12-30T07:00:13Z",
-        "checkedDownloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build4/3uFPSync-iOS-1.1.0-build4-unsigned.ipa",
-        "message": "Updated after package verification",
-        "state": "healthy"
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-89cb1ff7a2f19e1589bb7f14d44643b170d334ac-5ef0d525c07e.ipa",
+        "checkedAt": "2026-12-30T08:52:30Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "89cb1ff7a2f19e1589bb7f14d44643b170d334ac",
+          "date": "2026-12-30T08:42:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-4d03e0c3d7cf0030dcf6b7ad45b809f6-89cb1ff7a2f19e1589bb7f14d44643b170d334ac-5ef0d525c07e.ipa",
+          "size": 9889964,
+          "sha256": "5ef0d525c07eb4df624ef479f8b9c3691a9a2e4dcec4ccca02fe211d9e8dca69",
+          "upstreamAssetURL": "https://api.github.com/repos/soci-art/3uFPSync-iOS/actions/artifacts/18225791506/zip",
+          "sourceAssetName": "FPSync-unsigned.ipa",
+          "sourceArchiveEntry": "FPSync-unsigned.ipa",
+          "sourceAppName": "3uFPSync-iOS",
+          "ipaBundleIdentifier": "com.sociart.fpsync",
+          "releaseChannel": "actions",
+          "buildVersion": "5"
+        },
         {
           "buildVersion": "4",
           "date": "2026-12-30T06:43:18Z",
