@@ -1261,13 +1261,26 @@
       "name": "Cyanide-terminus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-layout-diag-unsigned.ipa",
-        "checkedAt": "2026-12-30T21:22:52Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-30T23:21:54Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "beta-9",
+          "date": "2026-12-30T23:16:41Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-9/Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "size": 8383492,
+          "sha256": "320dc04f837a709c392e209ca34414747cd0d71515db9d01f7d26e733c5201c5",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.11-beta9-A13-h12-redirect-unsigned.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000011",
+          "sourceAppName": "Cyanide Terminus"
+        },
         {
           "version": "beta-9",
           "date": "2026-12-30T21:12:39Z",
