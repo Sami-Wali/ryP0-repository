@@ -426,13 +426,26 @@
       "name": "iFly-releases",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798617117/iFly-1.0.0-1798617117.ipa",
-        "checkedAt": "2026-12-30T09:20:39Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-30T11:12:16Z",
+        "checkedDownloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.0.0+1798628220",
+          "date": "2026-12-30T11:10:48Z",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+          "upstreamAssetURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798628220/iFly-1.0.0-1798628220.ipa",
+          "size": 111828768,
+          "sha256": "0f935f69b3e3753f6bfb699a8b293f7deb6746d0b439ca94ce65d0f55183f562",
+          "ipaBundleIdentifier": "com.joemattiello.iFly",
+          "sourceAssetName": "iFly-1.0.0-1798628220.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1798628220",
+          "sourceAppName": "iFly EMU"
+        },
         {
           "version": "v1.0.0+1798617117",
           "date": "2026-12-30T08:14:14Z",
