@@ -212,6 +212,19 @@
       "category": "EMU",
       "versions": [
         {
+          "version": "v0.3.6",
+          "date": "2026-12-26T21:01:13Z",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+          "upstreamAssetURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+          "size": 73711024,
+          "sha256": "9ead7eec8040375cb5297806bd0e94f71d3991e1bfb8282b0c515de0b4fc3031",
+          "ipaBundleIdentifier": "org.hitode.launcher",
+          "sourceAssetName": "Hitode-0.3.6-ios.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "0.3.6",
+          "sourceAppName": "Hitode"
+        },
+        {
           "version": "0.3.6",
           "date": "2026-12-26T21:01:13Z",
           "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
@@ -232,9 +245,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
-        "checkedAt": "2026-12-30T16:55:21Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-30T17:02:53Z",
+        "checkedDownloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -250,7 +263,10 @@
         "configId": "project-5b38ba0490710acfc472e575ca751154",
         "sourceURL": "https://github.com/hitode-project/hitode",
         "workflowPath": ".github/workflows/update-app-project-5b38ba0490710acfc472e575ca751154.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "org.hitode.launcher"
+      ]
     },
     {
       "name": "JoJoEoH-iOS",
