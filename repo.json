@@ -1,6 +1,56 @@
 {
   "apps": [
     {
+      "name": "Bloombox-iOS",
+      "catalogID": "project-256fd28554d43432e3815da1c5ad02b5",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "AdriFOG",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "a95ff04e3d6f28d7fb801a73efa3ab4f45ca7458",
+          "date": "2026-12-30T05:03:12Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.kdt.livecontainer-e57b1bcb72f92ada0e8485b6556342ee9ca5448d98796bff450b5199a2868a42.ipa",
+          "size": 92992820,
+          "buildVersion": "53001",
+          "releaseChannel": "actions",
+          "sha256": "e57b1bcb72f92ada0e8485b6556342ee9ca5448d98796bff450b5199a2868a42",
+          "sourceAppName": "BloomBox",
+          "sourceAssetName": "BloomBox-Signers.ipa",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18214684134/zip",
+          "sourceArchiveEntry": "BloomBox-Signers.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.kdt.livecontainer-e57b1bcb72f9.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.kdt.livecontainer-e57b1bcb72f92ada0e8485b6556342ee9ca5448d98796bff450b5199a2868a42.ipa",
+        "checkedAt": "2026-12-30T07:57:10Z",
+        "message": "Imported and mirrored after IPA validation"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "mirror-release",
+        "originURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18214684134/zip",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS"
+      },
+      "githubURL": "https://github.com/AdriFOG/Bloombox-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-256fd28554d43432e3815da1c5ad02b5",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS",
+        "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
+      }
+    },
+    {
       "appType": "Daily Update",
       "automation": {
         "configId": "project-9d633d30a4acb603158f8961e0dbdae8",
