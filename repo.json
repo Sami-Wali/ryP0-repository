@@ -10664,9 +10664,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-636e230c817980083e7fe0b07e93fb05",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-636e230c817980083e7fe0b07e93fb05",
         "sourceURL": "https://github.com/optimalabsistem/NusaNX",
         "workflowPath": ".github/workflows/update-app-project-636e230c817980083e7fe0b07e93fb05.yml"
       },
@@ -10686,37 +10686,37 @@
       "developerName": "optimalabsistem",
       "githubProjectCard": true,
       "githubURL": "https://github.com/optimalabsistem/NusaNX",
-      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-feded6fb2265.png",
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.nusanx.studio-b35b63163429.png",
       "importSource": {
-        "deliveryMode": "direct-source",
-        "historyLimit": 0,
         "method": "github",
-        "originURL": "https://github.com/optimalabsistem/NusaNX/releases/download/v0.1.1-beta/NusaNX.0.1.1.Beta.ipa",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
         "sourceURL": "https://github.com/optimalabsistem/NusaNX"
       },
       "localizedDescription": "",
       "name": "NusaNX",
       "status": {
-        "checkedAt": "2026-12-30T03:19:39Z",
+        "state": "healthy",
         "checkedDownloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
-        "message": "Download is available",
-        "state": "healthy"
+        "checkedAt": "2026-12-30T07:45:47Z",
+        "message": "Imported from verified upstream source"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "57",
+          "version": "0.5.1",
           "date": "2026-12-24T04:26:11Z",
           "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
-          "ipaBundleIdentifier": "com.nusanx.studio",
+          "size": 13815977,
+          "buildVersion": "57",
           "releaseChannel": "release",
           "sha256": "b35b631634297ad292f1e739efc9bdd255e18d4fce597aa6699adbd29dfbdcec",
-          "size": 13815977,
           "sourceAppName": "NusaNX",
           "sourceAssetName": "NusaNX.0.5.1.ipa",
-          "upstreamAssetURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa",
-          "version": "NusaNX-0.5.1"
+          "ipaBundleIdentifier": "com.nusanx.studio",
+          "upstreamAssetURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.5.1/NusaNX.0.5.1.ipa"
         },
         {
           "buildVersion": "50",
