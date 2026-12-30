@@ -6320,13 +6320,39 @@
       "name": "Facet",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-30T15:56:55Z",
-        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet-0.4.6.ipa",
+        "checkedAt": "2026-12-30T16:01:47Z",
+        "checkedDownloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.tipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.4.6",
+          "date": "2026-12-30T15:58:10Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.tipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.tipa",
+          "size": 4448767,
+          "sha256": "89d34a896f927d44f93db6ba11986ef1bbcfd0968ae265cfdb78a09b302fc1ca",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.6.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "Facet"
+        },
+        {
+          "version": "v0.4.6",
+          "date": "2026-12-30T15:58:09Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
+          "size": 4236973,
+          "sha256": "1ba5d620d965d7ff76e43579a6d55e7e3e048e2ef6da74b11d9ab7c301efe798",
+          "ipaBundleIdentifier": "com.huami.facet",
+          "sourceAssetName": "Facet_0.4.6.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "7",
+          "sourceAppName": "Facet"
+        },
         {
           "version": "v0.4.6",
           "date": "2026-12-30T15:56:31Z",
@@ -6336,32 +6362,6 @@
           "sha256": "1ba5d620d965d7ff76e43579a6d55e7e3e048e2ef6da74b11d9ab7c301efe798",
           "ipaBundleIdentifier": "com.huami.facet",
           "sourceAssetName": "Facet-0.4.6.ipa",
-          "releaseChannel": "release",
-          "buildVersion": "7",
-          "sourceAppName": "Facet"
-        },
-        {
-          "version": "v0.4.6",
-          "date": "2026-12-30T15:52:23Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.ipa",
-          "size": 4237168,
-          "sha256": "9e3d02c5929a5c835d3ff30e986da050e64b260fa20387cebc155c536cbb3621",
-          "ipaBundleIdentifier": "com.huami.facet",
-          "sourceAssetName": "Facet_0.4.6.ipa",
-          "releaseChannel": "release",
-          "buildVersion": "7",
-          "sourceAppName": "Facet"
-        },
-        {
-          "version": "v0.4.6",
-          "date": "2026-12-30T15:52:16Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.tipa",
-          "upstreamAssetURL": "https://github.com/huami1314/Facet/releases/download/v0.4.6/Facet_0.4.6.tipa",
-          "size": 4448868,
-          "sha256": "3ce3c94810fc7fa71ebb8774a280f3ae4e27071359b39331508648692c020c29",
-          "ipaBundleIdentifier": "com.huami.facet",
-          "sourceAssetName": "Facet_0.4.6.tipa",
           "releaseChannel": "release",
           "buildVersion": "7",
           "sourceAppName": "Facet"
