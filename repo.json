@@ -68575,9 +68575,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-nuvio-media-579c450d",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/NuvioMedia/NuvioMobile/actions/runs/51966722157",
+        "configId": "com-nuvio-media-579c450d",
+        "sourceURL": "https://github.com/NuvioMedia/NuvioMobile/actions/runs/52927700859",
         "workflowPath": ".github/workflows/update-app-com-nuvio-media-579c450d.yml"
       },
       "backup": {
@@ -68603,13 +68603,25 @@
       "name": "Nuvio",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.13/nuvio-1.1.0-beta.13-full-release.ipa",
-        "checkedAt": "2026-12-31T09:25:14Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-e0fe0adc41050bce3c66bd90e6e314f49c80a2ca-b35154a1a771.ipa",
+        "checkedAt": "2026-12-31T10:37:22Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "e0fe0adc41050bce3c66bd90e6e314f49c80a2ca",
+          "date": "2026-12-31T08:00:24Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-nuvio-media-579c450d-e0fe0adc41050bce3c66bd90e6e314f49c80a2ca-b35154a1a771.ipa",
+          "size": 93876117,
+          "sha256": "b35154a1a771198f44cd2078173dabfb9595f086626e07dc25ea738958344e5f",
+          "upstreamAssetURL": "https://api.github.com/repos/NuvioMedia/NuvioMobile/actions/artifacts/18321375908/zip",
+          "sourceAssetName": "nuvio-1.1.0-full-release.ipa",
+          "ipaBundleIdentifier": "com.nuvio.media",
+          "releaseChannel": "actions",
+          "buildVersion": "172"
+        },
         {
           "buildVersion": "171",
           "date": "2026-12-29T07:20:15Z",
