@@ -56171,12 +56171,24 @@
       "name": "LiveContainer",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-d4f5309c64c94e4ea74bfcf1f0032d33-527ea7ec64b4a2ac9de4016cc7d20969a32e81f1-548a4124be66.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-31T17:42:12Z",
+        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-31T17:40:21Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3110633,
+          "sha256": "1bb857c8e4719938df3df57f9222746b0fc9557487c828cc841037bd6e0877d4",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.19"
+        },
         {
           "buildVersion": "3.8.18",
           "date": "2026-12-29T06:35:02Z",
@@ -56188,18 +56200,6 @@
           "sourceAssetName": "LiveContainer.ipa",
           "upstreamAssetURL": "https://api.github.com/repos/LiveContainer/LiveContainer/actions/artifacts/18120673118/zip",
           "version": "527ea7ec64b4a2ac9de4016cc7d20969a32e81f1"
-        },
-        {
-          "buildVersion": "3.8.18",
-          "date": "2026-12-27T13:27:15Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "releaseChannel": "nightly",
-          "sha256": "570c765bc127c096f83a90967de38eb066e29d158404fc2b4572d51c01726e85",
-          "size": 3088770,
-          "sourceAssetName": "LiveContainer.ipa",
-          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "version": "nightly"
         },
         {
           "buildVersion": "3.8.14",
