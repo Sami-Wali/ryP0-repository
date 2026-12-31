@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "nestvane",
+      "catalogID": "project-85fda824d6f8cc611accc04fcb7e8f7f",
+      "bundleIdentifier": "com.atomsprout.nestvane",
+      "developerName": "atomsprout",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "2.8.8",
+          "date": "2026-12-22T16:30:36Z",
+          "downloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa",
+          "size": 1487797084,
+          "buildVersion": "62",
+          "releaseChannel": "release",
+          "sha256": "8dde9e7a48c4a736602369e479af1f0873940c45bf2e556a70ec1502ad5b17d5",
+          "sourceAppName": "Nestvane",
+          "sourceAssetName": "Nestvane-2.8.8.ipa",
+          "ipaBundleIdentifier": "com.atomsprout.nestvane",
+          "upstreamAssetURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.atomsprout.nestvane-8dde9e7a48c4.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa",
+        "checkedAt": "2026-12-31T16:05:41Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/atomsprout/nestvane/releases/download/v2.8.8/Nestvane-2.8.8.ipa",
+        "sourceURL": "https://github.com/atomsprout/nestvane"
+      },
+      "githubURL": "https://github.com/atomsprout/nestvane",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-85fda824d6f8cc611accc04fcb7e8f7f",
+        "sourceURL": "https://github.com/atomsprout/nestvane",
+        "workflowPath": ".github/workflows/update-app-project-85fda824d6f8cc611accc04fcb7e8f7f.yml"
+      }
+    },
+    {
       "appType": "Daily Update",
       "automation": {
         "configId": "project-b238783a904a4f18a0a90b1144afe71b",
