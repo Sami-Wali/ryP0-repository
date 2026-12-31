@@ -130,13 +130,26 @@
       "name": "jinsb",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/1.0.14/jinsb.ipa",
-        "checkedAt": "2026-12-31T03:24:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-31T03:51:55Z",
+        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: 34306/jinsb.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.0",
+          "date": "2026-12-31T03:48:21Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/2.0/jinsb.ipa",
+          "size": 3742502,
+          "sha256": "e7025eb7e0104cc9da1f2d173c39743c279ac0d4f61834a9a34c7053fdbad624",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
         {
           "version": "1.0.14",
           "date": "2026-12-31T03:10:45Z",
