@@ -60374,7 +60374,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52962986054",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52964876391",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -60401,13 +60401,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-f4983058f2d64d45eb07ec388dab75f16c26f248-2a9d4d0112b7.ipa",
-        "checkedAt": "2026-12-31T12:32:40Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
+        "checkedAt": "2026-12-31T12:47:59Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5e9db705a2b01950a4f22d8d8ae21c83bc64eb18",
+          "date": "2026-12-31T12:30:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
+          "size": 31498904,
+          "sha256": "9cfdfbcda26fe5a31f229b286757725cb3292e82226167338a8301cc36331975",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/18330113614/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20502"
+        },
         {
           "version": "f4983058f2d64d45eb07ec388dab75f16c26f248",
           "date": "2026-12-31T12:16:30Z",
