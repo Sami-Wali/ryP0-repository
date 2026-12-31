@@ -29629,6 +29629,7 @@
       },
       "bundleIdentifier": "com.leonardobaptiste.laracustom",
       "bundleIdentifiers": [
+        "app.eagle.personalization",
         "com.leonardobaptiste.laracustom"
       ],
       "catalogID": "project-8b19cf9e7c8ed135b47aadd35f6d0296",
@@ -29648,13 +29649,26 @@
       "name": "Eagle",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
-        "checkedAt": "2026-12-31T03:24:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-31T07:42:12Z",
+        "checkedDownloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: leonardob8777-bit/Eagle.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.0",
+          "date": "2026-12-31T07:33:33Z",
+          "downloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+          "upstreamAssetURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v2.0/Eagle-2.0-200.ipa",
+          "size": 22730376,
+          "sha256": "918691c17982df470892287432a89a9a6faed5427149d9c06da2a8d8f90005e5",
+          "ipaBundleIdentifier": "app.eagle.personalization",
+          "sourceAssetName": "Eagle-2.0-200.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "200",
+          "sourceAppName": "Eagle"
+        },
         {
           "buildVersion": "102",
           "date": "2026-11-02T04:15:54Z",
