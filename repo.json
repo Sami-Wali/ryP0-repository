@@ -60199,7 +60199,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52904078810",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52925741840",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -60226,13 +60226,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-07920864ce87aee3f60b664c7c83d6c0437cc3d9-4e6f7efea8f6.ipa",
-        "checkedAt": "2026-12-31T05:14:28Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
+        "checkedAt": "2026-12-31T08:01:18Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "57a0844122e8eb0d85bf8ea1544e8898e83fd88f",
+          "date": "2026-12-31T07:44:49Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
+          "size": 31524573,
+          "sha256": "8567b043f71c41dd002b968031009f177a345921bfeb94a84b956acbb8f7ce26",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/18314047281/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20502"
+        },
         {
           "version": "07920864ce87aee3f60b664c7c83d6c0437cc3d9",
           "date": "2026-12-31T04:49:48Z",
