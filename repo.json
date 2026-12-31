@@ -1662,13 +1662,26 @@
       "name": "Cyanide-terminus",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-31T18:42:13Z",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag.ipa",
+        "checkedAt": "2026-12-31T18:47:17Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "beta-10-dynamic-diag",
+          "date": "2026-12-31T18:46:34Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "size": 8402102,
+          "sha256": "71edca467f4fa3b3c3bf571f28649524b0a9d4d9ff3d864c34224596e00a3539",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000012",
+          "sourceAppName": "Cyanide Terminus"
+        },
         {
           "version": "beta-10-dynamic-diag",
           "date": "2026-12-31T18:39:04Z",
