@@ -60374,7 +60374,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52964876391",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52970995142",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -60401,13 +60401,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5e9db705a2b01950a4f22d8d8ae21c83bc64eb18-9cfdfbcda26f.ipa",
-        "checkedAt": "2026-12-31T12:47:59Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5ad81a9c21d60e3ad7034fdb866d303944b446c8-24c002bf8cdd.ipa",
+        "checkedAt": "2026-12-31T13:27:49Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5ad81a9c21d60e3ad7034fdb866d303944b446c8",
+          "date": "2026-12-31T13:13:24Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5ad81a9c21d60e3ad7034fdb866d303944b446c8-24c002bf8cdd.ipa",
+          "size": 31499021,
+          "sha256": "24c002bf8cdd6def027754d7c5640396768a45c8cc864636897dbb77b78f5c68",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/18333235675/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20502"
+        },
         {
           "version": "5e9db705a2b01950a4f22d8d8ae21c83bc64eb18",
           "date": "2026-12-31T12:30:03Z",
