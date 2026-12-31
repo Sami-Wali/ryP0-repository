@@ -60348,7 +60348,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52925741840",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52957045828",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -60375,13 +60375,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-57a0844122e8eb0d85bf8ea1544e8898e83fd88f-8567b043f71c.ipa",
-        "checkedAt": "2026-12-31T09:25:14Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-3668051b9f7f198af6ff7215dba6de296fbfc4d8-0fc10b0426a9.ipa",
+        "checkedAt": "2026-12-31T11:45:54Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3668051b9f7f198af6ff7215dba6de296fbfc4d8",
+          "date": "2026-12-31T11:32:57Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-3668051b9f7f198af6ff7215dba6de296fbfc4d8-0fc10b0426a9.ipa",
+          "size": 31512725,
+          "sha256": "0fc10b0426a9530826261335d3f142ecb46b0ec6c9cd2c9b282f1f59ab96387c",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/18327036576/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20502"
+        },
         {
           "version": "57a0844122e8eb0d85bf8ea1544e8898e83fd88f",
           "date": "2026-12-31T07:44:49Z",
