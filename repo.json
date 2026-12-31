@@ -55753,23 +55753,23 @@
       "name": "LiveContainer+SideStore",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-31T17:42:46Z",
         "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "3.8.18",
-          "date": "2026-12-29T07:48:04Z",
+          "version": "nightly",
+          "date": "2026-12-31T17:40:17Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "releaseChannel": "nightly",
-          "sha256": "d36b22d70ec59edc7cfc7a7f96be3d831a8ee28afd139499a55d4196184f7c11",
-          "size": 22123736,
-          "sourceAssetName": "LiveContainer+SideStore.ipa",
           "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "version": "nightly"
+          "size": 22145596,
+          "sha256": "0e41afda940cef2298cddf92737761704a30a06cb1b44184bc6aa3080ddb9632",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer+SideStore.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.19"
         },
         {
           "buildVersion": "3.8.18",
