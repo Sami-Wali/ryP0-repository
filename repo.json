@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "blurt.blog",
+      "catalogID": "app-17b57242cc13441b97479f617a6d0b63",
+      "bundleIdentifier": "blog.blurt.blurt",
+      "developerName": "sagarkothari88",
+      "localizedDescription": "The build which was also submitted to the Apple for AppStore review",
+      "subtitle": "The build which was also submitted to the Apple for AppStore review",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2023-01-01",
+          "downloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7(36)/Runner.ipa",
+          "size": 89872503,
+          "buildVersion": "36",
+          "localizedDescription": "https://blurt.blog/blurt/@sagarkothari88/h350a80ssgii-ct0j-9x",
+          "sha256": "97ee75f537147d2acbedce1c1ce9512fcc60e09fb07aeb83402c16f432bb1612",
+          "ipaBundleIdentifier": "blog.blurt.blurt"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/blog.blurt.blurt-97ee75f53714.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7(36)/Runner.ipa",
+        "checkedAt": "2027-01-01T21:04:28Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/sag333ar/blurt-releases/releases/download/1.0.7(36)/Runner.ipa",
+        "selector": "entry-6d4e3464e9ce9eec99ee9edbf8e095d6f5bcad1c82fa72e76b03aa7d2439270b",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-17b57242cc13441b97479f617a6d0b63",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-17b57242cc13441b97479f617a6d0b63.yml"
+      }
+    },
+    {
       "name": "RetroArch",
       "catalogID": "app-006e17d6889649d486419680f30bf97c",
       "bundleIdentifier": "com.libretro.RetroArchiOS11",
