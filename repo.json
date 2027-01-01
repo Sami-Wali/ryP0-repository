@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Rewound",
+      "catalogID": "app-ef8f0286bbc44cfab1ccb74158b5ec0f",
+      "bundleIdentifier": "com.louisanslow.record",
+      "developerName": "Louis Anslow",
+      "localizedDescription": "Rewound uses your Apple Music library and displays it in the nostalgic style of an old spin-wheel iPod.",
+      "subtitle": "Rewound uses your Apple Music library and displays it in the nostalgic style of an old spin-wheel iPod.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2019.7",
+          "date": "2019-12-09",
+          "downloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+          "size": 5589504,
+          "buildVersion": "49",
+          "localizedDescription": "Small fixes.",
+          "sha256": "6fe3f0e30e23e1a0a3f224245dfdb1f804de7bedf46496110b797eb271282721",
+          "ipaBundleIdentifier": "com.louisanslow.record"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.louisanslow.record-6fe3f0e30e23.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+        "checkedAt": "2027-01-01T20:45:44Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/QuarkSources/quarksources.github.io/releases/download/v1.0/Rewound.ipa",
+        "selector": "entry-3a27d81caaa9884ad07de4b4080ce2dc22183ee57cfe8ba33be2adeb918e4314",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-ef8f0286bbc44cfab1ccb74158b5ec0f",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-ef8f0286bbc44cfab1ccb74158b5ec0f.yml"
+      }
+    },
+    {
       "name": "XPatcher",
       "catalogID": "app-778d46a3a28a4848b55324588bbeed62",
       "bundleIdentifier": "com.wh0ba.xpatcher",
