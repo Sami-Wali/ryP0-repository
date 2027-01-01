@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "ActiveGS iOS",
+      "catalogID": "app-64b63dd7cb5d4ccf957eb0c32d52dcd6",
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "developerName": "yoshisuga & Olivier Goguel",
+      "localizedDescription": "An emulator for all things Apple.",
+      "subtitle": "An emulator for all things Apple.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2021.9",
+          "date": "2021-09-23T09:28:59Z",
+          "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+          "size": 16593403,
+          "buildVersion": "1",
+          "localizedDescription": "# 2021.9 This is a fork of Olivier Goguel's ActiveGS emulator for iOS. I've been tinkering it over the years and added some experimental features such as: - Support for iOS 15 - Remap keyboard to supported wireless controller buttons (mFi/PS4/PS5/XBox One) - Custom split keyboard usable in landscape mode (written in Swift) ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 22 43 15](https://user-images.githubusercontent.com/564774/134484167-3c17c2a7-1d6a-467c-ac82-d7bfae7f281b.png) - A memory debugger/rudimentary memory-editing cheat engine (also written in Swift). Accessible via the \"D\" button in the right pane custom keyboard. Browse the memory map and change memory values. Not sure how the bank switching works and how it's mapped to memory but you get some representation of memory. ![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 23 25 55](https://user-images.githubusercontent.com/564774/134484125-b984318a-b089-4484-b306-b976521963c3.png)",
+          "sha256": "4ce99019167c13e1fdce6005243002591586366852ddf793fa6a6521885a4910",
+          "ipaBundleIdentifier": "com.yoshisuga.activeGS"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.yoshisuga.activeGS-4ce99019167c.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+        "checkedAt": "2027-01-01T21:06:50Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+        "selector": "entry-80aff1128314c050977f4bf60308b07cd914ce66fe998cb5e9c7e888d3382e4e",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-64b63dd7cb5d4ccf957eb0c32d52dcd6",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-64b63dd7cb5d4ccf957eb0c32d52dcd6.yml"
+      }
+    },
+    {
       "name": "StikNES",
       "catalogID": "app-6e3efe250daf43dc9225523fbcb4f960",
       "bundleIdentifier": "com.stik.StikNES",
