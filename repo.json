@@ -720,7 +720,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-256fd28554d43432e3815da1c5ad02b5",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53073708759",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53085492591",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -744,13 +744,27 @@
       "name": "Bloombox-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-1d9afdc2c28ab69000023c11543344c919c5f8d8-221e52db9401.ipa",
-        "checkedAt": "2027-01-01T04:38:36Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-05d565f0aacc561e645b91b7dfea7296a3b517b9-3c3cffae5544.ipa",
+        "checkedAt": "2027-01-01T05:33:47Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "05d565f0aacc561e645b91b7dfea7296a3b517b9",
+          "date": "2027-01-01T03:59:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-05d565f0aacc561e645b91b7dfea7296a3b517b9-3c3cffae5544.ipa",
+          "size": 76140277,
+          "sha256": "3c3cffae5544220e207338afbe245aad2283a2236825144a040dabb9fd219a66",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18381353023/zip",
+          "sourceAssetName": "BloomBox-Signers.ipa",
+          "sourceArchiveEntry": "BloomBox-Signers.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "53004"
+        },
         {
           "version": "1d9afdc2c28ab69000023c11543344c919c5f8d8",
           "date": "2027-01-01T02:08:15Z",
