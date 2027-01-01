@@ -41565,25 +41565,25 @@
       "name": "GetMoreRam",
       "status": {
         "state": "healthy",
+        "checkedAt": "2027-01-01T07:07:21Z",
         "checkedDownloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-        "checkedAt": "2027-01-01T04:38:36Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
-          "buildVersion": "1",
-          "date": "2026-11-27T16:35:49Z",
+          "version": "nightly",
+          "date": "2027-01-01T07:03:11Z",
           "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-          "ipaBundleIdentifier": "com.aigch.nmsl",
-          "releaseChannel": "nightly",
-          "sha256": "69e0c9f2f302be9555c9f30a0c4cd1d367bf930d6743f3b138e6d6723192b903",
-          "size": 2449921,
-          "sourceAppName": "Get More Ram",
-          "sourceAssetName": "GetMoreRam.ipa",
           "upstreamAssetURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-          "version": "nightly"
+          "size": 2483990,
+          "sha256": "6f8182a1038d4259b7ac151687909b9179b8ca0d484a0596f3aad494a21a4fd0",
+          "ipaBundleIdentifier": "com.aigch.nmsl",
+          "sourceAssetName": "GetMoreRam.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1",
+          "sourceAppName": "Get More Ram"
         },
         {
           "buildVersion": "1",
