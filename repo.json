@@ -53923,13 +53923,25 @@
       "name": "Mori",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.0/Mori-v4.10.0-iOS-Unsigned.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T02:25:59Z",
+        "checkedDownloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: coflyn/Mori.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v4.10.1",
+          "date": "2027-01-01T02:23:28Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/coflyn/Mori/releases/download/v4.10.1/Mori-v4.10.1-iOS-Unsigned.ipa",
+          "size": 2342454,
+          "sha256": "b44b9a0faf85136a8c10b2c0e506a0f56253f8e3242ce6e4d8727f7a46ed7a15",
+          "ipaBundleIdentifier": "com.mori.downloader",
+          "sourceAssetName": "Mori-v4.10.1-iOS-Unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "30"
+        },
         {
           "buildVersion": "29",
           "date": "2026-12-24T01:37:13Z",
