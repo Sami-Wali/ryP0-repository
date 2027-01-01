@@ -6184,13 +6184,26 @@
       "name": "GoldenNugget-mobile",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.2/GoldenNuggetMobile.ipa",
-        "checkedAt": "2027-01-01T10:39:44Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T13:06:43Z",
+        "checkedDownloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: GoldensHQ/GoldenNugget-mobile.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "10.3",
+          "date": "2027-01-01T13:03:25Z",
+          "downloadURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
+          "upstreamAssetURL": "https://github.com/GoldensHQ/GoldenNugget-mobile/releases/download/10.3/GoldenNuggetMobile.ipa",
+          "size": 10788516,
+          "sha256": "2ed389cf90b09bb743e9fbd330a6ad1411e905969f05ecb0f0acbf2a8d742d6f",
+          "ipaBundleIdentifier": "com.goldenshq.goldennuggetmobile",
+          "sourceAssetName": "GoldenNuggetMobile.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "17",
+          "sourceAppName": "GoldenNugget"
+        },
         {
           "buildVersion": "15",
           "date": "2026-12-28T23:24:59Z",
