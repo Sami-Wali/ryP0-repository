@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Ready",
+      "catalogID": "app-87aefeddb50f4072bdb994d3b8381ef7",
+      "bundleIdentifier": "at.spiderlab.c64",
+      "developerName": "T-Pau",
+      "localizedDescription": "Ready is an open source emulator for the following 8 bit home computers: * Commodore 64 * Commodore VIC-20 * Commodore 16, Plus/4 * Sinclair ZX Spectrum (16k, 48k, Spectrum+, 128k, +2) With preliminary support for these computers: * Atari 600XL, 800XL * Commodore 128 * Commander X16 It is based on atari800, fuse, Vice, and x16-emulator, which provide accurate emulation of many hardware variants and peripherals. Ready requires at least iPadOS 13.5. Ready aims to approximate the feeling of using actual hardware. Rather than configuring abstract settings, you select hardware components. The software keyboard is a facsimile of the original, reflecting the different existing styles. Even the noise of the disk drive is emulated. The Library section offers a way to organize a large collection of games, demos and programs. The emulated hardware can be customized for each entry. The Inbox provides a place to quickly try new programs. You can easily move the ones you want to keep to the library. Tools mode allows attaching a cartridge like Action Replay or Final Cartridge and a collection of disks with your favorite tools, to help you dig into the programs, like back in the day.",
+      "subtitle": "Ready is an open source emulator for the following 8 bit home computers: * Commodore 64 * Commodore VIC-20 * Commodore 16, Plus/4 * Sinclair ZX Spectrum (16k, 48k, Spectrum+, 128k, +2) With preliminary support for these computers: * Atari 600XL, 800XL * Commodore 128 * Commander X16 It is based on atari800, fuse, Vice, and x16-emulator, which provide accurate emulation of many hardware variants and peripherals. Ready requires at least iPadOS 13.5. Ready aims to approximate the feeling of using actual hardware. Rather than configuring abstract settings, you select hardware components. The software keyboard is a facsimile of the original, reflecting the different existing styles. Even the noise of the disk drive is emulated. The Library section offers a way to organize a large collection of games, demos and programs. The emulated hardware can be customized for each entry. The Inbox provides a place to quickly try new programs. You can easily move the ones you want to keep to the library. Tools mode allows attaching a cartridge like Action Replay or Final Cartridge and a collection of disks with your favorite tools, to help you dig into the programs, like back in the day.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.6",
+          "date": "2020-07-08T15:55:00Z",
+          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+          "size": 63972294,
+          "buildVersion": "1",
+          "localizedDescription": "# Release 1.6 - Rename to Ready. - Add Commodore 16 and Plus/4 emulation. - Add ZX Spectrum emulation. Supported models are 16k, 48k, Specturm+, 128k, +2. - Add new app icons, one for each supported computer.",
+          "sha256": "379a0006350f996aa3e9b26be09bd1140553071d9301192e00f86666844e1a9b",
+          "ipaBundleIdentifier": "at.spiderlab.c64"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/at.spiderlab.c64-379a0006350f.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+        "checkedAt": "2027-01-01T21:13:49Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6/Ready-1.6.ipa",
+        "selector": "entry-ec494e6babaf078ee0b37b9af2113ac5e5d5c3e05110f4e96eb80c3447cdd70b",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-87aefeddb50f4072bdb994d3b8381ef7",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-87aefeddb50f4072bdb994d3b8381ef7.yml"
+      }
+    },
+    {
       "name": "ScummVM",
       "catalogID": "app-d6b6b7ccfd824fa2b9ec8a83bbc02602",
       "bundleIdentifier": "org.scummvm.scummvm",
