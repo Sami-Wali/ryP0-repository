@@ -20318,13 +20318,39 @@
       "name": "Apollo Reborn GLASS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
-        "checkedAt": "2027-01-01T04:38:36Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T05:44:43Z",
+        "checkedDownloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "Please let us choose the GLASS version of Apollo reborn when an update drops. Kind regards",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.15.11_4.3.1",
+          "date": "2027-01-01T05:39:28Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+          "upstreamAssetURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+          "size": 132359967,
+          "sha256": "8ff6d052fc0a7f03d4683ff907833519926d45d1856b20511a62cf7e0fa3155f",
+          "ipaBundleIdentifier": "com.christianselig.Apollo",
+          "sourceAssetName": "Apollo-Reborn-4.3.1-NOEXTENSIONS.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "308",
+          "sourceAppName": "Apollo"
+        },
+        {
+          "version": "v1.15.11_4.3.1",
+          "date": "2027-01-01T05:39:28Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "upstreamAssetURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "size": 142642683,
+          "sha256": "51f87ce6e00041780da70eb4efb17882de81a9b62f444ececf4f98a9ab41cb7f",
+          "ipaBundleIdentifier": "com.christianselig.Apollo",
+          "sourceAssetName": "Apollo-Reborn-4.3.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "308",
+          "sourceAppName": "Apollo"
+        },
         {
           "buildVersion": "307",
           "date": "2026-12-24T20:23:04Z",
