@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "unc0ver",
+      "catalogID": "app-98bf92e855024eab948de1db2b1d403f",
+      "bundleIdentifier": "science.xnu.undecimus",
+      "developerName": "Pwn20wnd",
+      "localizedDescription": "unc0ver is an advanced jailbreaking tool for iOS devices. Jailbreaking with unc0ver unlocks the true power of your iDevice. Customize the appearance of your device, gain full control over how your device operates, obtain access to hidden features of iOS, and more. Compatibility: * unc0ver supports iOS 11.0 through to iOS 14.3 (Excluding 13.5.1 and 13.3.1) Stability: * Utilizing the latest stable APT and Mobile Substrate, stability is guaranteed. Security: * Utilizing native system sandbox exceptions, security remains intact while enabling access to jailbreak files.",
+      "subtitle": "unc0ver is an advanced jailbreaking tool for iOS devices. Jailbreaking with unc0ver unlocks the true power of your iDevice. Customize the appearance of your device, gain full control over how your device operates, obtain access to hidden features of iOS, and more. Compatibility: * unc0ver supports iOS 11.0 through to iOS 14.3 (Excluding 13.5.1 and 13.3.1) Stability: * Utilizing the latest stable APT and Mobile Substrate, stability is guaranteed. Security: * Utilizing native system sandbox exceptions, security remains intact while enabling access to jailbreak files.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "8.0.2",
+          "date": "2021-12-29T21:35:42Z",
+          "downloadURL": "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa",
+          "size": 54489484,
+          "buildVersion": "1",
+          "localizedDescription": "# v8.0.2 Release - Add exploit guidance to improve reliability on A12-A13 iPhones running iOS 14.6-14.8 - Fix exploit reliability on iPhone XS devices running iOS 14.6-14.8",
+          "sha256": "d385c2be158c3106266b0b7795647fe2f873905bca94874b57ef35cce6cf50f6",
+          "ipaBundleIdentifier": "science.xnu.undecimus"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/science.xnu.undecimus-d385c2be158c.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa",
+        "checkedAt": "2027-01-01T21:37:07Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://unc0ver.dev/downloads/8.0.2/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061/unc0ver_Release_8.0.2.ipa",
+        "selector": "entry-c7a9b539c8c7d7150f39226770cca07939967421a204c7098164da4fba10d95b",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-98bf92e855024eab948de1db2b1d403f",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-98bf92e855024eab948de1db2b1d403f.yml"
+      }
+    },
+    {
       "name": "iTorrent",
       "catalogID": "app-c3e1c38e0a72430a8b53c23b330079ea",
       "bundleIdentifier": "com.xitrix.iTorrent2",
