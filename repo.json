@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "StikNES",
+      "catalogID": "app-6e3efe250daf43dc9225523fbcb4f960",
+      "bundleIdentifier": "com.stik.StikNES",
+      "developerName": "StikNES Team",
+      "localizedDescription": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.",
+      "subtitle": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "5.2",
+          "date": "2025-02-22T21:37:29-05:00",
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "size": 7141231,
+          "buildVersion": "1",
+          "localizedDescription": "StikNES Comes to Sidestore!",
+          "sha256": "8e5dd12d74fdae624bad0b9ee26c0ee246bb28d138756f636193f792c923755c",
+          "ipaBundleIdentifier": "com.stik.StikNES"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.stik.StikNES-8e5dd12d74fd.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+        "checkedAt": "2027-01-01T21:05:33Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+        "selector": "entry-7f6bdfadb0473c495812b91e46a270380d5144d311259bc83ea70f60e320761e",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-6e3efe250daf43dc9225523fbcb4f960",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-6e3efe250daf43dc9225523fbcb4f960.yml"
+      }
+    },
+    {
       "name": "blurt.blog",
       "catalogID": "app-17b57242cc13441b97479f617a6d0b63",
       "bundleIdentifier": "blog.blurt.blurt",
