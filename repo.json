@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Appwright",
+      "catalogID": "app-ebde5407c31f4ccc873606f4f6c7e61e",
+      "bundleIdentifier": "studio.blackpaw.appwright",
+      "developerName": "Blackpaw Studio",
+      "localizedDescription": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright",
+      "subtitle": "Appwright builds SwiftUI apps on your iPhone. Write Swift in the editor, compile it on the device with the real Swift compiler, and run the result as its own app. An optional AI agent can write, build and fix the code for you; it uses your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter or a server you run), and the key stays in the Keychain. On first run Appwright downloads Apple's iOS SDK from Apple with your Apple ID (about 309 MB), and apps you build are signed with a certificate you import from SideStore, AltStore or a .p12 file. Open source under AGPL-3.0: https://github.com/blackpaw-studio/appwright",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-21T01:59:42Z",
+          "downloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+          "size": 63934941,
+          "buildVersion": "59",
+          "localizedDescription": "Every public iOS framework in the SDK index can now be imported, including AppIntents, StoreKit and Intents. Fixes CommonCrypto and CryptoKit imports.",
+          "sha256": "5e0e3c031d0b555b3b0aff19f51186a05a8dfbe61260c6252b45ba434ad6c954",
+          "ipaBundleIdentifier": "studio.blackpaw.appwright"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/studio.blackpaw.appwright-5e0e3c031d0b.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+        "checkedAt": "2027-01-01T20:41:23Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://apps.blackpaw.studio/ipa/Appwright-1.0-59.ipa",
+        "selector": "entry-98975290cde1de11f89ad1975ca0d0224689c9c2d63d6917d97072d777f1e7f4",
+        "sourceURL": "https://apps.blackpaw.studio/source.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-ebde5407c31f4ccc873606f4f6c7e61e",
+        "sourceURL": "https://apps.blackpaw.studio/source.json",
+        "workflowPath": ".github/workflows/update-app-app-ebde5407c31f4ccc873606f4f6c7e61e.yml"
+      }
+    },
+    {
       "name": "Prism",
       "catalogID": "app-e8b1abdf6edd4246b9a4c26b056a41fc",
       "bundleIdentifier": "app.prism.mobile",
