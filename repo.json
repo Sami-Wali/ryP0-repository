@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Prism",
+      "catalogID": "app-e8b1abdf6edd4246b9a4c26b056a41fc",
+      "bundleIdentifier": "app.prism.mobile",
+      "developerName": "FortoGraphy",
+      "localizedDescription": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.",
+      "subtitle": "Prism downloads files, videos, music and torrents and keeps going when the connection drops. • Share a link to Prism from any app and the download starts • Prism Browser finds the files and videos on a page • Prism Tube plays and downloads videos • Prism Send moves files between your phone, tablet and computer Free and open source, without ads and without collecting data. This is a beta: please tell us what doesn't work on your device. Keep the app extensions when AltStore or SideStore asks, sharing to Prism needs them.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+          "size": 44364018,
+          "buildVersion": "20261231.1130",
+          "localizedDescription": "The first public beta of Prism for phones. Share a link to Prism from any app, download files, videos and torrents, browse with Prism Browser and Prism Tube, and send files between your devices with Prism Send. Please tell us how it works on your device, good or bad: Settings, About Prism, Report a problem.",
+          "sha256": "bc9048150ce8a7e2b35d8420a02412d9c4d0e09d7aa7821f5ebc5927755b9a58",
+          "ipaBundleIdentifier": "app.prism.mobile"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.prism.mobile-bc9048150ce8.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+        "checkedAt": "2027-01-01T20:38:21Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/FortoGraphy/prism-download-manager/releases/download/mobile-v0.1.0-beta.1/Prism-0.1.0-beta.1.ipa",
+        "selector": "entry-a16e4bb1543ad442d7504694ecd3acff919033ff65ffd9fd03e4c9bb69a30af5",
+        "sourceURL": "https://prismdl.site/altstore.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-e8b1abdf6edd4246b9a4c26b056a41fc",
+        "sourceURL": "https://prismdl.site/altstore.json",
+        "workflowPath": ".github/workflows/update-app-app-e8b1abdf6edd4246b9a4c26b056a41fc.yml"
+      }
+    },
+    {
       "name": "F0nt",
       "catalogID": "project-92e257ca47ad6ce5d3e65e37f10b8301",
       "bundleIdentifier": "com.yangjiii.f0nt",
