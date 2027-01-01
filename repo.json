@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "iTorrent",
+      "catalogID": "app-c3e1c38e0a72430a8b53c23b330079ea",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "localizedDescription": "iTorrent is an ordinary torrent client for iOS with Files app support. What can this app do: • Download in the background • Sequential download (use VLC to watch films while loading) • Add torrent files from Share menu (Safari and other apps) • Add magnet links directly from Safari • Store files in Files app (iOS 11+) • File sharing directly from app • Download torrent by link • Download torrent by magnet • Send notification on torrent downloaded • FTP Server (unstable) • Select files to download or not • Change UI to dark theme Now supporting these localizations: • English • Russian • Turkish",
+      "subtitle": "iTorrent is an ordinary torrent client for iOS with Files app support. What can this app do: • Download in the background • Sequential download (use VLC to watch films while loading) • Add torrent files from Share menu (Safari and other apps) • Add magnet links directly from Safari • Store files in Files app (iOS 11+) • File sharing directly from app • Download torrent by link • Download torrent by magnet • Send notification on torrent downloaded • FTP Server (unstable) • Select files to download or not • Change UI to dark theme Now supporting these localizations: • English • Russian • Turkish",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.0.14",
+          "date": "2020-11-19",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
+          "size": 7027297,
+          "buildVersion": "1",
+          "localizedDescription": "What's new: Status filters in navigation bar",
+          "sha256": "5c15f5bb95ea26deb76032a583ee6145b50e1040a4ad2d1fd783d1911f559ac2",
+          "ipaBundleIdentifier": "com.xitrix.iTorrent2"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.xitrix.iTorrent2-5c15f5bb95ea.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
+        "checkedAt": "2027-01-01T21:31:13Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.0.14-1/iTorrent.ipa",
+        "selector": "entry-0b968cee4b4ed5c6ecc9965a81c32897658920d36e2f04bbd73205c23ceed535",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-c3e1c38e0a72430a8b53c23b330079ea",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-c3e1c38e0a72430a8b53c23b330079ea.yml"
+      }
+    },
+    {
       "name": "MAME4iOS",
       "catalogID": "app-6e61ab0b9bff4faca7751256b86f6490",
       "bundleIdentifier": "com.example.mame4ios",
