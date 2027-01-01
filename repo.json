@@ -2434,13 +2434,26 @@
       "name": "ePhone",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
-        "checkedAt": "2027-01-01T10:39:44Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T15:55:42Z",
+        "checkedDownloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "ePhone is a universal smartphone emulator for iOS, that can emulate mobile operating system. It let's you create virtual Phones, browse 16 selectable preset brands that has 1 tap download firmware. JIT is supported and recommended to make emulation faster.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.2.12-build.79",
+          "date": "2027-01-01T15:53:02Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
+          "upstreamAssetURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.12-build.79/ePhone-2.2.12-adhoc.ipa",
+          "size": 89264986,
+          "sha256": "b1258dee1ad7dd8a80f84f7648879d14f93dca762e50a76b56e7e91a448ca094",
+          "ipaBundleIdentifier": "com.ephone.app",
+          "sourceAssetName": "ePhone-2.2.12-adhoc.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "79",
+          "sourceAppName": "ePhone"
+        },
         {
           "version": "v2.2.11-build.78",
           "date": "2026-12-31T15:15:30Z",
