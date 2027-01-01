@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "OldOS",
+      "catalogID": "app-1194c8c7388643dc8dadfb034026e11e",
+      "bundleIdentifier": "com.zurac.OldOS",
+      "developerName": "zzanehip",
+      "localizedDescription": "OldOS is a testament to the days of yesteryear, showcasing what iOS once was ten years ago. The ethos of the app is to merge the technologies of today with a pixel-perfect recreation of the user experience of the past. The vast majority of apps in OldOS are fully functional — meaning they seamlessly integrate with the data on your phone to deliver a live, emulator-esque experience. What does this mean? Well, you can play your music in iPod, get directions in Maps, surf the web in Safari, view the current weather in Weather, and much more. By the same token, no shortcuts were taken in fully fleshing out the operating system. You can change your background, adjust settings, search apps, et cetera. There are a few apps still not ready for primetime but don't worry, they're coming soon. With OldOS, you no longer need to worry about securing a legacy iPhone to experience nostalgia — it's available on your daily driver. Part of the goal with OldOS is to enable anyone to understand how iOS works and demonstrate just how powerful SwiftUI truly is. For that reason, the entire app is open-sourced — enabling developers to learn about, modify, and add to the app. I thought building this over my last six or so months in high school and sharing it with the world would be a fun and productive endeavor. Special Features: * 🧑‍💻 Built almost entirely using SwiftUI. * 🎨 Designed to be as close to pixel-perfect as possible. * 📱 Fully functional, perhaps even usable as a second OS. * ❤️ A testament to the work of Apple employees of both the past and the present. * 🗺️ Fully open source for all to learn, modify, and build on.",
+      "subtitle": "OldOS is a testament to the days of yesteryear, showcasing what iOS once was ten years ago. The ethos of the app is to merge the technologies of today with a pixel-perfect recreation of the user experience of the past. The vast majority of apps in OldOS are fully functional — meaning they seamlessly integrate with the data on your phone to deliver a live, emulator-esque experience. What does this mean? Well, you can play your music in iPod, get directions in Maps, surf the web in Safari, view the current weather in Weather, and much more. By the same token, no shortcuts were taken in fully fleshing out the operating system. You can change your background, adjust settings, search apps, et cetera. There are a few apps still not ready for primetime but don't worry, they're coming soon. With OldOS, you no longer need to worry about securing a legacy iPhone to experience nostalgia — it's available on your daily driver. Part of the goal with OldOS is to enable anyone to understand how iOS works and demonstrate just how powerful SwiftUI truly is. For that reason, the entire app is open-sourced — enabling developers to learn about, modify, and add to the app. I thought building this over my last six or so months in high school and sharing it with the world would be a fun and productive endeavor. Special Features: * 🧑‍💻 Built almost entirely using SwiftUI. * 🎨 Designed to be as close to pixel-perfect as possible. * 📱 Fully functional, perhaps even usable as a second OS. * ❤️ A testament to the work of Apple employees of both the past and the present. * 🗺️ Fully open source for all to learn, modify, and build on.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2021-11-23T19:01:37Z",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+          "size": 88173533,
+          "buildVersion": "18",
+          "localizedDescription": "# IPA V1.0 Build 18 1.0 (18): - Mail is here! This is a full-blown email client, no ifs, ands, or buts - View mailboxes, read emails, move emails, manage inbox, and send emails - Fixes to YouTube backend - Other bug fixes",
+          "sha256": "60c65a79a5fda77cb6bb42280a379196ba0ed8be5d9c03dab1da8b76a97ddb18",
+          "ipaBundleIdentifier": "com.zurac.OldOS"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+        "checkedAt": "2027-01-01T21:56:20Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+        "selector": "entry-f2a31df4f5131d21e3ac0ced882f3ae3f6a451a516f471dc95cd4f4d51ca966e",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-1194c8c7388643dc8dadfb034026e11e",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-1194c8c7388643dc8dadfb034026e11e.yml"
+      }
+    },
+    {
       "name": "iDOS",
       "catalogID": "app-a186398a5410455db50085253839f674",
       "bundleIdentifier": "com.litchie.idosgames",
