@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Play!",
+      "catalogID": "app-505d945f1c4d4f98bb095f416ba9975d",
+      "bundleIdentifier": "com.virtualapplications.play",
+      "developerName": "Jean-Philip Desjardins",
+      "localizedDescription": "Play! is a portable PlayStation2 emulator. The focus of the project is on making PlayStation2 emulation easy and accessible. Just pop in your favorite game's disc and have fun! • No BIOS required. Play! is an high-level emulator. • Easy configuration. No custom settings to fix specific games. • Available on many platforms, making sure the experience is the same quality everywhere.",
+      "subtitle": "Play! is a portable PlayStation2 emulator. The focus of the project is on making PlayStation2 emulation easy and accessible. Just pop in your favorite game's disc and have fun! • No BIOS required. Play! is an high-level emulator. • Easy configuration. No custom settings to fix specific games. • Available on many platforms, making sure the experience is the same quality everywhere.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "0.58-8-g70a126e3",
+          "date": "2023-01-10",
+          "downloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+          "size": 13389192,
+          "buildVersion": "2023-01-10",
+          "localizedDescription": "Update submodules. [70a126e3]",
+          "sha256": "6194b764a2bc558793b486abd6896d2057ec280b37432f22770e3b7c6047340f",
+          "ipaBundleIdentifier": "com.virtualapplications.play"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.virtualapplications.play-6194b764a2bc.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+        "checkedAt": "2027-01-01T20:46:58Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://s3.us-east-2.amazonaws.com/playbuilds/70a126e3/Play.ipa",
+        "selector": "entry-572a34c355e122f18aa490fad5f185b6a565b0f7a39c409087f91eda44b3d76a",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-505d945f1c4d4f98bb095f416ba9975d",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-505d945f1c4d4f98bb095f416ba9975d.yml"
+      }
+    },
+    {
       "name": "Rewound",
       "catalogID": "app-ef8f0286bbc44cfab1ccb74158b5ec0f",
       "bundleIdentifier": "com.louisanslow.record",
