@@ -796,7 +796,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-256fd28554d43432e3815da1c5ad02b5",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53085492591",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53137519188",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -820,13 +820,27 @@
       "name": "Bloombox-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-05d565f0aacc561e645b91b7dfea7296a3b517b9-3c3cffae5544.ipa",
-        "checkedAt": "2027-01-01T10:39:44Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-029594418952636f59724b52293e1286ec5f68fb-99b201102e1e.ipa",
+        "checkedAt": "2027-01-01T13:37:28Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "029594418952636f59724b52293e1286ec5f68fb",
+          "date": "2027-01-01T12:19:48Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-029594418952636f59724b52293e1286ec5f68fb-99b201102e1e.ipa",
+          "size": 75413255,
+          "sha256": "99b201102e1e2a1440d428fb333051fc603a28ba26cf1f7d12072175c31ffbee",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18403976001/zip",
+          "sourceAssetName": "BloomBox-SideStore-unsigned.ipa",
+          "sourceArchiveEntry": "BloomBox-SideStore-unsigned.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "52000"
+        },
         {
           "version": "05d565f0aacc561e645b91b7dfea7296a3b517b9",
           "date": "2027-01-01T03:59:36Z",
