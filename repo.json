@@ -586,13 +586,27 @@
       "name": "hitode",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-6f34cf69083e.ipa",
-        "checkedAt": "2027-01-01T05:28:20Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
+        "checkedAt": "2027-01-01T05:30:03Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5aa83484d809903ede8628f221d7dbe456049704",
+          "date": "2027-01-01T04:53:23Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
+          "size": 64402739,
+          "sha256": "d1c68eb222b04aa893962ef62ca036f09dee77e01786a74649852797950b7132",
+          "upstreamAssetURL": "https://api.github.com/repos/hitode-project/hitode/actions/artifacts/18383028804/zip",
+          "sourceAssetName": "Hitode-0.3.6-ci.5aa8348-ios.ipa",
+          "sourceArchiveEntry": "Hitode-0.3.6-ci.5aa8348-ios.ipa",
+          "sourceAppName": "Hitode",
+          "ipaBundleIdentifier": "org.hitode.launcher",
+          "releaseChannel": "actions",
+          "buildVersion": "0.3.6"
+        },
         {
           "version": "5aa83484d809903ede8628f221d7dbe456049704",
           "date": "2027-01-01T04:53:23Z",
