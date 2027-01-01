@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "RetroArch",
+      "catalogID": "app-006e17d6889649d486419680f30bf97c",
+      "bundleIdentifier": "com.libretro.RetroArchiOS11",
+      "developerName": "libretro",
+      "localizedDescription": "RetroArch is a frontend for a plethora of emulators. Almost every Retro console can be run using one of RetroArch's downloadable cores. There are several ways to customize your experience by installing different themes, rearranging your touchscreen controls, and downloading game box art. RetroArch enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all. In addition to this, you will soon be able to run original game discs (CDs) from RetroArch. RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, machine translation, blind accessibility features, and more! Check out all of RetroArch's awesome features at our website: https://www.retroarch.com/",
+      "subtitle": "RetroArch is a frontend for a plethora of emulators. Almost every Retro console can be run using one of RetroArch's downloadable cores. There are several ways to customize your experience by installing different themes, rearranging your touchscreen controls, and downloading game box art. RetroArch enables you to run classic games on a wide range of computers and consoles through its slick graphical interface. Settings are also unified so configuration is done once and for all. In addition to this, you will soon be able to run original game discs (CDs) from RetroArch. RetroArch has advanced features like shaders, netplay, rewinding, next-frame response times, runahead, machine translation, blind accessibility features, and more! Check out all of RetroArch's awesome features at our website: https://www.retroarch.com/",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.12.0",
+          "date": "2022-10-18",
+          "downloadURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+          "size": 435770036,
+          "buildVersion": "1.12.0",
+          "localizedDescription": "Many bug fixes and quality of life improvements. See full changelog for details: https://github.com/libretro/RetroArch/blob/master/CHANGES.md",
+          "sha256": "d790ce8ef9c2b8f9cd2c974f4e70690aa24c0a99cdb8c65ed235b790c1f0c47e",
+          "ipaBundleIdentifier": "com.libretro.RetroArchiOS11"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.libretro.RetroArchiOS11-d790ce8ef9c2.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+        "checkedAt": "2027-01-01T21:01:23Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://buildbot.libretro.com/stable/1.12.0/apple/ios-arm64/RetroArch.ipa",
+        "selector": "entry-6b50bc7b93707e0f6a2cced41e5249716ddad7ec5ad6c65bdbcc62acd9005c72",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-006e17d6889649d486419680f30bf97c",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-006e17d6889649d486419680f30bf97c.yml"
+      }
+    },
+    {
       "name": "Firebird Emu",
       "catalogID": "app-e57f5f56050d4df39da58e1bd3372fa3",
       "bundleIdentifier": "com.adriweb.firebird-emu",
