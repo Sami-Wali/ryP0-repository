@@ -48031,10 +48031,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-e77446e3cb1fc908363cb7c5d877b8a8",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/roothide/Dopamine-roothide/actions/runs/41946074147",
+        "configId": "project-e77446e3cb1fc908363cb7c5d877b8a8",
+        "sourceURL": "https://github.com/roothide/Dopamine-roothide/actions/runs/53086609699",
         "workflowPath": ".github/workflows/update-app-project-e77446e3cb1fc908363cb7c5d877b8a8.yml"
       },
       "backup": {
@@ -48065,13 +48065,26 @@
       "name": "Dopamine-roothide",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.tipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e77446e3cb1fc908363cb7c5d877b8a8-cc46a90e554886ecf6b8476d1a799001b4399a96-f2e627eca9fd.ipa",
+        "checkedAt": "2027-01-01T04:33:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: roothide/Dopamine-roothide.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "cc46a90e554886ecf6b8476d1a799001b4399a96",
+          "date": "2027-01-01T04:10:20Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e77446e3cb1fc908363cb7c5d877b8a8-cc46a90e554886ecf6b8476d1a799001b4399a96-f2e627eca9fd.ipa",
+          "size": 57279733,
+          "sha256": "f2e627eca9fd3b4c9cf01b255524b7daf51f2ec5bf7a09d1ae483bbf49a4ca5b",
+          "upstreamAssetURL": "https://api.github.com/repos/roothide/Dopamine-roothide/actions/artifacts/18381515058/zip",
+          "sourceAssetName": "roothide-Dopamine-(3.0.13-31-cc46a90)-2027.01.01-UTC-04.10.08.ipa",
+          "sourceAppName": "Dopamine",
+          "ipaBundleIdentifier": "com.opa334.Dopamine-roothide",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "date": "2026-11-06T02:18:04Z",
           "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.tipa",
