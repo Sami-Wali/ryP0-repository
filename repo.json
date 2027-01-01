@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "iSH",
+      "catalogID": "app-e96ca966d7c846ecab544371eed301d6",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "Theodore Dubois and contributors",
+      "localizedDescription": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.",
+      "subtitle": "iSH is a project to get a Linux shell environment running locally on your iOS device, using a usermode x86 emulator.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2023-04-23T04:37:22+00:00",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+          "size": 4232682,
+          "buildVersion": "494",
+          "localizedDescription": "New stuff: - iSH now supports custom themes - Preferences are now exposed via procfs - Some more app icon choices - Hyperlinks created by OSC 8 are underlined instead of invisible Fixed bugs: - Forward SO_RCVTIMEO, SO_SNDTIMEO in setsockopts to support snac - Add about four dozen SIMD instructions to improve support for nodejs and Rust - Fix bottom keyboard inset for iPad, Stage Manager, and devices with no home button - Implement /proc/pid/task to fix recent versions of GDB - Fix VoiceOver focus stealing keyboard focus on iOS 15+ - Resolve an issue with xadd causing git clones to hang - Trigger segfault on unaligned cmpxchg8b, which iSH does not support - Fix a race condition that causes some output to be lost - Fix toolbar button sizing",
+          "sha256": "74b22a209340c5dc6e94975d8c07e4814ae2299dfe0b62cfa22640090d80f36c",
+          "ipaBundleIdentifier": "app.ish.iSH"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/app.ish.iSH-74b22a209340.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+        "checkedAt": "2027-01-01T21:22:01Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+        "selector": "entry-f80caa02b97f83d30873157283dfb62659764eb9b42e991a3e9de194e3ff01df",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-e96ca966d7c846ecab544371eed301d6",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-e96ca966d7c846ecab544371eed301d6.yml"
+      }
+    },
+    {
       "name": "Ready",
       "catalogID": "app-87aefeddb50f4072bdb994d3b8381ef7",
       "bundleIdentifier": "at.spiderlab.c64",
