@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "XPatcher",
+      "catalogID": "app-778d46a3a28a4848b55324588bbeed62",
+      "bundleIdentifier": "com.wh0ba.xpatcher",
+      "developerName": "Wh0ba",
+      "localizedDescription": "XPatcher is a GUI front-end for flips, libppf, xdelta, and libRUP patching libraries. This app allows you to apply patches to files on your iOS devices, mostly used to apply rom hacks to video game roms with a simple to use interface to make it as user-friendly as possible.",
+      "subtitle": "XPatcher is a GUI front-end for flips, libppf, xdelta, and libRUP patching libraries. This app allows you to apply patches to files on your iOS devices, mostly used to apply rom hacks to video game roms with a simple to use interface to make it as user-friendly as possible.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.2",
+          "date": "2022-01-07T10:15:55Z",
+          "downloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+          "size": 357189,
+          "buildVersion": "2.2.1",
+          "localizedDescription": "# File hashes when selecting files ### XPatcher 2.2 ### A small updated with a little feature Now when you select a file in the Documents tab, it will show SHA1, MD5, and CRC32 hashes of the selected file. closing #5 other changes might be adding .vcdiff to the recognized patch formats (XDelta) but so far it seems kinda broken as stated in #6 . **Full Changelog**: https://github.com/Wh0ba/XPatcher/compare/2.0...v2.2",
+          "sha256": "0f2bf920c6760fdb410fb39fe5df7f678aaf12c55c4d4ca0e01c76bd860b8e24",
+          "ipaBundleIdentifier": "com.wh0ba.xpatcher"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.wh0ba.xpatcher-0f2bf920c676.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+        "checkedAt": "2027-01-01T20:44:40Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Wh0ba/XPatcher/releases/download/v2.2/XPatcher_2.2.ipa",
+        "selector": "entry-1dd401aaeb6cabcce50e50535af5e13490cbfdf03ada15c713ae605e4c0b262c",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-778d46a3a28a4848b55324588bbeed62",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-778d46a3a28a4848b55324588bbeed62.yml"
+      }
+    },
+    {
       "name": "Countdown",
       "catalogID": "app-32f87e42c544435cbdd65504aaa230a9",
       "bundleIdentifier": "com.neo.countdown",
