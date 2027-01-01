@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "Mini vMac",
+      "catalogID": "app-6914ffd48b414e1a9569be483757ee9d",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "developerName": "Gryphel Project & zydeco",
+      "localizedDescription": "Features • Emulates Mac Plus, Mac II or Mac 128K • Full simulated keyboard (including all Mac keys) • Full sound output • Uses external keyboard if available • Regulable emulation speed • Easy(ish) to import/export disk images Please check out the github README for usage instructions: https://github.com/zydeco/minivmac4ios",
+      "subtitle": "Features • Emulates Mac Plus, Mac II or Mac 128K • Full simulated keyboard (including all Mac keys) • Full sound output • Uses external keyboard if available • Regulable emulation speed • Easy(ish) to import/export disk images Please check out the github README for usage instructions: https://github.com/zydeco/minivmac4ios",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.5",
+          "date": "2022-05-26T18:30:55Z",
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+          "size": 1194371,
+          "buildVersion": "14",
+          "localizedDescription": "# Mini vMac for iOS 2.5 * Update to Mini vMac 37.03 beta * Fixed crash when deleting disk images on iPad * Adds recently used disks to quick actions menu * Removed custom presentation modes for disk and settings screens * Doesn't show \"The developer of this app needs to update it to work with this version of iOS\" error when installing IPA on iOS 15",
+          "sha256": "2d3fd7a540944d46c1c968dbc88434deffea93a14a54f06191436fc804e9796b",
+          "ipaBundleIdentifier": "net.namedfork.minivmac"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/net.namedfork.minivmac-2d3fd7a54094.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+        "checkedAt": "2027-01-01T21:57:51Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.5/minivmac4ios-2.5.ipa",
+        "selector": "entry-f44143033d88e38702f8c305bf769a4b68bf35125f80facab02ac807b34901b8",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-6914ffd48b414e1a9569be483757ee9d",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-6914ffd48b414e1a9569be483757ee9d.yml"
+      }
+    },
+    {
       "name": "OldOS",
       "catalogID": "app-1194c8c7388643dc8dadfb034026e11e",
       "bundleIdentifier": "com.zurac.OldOS",
