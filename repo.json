@@ -48065,13 +48065,39 @@
       "name": "Dopamine-roothide",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-e77446e3cb1fc908363cb7c5d877b8a8-cc46a90e554886ecf6b8476d1a799001b4399a96-f2e627eca9fd.ipa",
-        "checkedAt": "2027-01-01T04:33:49Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2027-01-01T04:36:17Z",
+        "checkedDownloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: roothide/Dopamine-roothide.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "31",
+          "date": "2027-01-01T04:34:36Z",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "upstreamAssetURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.ipa",
+          "size": 57269007,
+          "sha256": "21bb2fecf74b445d3a4355ccbb85248339c3ac1ad2d7d8ffd044f3fbae5d05f5",
+          "ipaBundleIdentifier": "com.opa334.Dopamine-roothide",
+          "sourceAssetName": "Dopamine-roothide-3.0.13-31.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1",
+          "sourceAppName": "Dopamine"
+        },
+        {
+          "version": "31",
+          "date": "2027-01-01T04:33:43Z",
+          "downloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.tipa",
+          "upstreamAssetURL": "https://github.com/roothide/Dopamine-roothide/releases/download/31/Dopamine-roothide-3.0.13-31.tipa",
+          "size": 57269007,
+          "sha256": "21bb2fecf74b445d3a4355ccbb85248339c3ac1ad2d7d8ffd044f3fbae5d05f5",
+          "ipaBundleIdentifier": "com.opa334.Dopamine-roothide",
+          "sourceAssetName": "Dopamine-roothide-3.0.13-31.tipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1",
+          "sourceAppName": "Dopamine"
+        },
         {
           "version": "cc46a90e554886ecf6b8476d1a799001b4399a96",
           "date": "2027-01-01T04:10:20Z",
