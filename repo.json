@@ -47248,13 +47248,26 @@
       "name": "iDeck",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build810.ipa",
-        "checkedAt": "2027-01-01T04:38:36Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T05:06:15Z",
+        "checkedDownloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.2.0-beta.1",
+          "date": "2027-01-01T05:01:32Z",
+          "downloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "upstreamAssetURL": "https://github.com/kuscholar/iDeck/releases/download/v0.2.0-beta.1/iDeck-0.2.0-build811.ipa",
+          "size": 61517337,
+          "sha256": "f6b4dc09dce16419c53de84df1da374e3e8425e0ccd6ed0b92a4d215a92b5c9d",
+          "ipaBundleIdentifier": "com.kuscholar.ideck.native",
+          "sourceAssetName": "iDeck-0.2.0-build811.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "811",
+          "sourceAppName": "iDeck"
+        },
         {
           "version": "v0.2.0-beta.1",
           "date": "2026-12-31T06:01:52Z",
