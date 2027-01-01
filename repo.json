@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "MAME4iOS",
+      "catalogID": "app-6e61ab0b9bff4faca7751256b86f6490",
+      "bundleIdentifier": "com.example.mame4ios",
+      "developerName": "yoshisuga",
+      "localizedDescription": "MAME stands for Multi Arcade Machine Emulator. This app lets you play arcade games from the past 30+ years on your iPhone, iPad, macOS, or AppleTV. More than 2000 games are supported, and the currently supported romset version is MAME 0.139u1 (September 2010). Other nifty features include: * 64-bit binary to run on modern and future iOS devices * Supports modern device screen sizes, including iPhone X/XR/XS/XS Max and iPad Pro * A native iOS/iPadOS/tvOS frontend (by @ToddLa, new in 2020!) * A native Metal rendering engine (by @ToddLa, new in 2020!) * tvOS support (new in 2019!) * An in-app web server to transfer files from your computer (new in 2019!) * Transfer ROMs, Artwork, and ROMSETs via AirDrop or iOS File Sharing (new in 2020!) * Multiple MFI controllers (up to 4 with dual analog support - @DarrenBranford) * Supports using the touch screen as a lightgun * Turbo mode toggle for buttons * Touch analog for games like Arkanoid * Builds in Xcode 11.x/12.x and runs on latest iOS 13/14 versions",
+      "subtitle": "MAME stands for Multi Arcade Machine Emulator. This app lets you play arcade games from the past 30+ years on your iPhone, iPad, macOS, or AppleTV. More than 2000 games are supported, and the currently supported romset version is MAME 0.139u1 (September 2010). Other nifty features include: * 64-bit binary to run on modern and future iOS devices * Supports modern device screen sizes, including iPhone X/XR/XS/XS Max and iPad Pro * A native iOS/iPadOS/tvOS frontend (by @ToddLa, new in 2020!) * A native Metal rendering engine (by @ToddLa, new in 2020!) * tvOS support (new in 2019!) * An in-app web server to transfer files from your computer (new in 2019!) * Transfer ROMs, Artwork, and ROMSETs via AirDrop or iOS File Sharing (new in 2020!) * Multiple MFI controllers (up to 4 with dual analog support - @DarrenBranford) * Supports using the touch screen as a lightgun * Turbo mode toggle for buttons * Touch analog for games like Arkanoid * Builds in Xcode 11.x/12.x and runs on latest iOS 13/14 versions",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2022.5",
+          "date": "2022-12-12T02:16:35Z",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "size": 52332306,
+          "buildVersion": "2022.5",
+          "localizedDescription": "# 2022.5 * Updated to [MAME 250](https://www.mamedev.org/releases/whatsnew_0250.txt). * tvOS UX: use a Alert instead of a inline Segmented Control. * Show upload feedback in Web Server UX. * Added `Make First Favorite` to game context menu.",
+          "sha256": "c3c715c4d4ffedb781141733c1e645c197a6548d30bc73e22246853d36ebc35b",
+          "ipaBundleIdentifier": "com.example.mame4ios"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.example.mame4ios-c3c715c4d4ff.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+        "checkedAt": "2027-01-01T21:27:44Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+        "selector": "entry-ffe579adbc8126a65c29f03df383a6ead172161e7a2f57fdb5a1cef2bfd54160",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-6e61ab0b9bff4faca7751256b86f6490",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-6e61ab0b9bff4faca7751256b86f6490.yml"
+      }
+    },
+    {
       "name": "iSH",
       "catalogID": "app-e96ca966d7c846ecab544371eed301d6",
       "bundleIdentifier": "app.ish.iSH",
