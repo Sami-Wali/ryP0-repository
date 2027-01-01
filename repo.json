@@ -54987,13 +54987,19 @@
       "name": "Hana",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
-        "checkedAt": "2027-01-01T16:41:44Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+        "checkedAt": "2027-01-01T19:12:35Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.2.1",
+          "date": "2027-01-01T10:56:20Z",
+          "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.1/Hana-iOS-1.2.1-93-unsigned.ipa",
+          "size": 8292014
+        },
         {
           "version": "1.2.0",
           "date": "2026-12-31T19:15:54Z",
