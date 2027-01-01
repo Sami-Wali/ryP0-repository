@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "ScummVM",
+      "catalogID": "app-d6b6b7ccfd824fa2b9ec8a83bbc02602",
+      "bundleIdentifier": "org.scummvm.scummvm",
+      "developerName": "ScummVM Team",
+      "localizedDescription": "ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games and role-playing games, provided you already have their data files. The clever part about this: ScummVM just replaces the executables shipped with the games, allowing you to play them on systems for which they were never designed! ScummVM supports a huge library of adventures with over 250 games in total. It supports many classics published by legendary studios like LucasArts, Sierra On-Line, Revolution Software, Cyan, Inc. and Westwood Studios. Next to ground-breaking titles like the Monkey Island series, Broken Sword, Myst, Blade Runner and countless other games you will find some really obscure adventures and truly hidden gems to explore.",
+      "subtitle": "ScummVM is a program which allows you to run certain classic graphical point-and-click adventure games and role-playing games, provided you already have their data files. The clever part about this: ScummVM just replaces the executables shipped with the games, allowing you to play them on systems for which they were never designed! ScummVM supports a huge library of adventures with over 250 games in total. It supports many classics published by legendary studios like LucasArts, Sierra On-Line, Revolution Software, Cyan, Inc. and Westwood Studios. Next to ground-breaking titles like the Monkey Island series, Broken Sword, Myst, Blade Runner and countless other games you will find some really obscure adventures and truly hidden gems to explore.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.6.0",
+          "date": "2022-07-25",
+          "downloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+          "size": 92033520,
+          "buildVersion": "2.6.0",
+          "localizedDescription": "Bug fixes.",
+          "sha256": "2d4a5cd37e20075af432af8fb072d1a204746da8edeb469714462ae603be329a",
+          "ipaBundleIdentifier": "org.scummvm.scummvm"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.scummvm.scummvm-2d4a5cd37e20.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+        "checkedAt": "2027-01-01T21:11:07Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://downloads.scummvm.org/frs/scummvm/2.6.0/scummvm-2.6.0-ios.ipa",
+        "selector": "entry-aac22705d1608aa3702c207f3c75fbe039f2371e08a31bbdf7df68d9639d0228",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-d6b6b7ccfd824fa2b9ec8a83bbc02602",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-d6b6b7ccfd824fa2b9ec8a83bbc02602.yml"
+      }
+    },
+    {
       "name": "3Speak.tv - Acela",
       "catalogID": "app-eeb82362c9ec41098c22be6327b4ab21",
       "bundleIdentifier": "com.example.acela",
