@@ -2070,13 +2070,26 @@
       "name": "Cyanide-terminus",
       "status": {
         "state": "healthy",
-        "checkedAt": "2027-01-01T12:20:26Z",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12-dynamic-diag/Cyanide-2.0.13-beta12-dynamic-diag.ipa",
+        "checkedAt": "2027-01-01T15:50:33Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "beta-12",
+          "date": "2027-01-01T15:47:53Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa",
+          "size": 8547986,
+          "sha256": "dc21c17a4b01de11296b4d63cf165155b61221ac59691a61e19ae6ba85f09546",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.14-beta12.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000014",
+          "sourceAppName": "Cyanide Terminus"
+        },
         {
           "version": "beta-12-dynamic-diag",
           "date": "2027-01-01T12:10:36Z",
