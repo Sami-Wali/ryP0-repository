@@ -1,6 +1,50 @@
 {
   "apps": [
     {
+      "name": "iDOS",
+      "catalogID": "app-a186398a5410455db50085253839f674",
+      "bundleIdentifier": "com.litchie.idosgames",
+      "developerName": "litchie",
+      "localizedDescription": "Play classic DOS games on your iPhone and iPad! iDOS turns your device right into a powerful DOS gaming PC, with modern game control to make your old favorites as playable as possible. You can also use iDOS for non-gaming purposes, such as word processing, casual programming. Apps in the DOS days are often simpler and surprisingly productive. KEYBOARD iDOS provides a PC compatible on-screen keyboard with carefully designed layouts for different devices and orientations. The keyboard has a sliding control in landscape mode so that you can keep it from covering critical part of the screen. Bluetooth keyboard is partially supported. We support ESC, function keys, and ordinary CTRL and ALT key bindings. Unfortunately the arrow keys can't be used for game control. You should use a bluetooth game controller instead. GAMEPAD iDOS provides a virtual gamepad with key bindings that are fairly common in DOS games. You can customize the bindings. The DPAD works in 8-axis way. It can also be toggled into a joystick. External bluetooth game controllers are supported. Make sure your game controller is connected (System Settings->Bluetooth). To customize button bindings, go to iDOS in landscape mode, tap on bluetooth icon on the auto-hiding top bar. MOUSE * The screen area serves as a trackpad for moving mouse pointer. * Tap on the screen for left click. If direct touch is enabled, the mouse pointer will move to where you tap. * Hold one finger on the screen, and tap with another finger for right click. * On-screen mouse buttons are also provided for your convenience. * Bluetooth mice are only partially supported. SUPPORT - Visit https://litchie.com/dospad for more information. - Send email to idos@litchie.com - Follow the developer on Twitter: https://twitter.com/litchiedev - iDOS is open source, report issues on https://github.com/litchie/dospad",
+      "subtitle": "Play classic DOS games on your iPhone and iPad! iDOS turns your device right into a powerful DOS gaming PC, with modern game control to make your old favorites as playable as possible. You can also use iDOS for non-gaming purposes, such as word processing, casual programming. Apps in the DOS days are often simpler and surprisingly productive. KEYBOARD iDOS provides a PC compatible on-screen keyboard with carefully designed layouts for different devices and orientations. The keyboard has a sliding control in landscape mode so that you can keep it from covering critical part of the screen. Bluetooth keyboard is partially supported. We support ESC, function keys, and ordinary CTRL and ALT key bindings. Unfortunately the arrow keys can't be used for game control. You should use a bluetooth game controller instead. GAMEPAD iDOS provides a virtual gamepad with key bindings that are fairly common in DOS games. You can customize the bindings. The DPAD works in 8-axis way. It can also be toggled into a joystick. External bluetooth game controllers are supported. Make sure your game controller is connected (System Settings->Bluetooth). To customize button bindings, go to iDOS in landscape mode, tap on bluetooth icon on the auto-hiding top bar. MOUSE * The screen area serves as a trackpad for moving mouse pointer. * Tap on the screen for left click. If direct touch is enabled, the mouse pointer will move to where you tap. * Hold one finger on the screen, and tap with another finger for right click. * On-screen mouse buttons are also provided for your convenience. * Bluetooth mice are only partially supported. SUPPORT - Visit https://litchie.com/dospad for more information. - Send email to idos@litchie.com - Follow the developer on Twitter: https://twitter.com/litchiedev - iDOS is open source, report issues on https://github.com/litchie/dospad",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2020-10-20",
+          "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+          "size": 5704322,
+          "buildVersion": "20201019.2116",
+          "localizedDescription": "- Support Mfi game controllers - Support external bluetooth keyboard (Text input only). You can use Command-1, Command-2 .. for function keys.",
+          "sha256": "1660903b0d3ec6cc4686bc99c028d3f46267018ecdac5ccf9c02778a96cb1a4d",
+          "ipaBundleIdentifier": "com.litchie.idosgames"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.litchie.idosgames-1660903b0d3e.png",
+      "updatePolicy": "daily",
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+        "checkedAt": "2027-01-01T21:49:21Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "repository",
+        "historyLimit": 12,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+        "selector": "entry-b96a363553f470f765c29712d99028fe7132d7e7ab38f338cf4b9ab90ac12f3a",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json"
+      },
+      "automation": {
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "app-a186398a5410455db50085253839f674",
+        "sourceURL": "https://community-apps.sidestore.io/sidecommunity.json",
+        "workflowPath": ".github/workflows/update-app-app-a186398a5410455db50085253839f674.yml"
+      }
+    },
+    {
       "name": "unc0ver",
       "catalogID": "app-98bf92e855024eab948de1db2b1d403f",
       "bundleIdentifier": "science.xnu.undecimus",
