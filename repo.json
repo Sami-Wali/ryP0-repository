@@ -11296,13 +11296,26 @@
       "name": "TikiDownload",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikigood/TikiDownload_unsigned.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T03:45:16Z",
+        "checkedDownloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: tikipro7/TikiDownload.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "tikinew",
+          "date": "2027-01-01T03:42:19Z",
+          "downloadURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikinew/TikiDownload_unsigned.ipa",
+          "size": 13637823,
+          "sha256": "4d7244327cb03650cc16f274b15c438e1e85f36716adac312db95981548dbd38",
+          "ipaBundleIdentifier": "com.tiki.TikiDownload",
+          "sourceAssetName": "TikiDownload_unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "2515",
+          "sourceAppName": "TikiDownload"
+        },
         {
           "buildVersion": "2507",
           "date": "2026-12-07T20:57:29Z",
@@ -11317,6 +11330,9 @@
           "upstreamAssetURL": "https://github.com/tikipro7/TikiDownload/releases/download/tikigood/TikiDownload_unsigned.ipa",
           "version": "2.5.7"
         }
+      ],
+      "bundleIdentifiers": [
+        "com.tiki.TikiDownload"
       ]
     },
     {
