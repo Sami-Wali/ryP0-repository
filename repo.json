@@ -48106,13 +48106,26 @@
       "name": "Strata",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/huzaifahshahid71-ops/Strata/releases/download/v5.0.2/Strata-5.0.2.ipa",
-        "checkedAt": "2027-01-01T10:39:44Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-01T15:16:02Z",
+        "checkedDownloadURL": "https://github.com/huzaifahshahid71-ops/Strata/releases/download/v5.0.3/Strata-5.0.3.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v5.0.3",
+          "date": "2027-01-01T15:13:00Z",
+          "downloadURL": "https://github.com/huzaifahshahid71-ops/Strata/releases/download/v5.0.3/Strata-5.0.3.ipa",
+          "upstreamAssetURL": "https://github.com/huzaifahshahid71-ops/Strata/releases/download/v5.0.3/Strata-5.0.3.ipa",
+          "size": 49396323,
+          "sha256": "9954f3f33bcf6a210f288164e6fb69e5d629f31a6a49690ca41b84e21c1964d5",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "Strata-5.0.3.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "3.8.11",
+          "sourceAppName": "Strata"
+        },
         {
           "version": "v5.0.2",
           "date": "2026-12-31T17:21:34Z",
