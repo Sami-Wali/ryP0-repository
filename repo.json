@@ -110,6 +110,32 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "v0.7",
+          "date": "2027-01-02T16:12:29Z",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa",
+          "upstreamAssetURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa",
+          "size": 81886842,
+          "sha256": "bfb2e9210a86e975bf30db28d3bae320af33e497d6ebff1c56fde93ffe29bd85",
+          "ipaBundleIdentifier": "com.solen.browser",
+          "sourceAssetName": "Solen.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "8195.43",
+          "sourceAppName": "Solen"
+        },
+        {
+          "version": "v0.7",
+          "date": "2027-01-02T16:12:29Z",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.tipa",
+          "upstreamAssetURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.tipa",
+          "size": 81887463,
+          "sha256": "d129f982c66fac2a4981c0aea4ae27d672b3f5a693642a7328487ccb53cd711a",
+          "ipaBundleIdentifier": "com.solen.browser",
+          "sourceAssetName": "Solen.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "8195.43",
+          "sourceAppName": "Solen"
+        },
+        {
           "version": "0.6.1",
           "date": "2027-01-01T15:49:10Z",
           "downloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
@@ -130,9 +156,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
-        "checkedAt": "2027-01-02T15:31:46Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-02T16:22:27Z",
+        "checkedDownloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -148,7 +174,10 @@
         "configId": "project-91d6a58b910c897edbedb5aee3d25321",
         "sourceURL": "https://github.com/barismd/solen",
         "workflowPath": ".github/workflows/update-app-project-91d6a58b910c897edbedb5aee3d25321.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.solen.browser"
+      ]
     },
     {
       "appType": "Daily Update",
