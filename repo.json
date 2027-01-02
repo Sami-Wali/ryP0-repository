@@ -20385,13 +20385,39 @@
       "name": "TetherlessiOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.10/Tetherless-1.2.10-Legacy.ipa",
-        "checkedAt": "2027-01-02T15:31:46Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-02T15:46:51Z",
+        "checkedDownloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pwnapplehat/TetherlessiOS.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.2.11",
+          "date": "2027-01-02T12:07:15Z",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
+          "upstreamAssetURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Legacy.ipa",
+          "size": 7330463,
+          "sha256": "c27a3c6f50f882fd4d290ee0afabed95d7b171bbb5ac9fe1a3ab141372a56aa4",
+          "ipaBundleIdentifier": "com.ipaside.tetherless",
+          "sourceAssetName": "Tetherless-1.2.11-Legacy.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "101",
+          "sourceAppName": "Tetherless"
+        },
+        {
+          "version": "v1.2.11",
+          "date": "2027-01-02T12:07:15Z",
+          "downloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Modern.ipa",
+          "upstreamAssetURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.11/Tetherless-1.2.11-Modern.ipa",
+          "size": 7323316,
+          "sha256": "7a1f2b0961fa01148e2695be9ceefe01eed2fc62e02f7c516f25265b196155c9",
+          "ipaBundleIdentifier": "com.ipaside.tetherless",
+          "sourceAssetName": "Tetherless-1.2.11-Modern.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "101",
+          "sourceAppName": "Tetherless"
+        },
         {
           "buildVersion": "100",
           "date": "2026-12-27T13:50:04Z",
