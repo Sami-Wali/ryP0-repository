@@ -91,50 +91,6 @@
     {
       "appType" : "Daily Update",
       "automation" : {
-        "configId" : "app-98bf92e855024eab948de1db2b1d403f",
-        "repository" : "Sami-Wali\/ryP0-automation",
-        "sourceURL" : "https:\/\/community-apps.sidestore.io\/sidecommunity.json",
-        "workflowPath" : ".github\/workflows\/update-app-app-98bf92e855024eab948de1db2b1d403f.yml"
-      },
-      "bundleIdentifier" : "science.xnu.undecimus",
-      "catalogID" : "app-98bf92e855024eab948de1db2b1d403f",
-      "category" : "Exploit",
-      "developerName" : "Pwn20wnd",
-      "iconURL" : "https:\/\/raw.githubusercontent.com\/Sami-Wali\/ryP0-repository\/main\/icons\/science.xnu.undecimus-d385c2be158c.png",
-      "importSource" : {
-        "deliveryMode" : "direct-source",
-        "historyLimit" : 12,
-        "method" : "repository",
-        "originURL" : "https:\/\/unc0ver.dev\/downloads\/8.0.2\/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061\/unc0ver_Release_8.0.2.ipa",
-        "selector" : "entry-c7a9b539c8c7d7150f39226770cca07939967421a204c7098164da4fba10d95b",
-        "sourceURL" : "https:\/\/community-apps.sidestore.io\/sidecommunity.json"
-      },
-      "localizedDescription" : "unc0ver is an advanced jailbreaking tool for iOS devices. Jailbreaking with unc0ver unlocks the true power of your iDevice. Customize the appearance of your device, gain full control over how your device operates, obtain access to hidden features of iOS, and more. Compatibility: * unc0ver supports iOS 11.0 through to iOS 14.3 (Excluding 13.5.1 and 13.3.1) Stability: * Utilizing the latest stable APT and Mobile Substrate, stability is guaranteed. Security: * Utilizing native system sandbox exceptions, security remains intact while enabling access to jailbreak files.",
-      "name" : "unc0ver",
-      "status" : {
-        "checkedAt" : "2027-01-01T22:46:25Z",
-        "checkedDownloadURL" : "https:\/\/unc0ver.dev\/downloads\/8.0.2\/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061\/unc0ver_Release_8.0.2.ipa",
-        "message" : "Download is available",
-        "state" : "healthy"
-      },
-      "subtitle" : "unc0ver is an advanced jailbreaking tool for iOS devices. Jailbreaking with unc0ver unlocks the true power of your iDevice. Customize the appearance of your device, gain full control over how your device operates, obtain access to hidden features of iOS, and more. Compatibility: * unc0ver supports iOS 11.0 through to iOS 14.3 (Excluding 13.5.1 and 13.3.1) Stability: * Utilizing the latest stable APT and Mobile Substrate, stability is guaranteed. Security: * Utilizing native system sandbox exceptions, security remains intact while enabling access to jailbreak files.",
-      "updatePolicy" : "daily",
-      "versions" : [
-        {
-          "buildVersion" : "1",
-          "date" : "2021-12-29T21:35:42Z",
-          "downloadURL" : "https:\/\/unc0ver.dev\/downloads\/8.0.2\/9e44edfbfd1905cadf23c3b9ad1d5bed683ce061\/unc0ver_Release_8.0.2.ipa",
-          "ipaBundleIdentifier" : "science.xnu.undecimus",
-          "localizedDescription" : "# v8.0.2 Release - Add exploit guidance to improve reliability on A12-A13 iPhones running iOS 14.6-14.8 - Fix exploit reliability on iPhone XS devices running iOS 14.6-14.8",
-          "sha256" : "d385c2be158c3106266b0b7795647fe2f873905bca94874b57ef35cce6cf50f6",
-          "size" : 54489484,
-          "version" : "8.0.2"
-        }
-      ]
-    },
-    {
-      "appType" : "Daily Update",
-      "automation" : {
         "configId" : "app-c3e1c38e0a72430a8b53c23b330079ea",
         "repository" : "Sami-Wali\/ryP0-automation",
         "sourceURL" : "https:\/\/community-apps.sidestore.io\/sidecommunity.json",
