@@ -2013,7 +2013,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-256fd28554d43432e3815da1c5ad02b5",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53269433790",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53282881134",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "backup": {
@@ -2044,13 +2044,27 @@
       "name": "Bloombox-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-4753632f25e957526ab03ce3b7d3e9da78576091-d851fe087e10.ipa",
-        "checkedAt": "2027-01-02T15:31:46Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-0145b937621380532c29b4dc0e928ae10cbe5a68-9dcf1f1a912a.ipa",
+        "checkedAt": "2027-01-02T15:45:21Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0145b937621380532c29b4dc0e928ae10cbe5a68",
+          "date": "2027-01-02T10:11:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-0145b937621380532c29b4dc0e928ae10cbe5a68-9dcf1f1a912a.ipa",
+          "size": 75615925,
+          "sha256": "9dcf1f1a912a1c9ed7f9f28d4654a3b3b21f71e11da6ac3616b9b30c6b0cffe7",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18460564554/zip",
+          "sourceAssetName": "BloomBox-SideStore-unsigned.ipa",
+          "sourceArchiveEntry": "BloomBox-SideStore-unsigned.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "52000"
+        },
         {
           "version": "4753632f25e957526ab03ce3b7d3e9da78576091",
           "date": "2027-01-02T08:00:37Z",
