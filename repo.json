@@ -2220,13 +2220,26 @@
       "name": "iCube",
       "status": {
         "state": "healthy",
-        "checkedAt": "2027-01-02T01:54:14Z",
-        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1937/Non-Jailbroken.ipa",
+        "checkedAt": "2027-01-02T02:05:49Z",
+        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Provenance-Emu/iCube.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "alpha-1939",
+          "date": "2027-01-02T01:46:55Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+          "size": 146254551,
+          "sha256": "1cc81a0a6788f18872a9b8e0d030716b151497845027e8fef92865a4ee1989d6",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1939",
+          "sourceAppName": "iCube SL"
+        },
         {
           "version": "alpha-1937",
           "date": "2027-01-02T01:06:07Z",
