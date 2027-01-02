@@ -62813,10 +62813,9 @@
       "localizedDescription": "GitHub project request: Predidit/Kazumi.",
       "name": "Kazumi",
       "status": {
-        "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0f0216be7e0efe601478c4408ea138bcbfa08621-65ef285c79ed.ipa",
-        "checkedAt": "2027-01-02T03:14:21Z",
-        "message": "Updated by private automation"
+        "state": "update-error",
+        "checkedAt": "2027-01-02T03:15:15Z",
+        "message": "Private updater: GitHub API closed connection before completing its response."
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
