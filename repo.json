@@ -4040,13 +4040,26 @@
       "name": "lara-f2",
       "status": {
         "state": "healthy",
-        "checkedAt": "2027-01-02T17:21:00Z",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.2.6/lara-f2.ipa",
+        "checkedAt": "2027-01-02T19:17:54Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.2.9/lara-f2.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "For iOS 27.0 - 27.2.1",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.2.9",
+          "date": "2027-01-02T18:10:33Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.2.9/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.2.9/lara-f2.ipa",
+          "size": 17724493,
+          "sha256": "2a87c067fb492b785896f582c57dd48c14355dc58a449c3b143bea561afdc397",
+          "ipaBundleIdentifier": "com.roooot.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "65",
+          "sourceAppName": "lara-f2"
+        },
         {
           "version": "v2.2.6",
           "date": "2027-01-02T17:17:52Z",
