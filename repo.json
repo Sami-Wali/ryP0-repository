@@ -1778,13 +1778,39 @@
       "name": "hitode",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-5b38ba0490710acfc472e575ca751154-5aa83484d809903ede8628f221d7dbe456049704-d1c68eb222b0.ipa",
-        "checkedAt": "2027-01-01T22:46:25Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-02T01:43:12Z",
+        "checkedDownloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.3.7",
+          "date": "2027-01-02T01:00:46Z",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+          "upstreamAssetURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+          "size": 67159007,
+          "sha256": "8deaaa74f995393ed2666335c91b21ece71e8bcf13ccb705a1738109f617ff3c",
+          "ipaBundleIdentifier": "org.hitode.launcher",
+          "sourceAssetName": "Hitode-0.3.7-ios.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "0.3.7",
+          "sourceAppName": "Hitode"
+        },
+        {
+          "version": "v0.3.7",
+          "date": "2027-01-02T01:00:46Z",
+          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios-trollstore.ipa",
+          "upstreamAssetURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios-trollstore.ipa",
+          "size": 67159075,
+          "sha256": "54724f41a829e001b844bc8618f68846c3f74da7e8f06c838848fd43506a3573",
+          "ipaBundleIdentifier": "org.hitode.launcher",
+          "sourceAssetName": "Hitode-0.3.7-ios-trollstore.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "0.3.7",
+          "sourceAppName": "Hitode"
+        },
         {
           "version": "5aa83484d809903ede8628f221d7dbe456049704",
           "date": "2027-01-01T04:53:23Z",
