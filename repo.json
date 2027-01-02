@@ -68556,9 +68556,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "com-willfaust-madeora-e97f8532",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/53188831693",
+        "configId": "com-willfaust-madeora-e97f8532",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/53233226114",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -68584,13 +68584,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b56b781a007f2f8444ef52ae7c8010fe9ffd0e13-6505d6056256.ipa",
-        "checkedAt": "2027-01-02T04:54:56Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b6e8b50c1fa02d2568c237bb21c46f05633e8ab4-2c32426b8f5d.ipa",
+        "checkedAt": "2027-01-02T05:50:04Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "b6e8b50c1fa02d2568c237bb21c46f05633e8ab4",
+          "date": "2027-01-02T02:03:10Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-b6e8b50c1fa02d2568c237bb21c46f05633e8ab4-2c32426b8f5d.ipa",
+          "size": 291437732,
+          "sha256": "2c32426b8f5df1771833951a7ac917f719e7bc6aef557d9224f934e429560a68",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/18441154510/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "331"
+        },
         {
           "buildVersion": "331",
           "date": "2027-01-01T19:35:47Z",
