@@ -1847,10 +1847,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-256fd28554d43432e3815da1c5ad02b5",
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53224021288",
+        "configId": "project-256fd28554d43432e3815da1c5ad02b5",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53235575727",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "backup": {
@@ -1881,13 +1881,27 @@
       "name": "Bloombox-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-7e596baca1a41c1d105c29510fa4670c06314fdd-72f7c4232f21.ipa",
-        "checkedAt": "2027-01-02T04:54:56Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-2ea0bcc1ca19a119282938c0efcfa41bebe49318-051054929eee.ipa",
+        "checkedAt": "2027-01-02T05:10:49Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2ea0bcc1ca19a119282938c0efcfa41bebe49318",
+          "date": "2027-01-02T02:25:19Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-2ea0bcc1ca19a119282938c0efcfa41bebe49318-051054929eee.ipa",
+          "size": 75443730,
+          "sha256": "051054929eee009411bbeb8bd654b3f5a35eee327bef731fdf2d63ec74251d62",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18442977024/zip",
+          "sourceAssetName": "BloomBox-SideStore-unsigned.ipa",
+          "sourceArchiveEntry": "BloomBox-SideStore-unsigned.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "52000"
+        },
         {
           "buildVersion": "52000",
           "date": "2027-01-02T00:37:41Z",
