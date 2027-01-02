@@ -28936,12 +28936,25 @@
       "name": "Erosion",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.0/Erosion_v1.0.ipa",
-        "checkedAt": "2027-01-01T22:46:25Z",
-        "message": "Download is available"
+        "checkedAt": "2027-01-02T01:27:56Z",
+        "checkedDownloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "1.1",
+          "date": "2027-01-02T00:56:45Z",
+          "downloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "upstreamAssetURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/1.1/Erosion_v1.1.ipa",
+          "size": 5789400,
+          "sha256": "0bcfcc9d08fc416bbab4e18cfd305e2bff0743310aa16750270a83ba4ec8523e",
+          "ipaBundleIdentifier": "com.jbdotparty.Erosion",
+          "sourceAssetName": "Erosion_v1.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Erosion"
+        },
         {
           "buildVersion": "1",
           "date": "2026-12-08T06:45:34Z",
