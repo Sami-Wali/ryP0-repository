@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "solen",
+      "catalogID": "project-91d6a58b910c897edbedb5aee3d25321",
+      "bundleIdentifier": "com.solen.browser",
+      "developerName": "barismd",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "0.6.1",
+          "date": "2027-01-01T15:49:10Z",
+          "downloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+          "size": 81692332,
+          "buildVersion": "8195.43",
+          "releaseChannel": "release",
+          "sha256": "f6b0ee689e615f57502445572f902f5957f0e2933dfca2d8166ead998d7617ef",
+          "sourceAppName": "Solen",
+          "sourceAssetName": "Solen.ipa",
+          "ipaBundleIdentifier": "com.solen.browser",
+          "upstreamAssetURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.solen.browser-f6b0ee689e61.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+        "checkedAt": "2027-01-02T15:30:40Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/barismd/solen/releases/download/v0.6.1/Solen.ipa",
+        "sourceURL": "https://github.com/barismd/solen"
+      },
+      "githubURL": "https://github.com/barismd/solen",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-91d6a58b910c897edbedb5aee3d25321",
+        "sourceURL": "https://github.com/barismd/solen",
+        "workflowPath": ".github/workflows/update-app-project-91d6a58b910c897edbedb5aee3d25321.yml"
+      }
+    },
+    {
       "appType": "Daily Update",
       "automation": {
         "configId": "app-6914ffd48b414e1a9569be483757ee9d",
