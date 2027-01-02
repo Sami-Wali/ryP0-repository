@@ -10678,13 +10678,26 @@
       "name": "alink-apps-plus",
       "status": {
         "state": "healthy",
-        "checkedAt": "2027-01-02T06:26:12Z",
-        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build368/ALink-Apps-Plus-1.4.9-build368.ipa",
+        "checkedAt": "2027-01-02T09:33:52Z",
+        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.4.9-build369",
+          "date": "2027-01-02T09:19:54Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
+          "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.9-build369/ALink-Apps-Plus-1.4.9-build369.ipa",
+          "size": 579617895,
+          "sha256": "022181524b1735519decfb95e97f6cd2ff17e50a0fe5806a96ab5efb218c5acc",
+          "ipaBundleIdentifier": "com.pcgger.alink.apps.plus",
+          "sourceAssetName": "ALink-Apps-Plus-1.4.9-build369.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "369",
+          "sourceAppName": "ALink Apps+"
+        },
         {
           "version": "v1.4.9-build368",
           "date": "2027-01-02T06:18:04Z",
