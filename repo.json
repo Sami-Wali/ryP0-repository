@@ -1850,7 +1850,7 @@
         "historySyncPending": true,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-256fd28554d43432e3815da1c5ad02b5",
-        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53235575727",
+        "sourceURL": "https://github.com/AdriFOG/Bloombox-iOS/actions/runs/53256680089",
         "workflowPath": ".github/workflows/update-app-project-256fd28554d43432e3815da1c5ad02b5.yml"
       },
       "backup": {
@@ -1881,13 +1881,27 @@
       "name": "Bloombox-iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-2ea0bcc1ca19a119282938c0efcfa41bebe49318-051054929eee.ipa",
-        "checkedAt": "2027-01-02T05:10:49Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-9e1e200e82236f12eaefb9dbc59a79508cf4af55-2829011902fa.ipa",
+        "checkedAt": "2027-01-02T07:29:42Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "9e1e200e82236f12eaefb9dbc59a79508cf4af55",
+          "date": "2027-01-02T05:53:19Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-256fd28554d43432e3815da1c5ad02b5-9e1e200e82236f12eaefb9dbc59a79508cf4af55-2829011902fa.ipa",
+          "size": 75449176,
+          "sha256": "2829011902fa8f70bc21a6e7c0cd245ce6ee7e70b48a0248d1c6fbc423f1d331",
+          "upstreamAssetURL": "https://api.github.com/repos/AdriFOG/Bloombox-iOS/actions/artifacts/18451512388/zip",
+          "sourceAssetName": "BloomBox-SideStore-unsigned.ipa",
+          "sourceArchiveEntry": "BloomBox-SideStore-unsigned.ipa",
+          "sourceAppName": "BloomBox",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "releaseChannel": "actions",
+          "buildVersion": "52000"
+        },
         {
           "version": "2ea0bcc1ca19a119282938c0efcfa41bebe49318",
           "date": "2027-01-02T02:25:19Z",
