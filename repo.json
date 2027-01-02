@@ -1,6 +1,55 @@
 {
   "apps": [
     {
+      "name": "lara-f2",
+      "catalogID": "project-72b80547071a939e4b25275a8bd50173",
+      "bundleIdentifier": "com.roooot.lara",
+      "developerName": "Eld3rly",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "Exploit",
+      "versions": [
+        {
+          "version": "2.2.5",
+          "date": "2027-01-01T22:40:25Z",
+          "downloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.5/lara-f2.ipa",
+          "size": 15256746,
+          "buildVersion": "199",
+          "releaseChannel": "release",
+          "sha256": "756f469d64c637711bea6b48b74b5498575882a9594a1446951772e8d77f33fc",
+          "sourceAppName": "Better lara-f2",
+          "sourceAssetName": "lara-f2.ipa",
+          "ipaBundleIdentifier": "com.roooot.lara",
+          "upstreamAssetURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.5/lara-f2.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.roooot.lara-756f469d64c6.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.5/lara-f2.ipa",
+        "checkedAt": "2027-01-02T15:36:03Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/Eld3rly/lara-f2/releases/download/v2.2.5/lara-f2.ipa",
+        "sourceURL": "https://github.com/Eld3rly/lara-f2"
+      },
+      "githubURL": "https://github.com/Eld3rly/lara-f2",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-72b80547071a939e4b25275a8bd50173",
+        "sourceURL": "https://github.com/Eld3rly/lara-f2",
+        "workflowPath": ".github/workflows/update-app-project-72b80547071a939e4b25275a8bd50173.yml"
+      }
+    },
+    {
       "name": "TrollStore3-Installer",
       "catalogID": "project-bc1a1399389f25800e327287850ec84c",
       "bundleIdentifier": "com.little34306xd.ctprobe",
